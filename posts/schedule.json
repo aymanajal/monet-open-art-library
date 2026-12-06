@@ -1166,20 +1166,33 @@
         "assets/artworks/commons/Commons_124059640.jpg"
       ],
       "schedule_at": "2026-12-07T20:00:00+08:00",
-      "status": "submission_unknown",
-      "verification": "提交结果不明；禁止重传，先核对平台",
+      "status": "submission_in_progress",
+      "verification": "首次工具明确报错且完整平台列表无对应笔记；保留原attempt后改用可见创作页继续，尚未确认成功",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-42",
+        "attempt_id": "window-20261206-group-42-browser-2",
         "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "reserved_at": "2026-12-06T12:38:01.527Z",
         "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-        "called_at": "2026-12-06T20:28:00.484188+08:00",
-        "reservation_commit": "1533b2a65cf3e4fe990ea62249310c1d4b2d2553",
-        "finished_at": "2026-12-06T20:29:07.136112+08:00",
-        "outcome": "submission_unknown",
-        "response_sha256": "16eb94c0e2394c02e31bd1447dd1cb53a86f0a4b32a2d4d5541d5512e4fab7fb",
-        "evidence": "transport_or_unrecognized_response"
-      }
+        "method": "visible_creator_browser"
+      },
+      "submission_history": [
+        {
+          "attempt_id": "window-20261206-group-42",
+          "run_id": "window-20261206",
+          "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+          "planned_schedule_at": "2026-12-07T20:00:00+08:00",
+          "called_at": "2026-12-06T20:28:00.484188+08:00",
+          "reservation_commit": "1533b2a65cf3e4fe990ea62249310c1d4b2d2553",
+          "finished_at": "2026-12-06T20:29:07.136112+08:00",
+          "outcome": "submission_unknown",
+          "response_sha256": "16eb94c0e2394c02e31bd1447dd1cb53a86f0a4b32a2d4d5541d5512e4fab7fb",
+          "evidence": "transport_or_unrecognized_response",
+          "reconciliation": {
+            "checked_at": "2026-12-06T12:30:50.795Z",
+            "evidence": "RPC explicitly returned failure; refreshed complete 58-card management list has no matching title; new editor draft box was empty. No success claimed."
+          }
+        }
+      ]
     },
     {
       "group": 43,

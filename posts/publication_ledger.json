@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T20:29:07.185542+08:00",
+  "as_of": "2026-12-06T20:38:01.581752+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -37,8 +37,8 @@
     "recorded_submitted_groups": 41,
     "publication_verified_groups": 0,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 9,
-    "submission_unknown_groups": 1,
+    "submission_in_progress_groups": 10,
+    "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 41,
     "future_submitted_groups": 0,
     "asset_files_with_submission_record": 205,
@@ -998,8 +998,8 @@
       "group": 42,
       "title": "莫奈的雪色｜冬天也有暖光",
       "schedule_at": "2026-12-07T20:00:00+08:00",
-      "record_status": "submission_unknown",
-      "upload_state": "提交结果待核对_禁止重传",
+      "record_status": "submission_in_progress",
+      "upload_state": "提交处理中_禁止重传",
       "publication_verified": false,
       "asset_ids": [
         "Commons_28978524",
@@ -1015,7 +1015,7 @@
         "assets/artworks/commons/Commons_74330578.jpg",
         "assets/artworks/commons/Commons_124059640.jpg"
       ],
-      "verification": "提交结果不明；禁止重传，先核对平台"
+      "verification": "首次工具明确报错且完整平台列表无对应笔记；保留原attempt后改用可见创作页继续，尚未确认成功"
     },
     {
       "group": 43,
@@ -9505,7 +9505,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Entr%C3%A9e_de_Giverny_en_hiver,_soleil_couchant.jpg",
-      "upload_state": "提交结果待核对_禁止重传",
+      "upload_state": "提交处理中_禁止重传",
       "recorded_groups": [
         42
       ],
@@ -9761,7 +9761,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hiver_%C3%A0_Giverny_(1886).jpg",
-      "upload_state": "提交结果待核对_禁止重传",
+      "upload_state": "提交处理中_禁止重传",
       "recorded_groups": [
         42
       ],
@@ -13182,7 +13182,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil_en_hiver.jpg",
-      "upload_state": "提交结果待核对_禁止重传",
+      "upload_state": "提交处理中_禁止重传",
       "recorded_groups": [
         42
       ],
@@ -14650,7 +14650,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_effet_de_neige_a_giverny.jpg",
-      "upload_state": "提交结果待核对_禁止重传",
+      "upload_state": "提交处理中_禁止重传",
       "recorded_groups": [
         42
       ],
@@ -14678,7 +14678,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_lavacourt_lhiver024754).jpg",
-      "upload_state": "提交结果待核对_禁止重传",
+      "upload_state": "提交处理中_禁止重传",
       "recorded_groups": [
         42
       ],
