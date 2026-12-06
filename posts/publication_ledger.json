@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T21:10:17.816485+08:00",
+  "as_of": "2026-12-06T21:10:35.981245+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -21,12 +21,12 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-06",
-    "checked_at": "2026-12-06T13:10:17.756Z",
+    "checked_at": "2026-12-06T13:10:35.872Z",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261206",
     "evidence": "Login remains valid; visible final submission requires mobile-app QR identity verification. Ten groups reviewed and reserved; zero new submissions confirmed.",
-    "new_uploads_this_run": 3,
+    "new_uploads_this_run": 4,
     "actual_publication_checked": false,
     "tool_version": "v2.5.0",
     "schedule_min_hours": 1,
@@ -34,15 +34,15 @@
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 44,
+    "recorded_submitted_groups": 45,
     "publication_verified_groups": 0,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 7,
+    "submission_in_progress_groups": 6,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 41,
-    "future_submitted_groups": 3,
-    "asset_files_with_submission_record": 220,
-    "asset_files_without_submission_record": 1236,
+    "future_submitted_groups": 4,
+    "asset_files_with_submission_record": 225,
+    "asset_files_without_submission_record": 1231,
     "provisional_full_groups": 137,
     "provisional_group_images": 685,
     "pool_leftovers": 18,
@@ -1067,8 +1067,8 @@
       "group": 45,
       "title": "莫奈的春光｜树梢先知道",
       "schedule_at": "2026-12-10T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_46657138",
@@ -1084,7 +1084,7 @@
         "assets/artworks/commons/Commons_57670802.jpg",
         "assets/artworks/commons/Commons_61455796.jpg"
       ],
-      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传"
+      "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布"
     },
     {
       "group": 46,
@@ -7649,7 +7649,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:%27Le_Mont_Riboudet_%C3%A0_Rouen_au_Printemps%27_by_Claude_Monet,_1872.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         45
       ],
@@ -9576,7 +9576,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Flowering_Plum_Trees_-_Google_Art_Project.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         45
       ],
@@ -11997,7 +11997,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Spring_in_Giverny_(1890).jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         45
       ],
@@ -21813,7 +21813,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Spring_(Fruit_Trees_in_Bloom)_MET_DT1902.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         45
       ],
@@ -21841,7 +21841,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Springtime_near_V%C3%A9theuil_-_Claude_Monet_-_Wallraf-Richartz_Museum_-_Cologne_-_Germany_2017.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         45
       ],
