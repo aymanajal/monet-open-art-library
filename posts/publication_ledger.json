@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T21:11:50.612511+08:00",
+  "as_of": "2026-12-06T21:12:08.405957+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -21,12 +21,12 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-06",
-    "checked_at": "2026-12-06T13:11:50.560Z",
+    "checked_at": "2026-12-06T13:12:08.346Z",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261206",
     "evidence": "Login remains valid; visible final submission requires mobile-app QR identity verification. Ten groups reviewed and reserved; zero new submissions confirmed.",
-    "new_uploads_this_run": 8,
+    "new_uploads_this_run": 9,
     "actual_publication_checked": false,
     "tool_version": "v2.5.0",
     "schedule_min_hours": 1,
@@ -34,15 +34,15 @@
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 49,
+    "recorded_submitted_groups": 50,
     "publication_verified_groups": 0,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 2,
+    "submission_in_progress_groups": 1,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 41,
-    "future_submitted_groups": 8,
-    "asset_files_with_submission_record": 245,
-    "asset_files_without_submission_record": 1211,
+    "future_submitted_groups": 9,
+    "asset_files_with_submission_record": 250,
+    "asset_files_without_submission_record": 1206,
     "provisional_full_groups": 137,
     "provisional_group_images": 685,
     "pool_leftovers": 18,
@@ -1182,8 +1182,8 @@
       "group": 50,
       "title": "莫奈的睡莲｜水面上的停顿",
       "schedule_at": "2026-12-17T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_189209685",
@@ -1199,7 +1199,7 @@
         "assets/artworks/commons/Commons_112591595.jpg",
         "assets/artworks/commons/Commons_68923679.jpg"
       ],
-      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传"
+      "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布"
     },
     {
       "group": 51,
@@ -8024,7 +8024,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222850.jpeg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         50
       ],
@@ -8039,7 +8039,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222851.jpeg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         50
       ],
@@ -8054,7 +8054,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_2648.jpeg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         50
       ],
@@ -9451,7 +9451,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Coin_du_bassin_aux_nymph%C3%A9as_(W_1880).jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         50
       ],
@@ -11237,7 +11237,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nympheas_en_fleur.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         50
       ],
