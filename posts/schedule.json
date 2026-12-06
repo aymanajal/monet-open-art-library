@@ -1437,13 +1437,19 @@
         "assets/artworks/commons/Commons_51458449.jpg"
       ],
       "schedule_at": "2026-12-16T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "status": "scheduled_success",
+      "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
         "attempt_id": "window-20261206-group-49",
         "run_id": "window-20261206",
         "reserved_at": "2026-12-06T20:26:02.721678+08:00",
-        "planned_schedule_at": "2026-12-16T20:00:00+08:00"
+        "planned_schedule_at": "2026-12-16T20:00:00+08:00",
+        "called_at": "2026-12-06T13:11:42.695Z",
+        "reservation_commit": "3d7786d00e392d01c42d90d1ecc59548b4d21198",
+        "method": "visible_creator_browser",
+        "finished_at": "2026-12-06T13:11:50.560Z",
+        "outcome": "scheduled_success",
+        "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
       }
     },
     {
