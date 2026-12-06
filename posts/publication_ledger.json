@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T21:03:15.000929+08:00",
+  "as_of": "2026-12-06T21:05:25.393952+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -1015,7 +1015,7 @@
         "assets/artworks/commons/Commons_74330578.jpg",
         "assets/artworks/commons/Commons_124059640.jpg"
       ],
-      "verification": "重新登录后完整58条平台列表无对应标题；保留历史尝试，原稿重新提交前占位"
+      "verification": "旧编辑页提交跳转401；新登录管理页58条无对应标题，换新会话编辑页继续"
     },
     {
       "group": 43,

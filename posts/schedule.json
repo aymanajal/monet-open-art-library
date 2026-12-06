@@ -1167,11 +1167,11 @@
       ],
       "schedule_at": "2026-12-07T20:00:00+08:00",
       "status": "submission_in_progress",
-      "verification": "重新登录后完整58条平台列表无对应标题；保留历史尝试，原稿重新提交前占位",
+      "verification": "旧编辑页提交跳转401；新登录管理页58条无对应标题，换新会话编辑页继续",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-42-browser-3",
+        "attempt_id": "window-20261206-group-42-browser-4",
         "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T13:03:14.941Z",
+        "reserved_at": "2026-12-06T13:05:25.336Z",
         "planned_schedule_at": "2026-12-07T20:00:00+08:00",
         "method": "visible_creator_browser"
       },
@@ -1205,6 +1205,20 @@
           "reconciliation": {
             "checked_at": "2026-12-06T13:02:48.138Z",
             "evidence": "After mobile verification the fresh management page required login. User logged in again; complete 58-card management list contains no matching title; original editor retained."
+          }
+        },
+        {
+          "attempt_id": "window-20261206-group-42-browser-3",
+          "run_id": "window-20261206",
+          "reserved_at": "2026-12-06T13:03:14.941Z",
+          "planned_schedule_at": "2026-12-07T20:00:00+08:00",
+          "method": "visible_creator_browser",
+          "called_at": "2026-12-06T13:03:59.403Z",
+          "reservation_commit": "17217a8d575ea6ac91bb8ef18bfa794ef8149040",
+          "outcome": "login_redirect_no_success",
+          "reconciliation": {
+            "checked_at": "2026-12-06T13:05:05.596Z",
+            "evidence": "Old editor submitted with stale page authentication and redirected to login (401). Fresh authenticated management page loaded all 58 cards; matching title absent. New authenticated editor opened."
           }
         }
       ]
