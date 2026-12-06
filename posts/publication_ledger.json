@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T21:10:35.981245+08:00",
+  "as_of": "2026-12-06T21:10:53.960372+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -21,12 +21,12 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-06",
-    "checked_at": "2026-12-06T13:10:35.872Z",
+    "checked_at": "2026-12-06T13:10:53.904Z",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261206",
     "evidence": "Login remains valid; visible final submission requires mobile-app QR identity verification. Ten groups reviewed and reserved; zero new submissions confirmed.",
-    "new_uploads_this_run": 4,
+    "new_uploads_this_run": 5,
     "actual_publication_checked": false,
     "tool_version": "v2.5.0",
     "schedule_min_hours": 1,
@@ -34,15 +34,15 @@
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 45,
+    "recorded_submitted_groups": 46,
     "publication_verified_groups": 0,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 6,
+    "submission_in_progress_groups": 5,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 41,
-    "future_submitted_groups": 4,
-    "asset_files_with_submission_record": 225,
-    "asset_files_without_submission_record": 1231,
+    "future_submitted_groups": 5,
+    "asset_files_with_submission_record": 230,
+    "asset_files_without_submission_record": 1226,
     "provisional_full_groups": 137,
     "provisional_group_images": 685,
     "pool_leftovers": 18,
@@ -1090,8 +1090,8 @@
       "group": 46,
       "title": "莫奈的房屋｜风景里的日常",
       "schedule_at": "2026-12-11T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_19450123",
@@ -1107,7 +1107,7 @@
         "assets/artworks/commons/Commons_82014208.jpg",
         "assets/artworks/commons/Commons_9028621.jpg"
       ],
-      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传"
+      "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布"
     },
     {
       "group": 47,
@@ -7832,7 +7832,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:1873_Monet_Houses_at_Argenteuil_anagoria.JPG",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         46
       ],
@@ -8151,7 +8151,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Art_at_the_New_Orleans_Museum_of_Art_-_Houses_on_the_Old_Bridge_at_Vernon_circa_1883_by_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         46
       ],
@@ -8540,7 +8540,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Chaumi%C3%A8re_normande_(1885)_de_Claude_Monet_(W_1023)_-_Kunsthaus_Zurich.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         46
       ],
@@ -16158,7 +16158,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Maisons_au_bord_de_la_route_by_Claude_Monet,_1885.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         46
       ],
@@ -22094,7 +22094,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_House_on_the_River_Zaan_in_Zaandam.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         46
       ],
