@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-06T21:12:25.419773+08:00",
+  "as_of": "2026-12-06T21:13:19.847429+08:00",
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
@@ -21,16 +21,28 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-06",
-    "checked_at": "2026-12-06T13:12:25.343Z",
+    "checked_at": "2026-12-06T13:13:06.784Z",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261206",
-    "evidence": "Login remains valid; visible final submission requires mobile-app QR identity verification. Ten groups reviewed and reserved; zero new submissions confirmed.",
+    "evidence": "Creator management list independently verified all 10 unique titles with 定时发布 and exact weekday 20:00 dates, Dec07–Dec18. Schedule accepted; actual publication awaits due date.",
     "new_uploads_this_run": 10,
     "actual_publication_checked": false,
     "tool_version": "v2.5.0",
     "schedule_min_hours": 1,
-    "schedule_max_days": 14
+    "schedule_max_days": 14,
+    "scheduled_groups_verified": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ]
   },
   "summary": {
     "asset_files": 1456,

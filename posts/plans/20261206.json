@@ -19,7 +19,7 @@
       ],
       "status": "scheduled_success",
       "submission_finished_at": "2026-12-06T13:07:05.733Z",
-      "response_sha256": "16eb94c0e2394c02e31bd1447dd1cb53a86f0a4b32a2d4d5541d5512e4fab7fb"
+      "initial_failed_response_sha256": "16eb94c0e2394c02e31bd1447dd1cb53a86f0a4b32a2d4d5541d5512e4fab7fb"
     },
     {
       "group": 43,
@@ -213,5 +213,7 @@
       "id": "Commons_85071401",
       "reason": "2026-12-06视觉复核：含大幅实体画框，本轮选用无画框的杨树图像；保留待版本复核。"
     }
-  ]
+  ],
+  "platform_final_check": "docs/reviews/window-20261206_platform_final.json",
+  "platform_final_checked_at": "2026-12-06T13:13:06.784Z"
 }
