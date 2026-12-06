@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-06T12:39:44.011Z",
+  "group": 42,
+  "condition": "mobile_app_identity_verification_required",
+  "confirmed_new_scheduled_groups": 0,
+  "prepared_reserved_groups": 10,
+  "next_action": "User completes the visible QR identity challenge; then inspect management list before submitting or retrying. Never infer success from click.",
+  "private_challenge_material_included": false
+}

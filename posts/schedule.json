@@ -1166,14 +1166,18 @@
         "assets/artworks/commons/Commons_124059640.jpg"
       ],
       "schedule_at": "2026-12-07T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "首次工具明确报错且完整平台列表无对应笔记；保留原attempt后改用可见创作页继续，尚未确认成功",
+      "status": "submission_unknown",
+      "verification": "可见创作页提交时要求手机App扫码验证身份；尚未确认排期成功，禁止重传，验证后先核对平台",
       "submission_attempt": {
         "attempt_id": "window-20261206-group-42-browser-2",
         "run_id": "window-20261206",
         "reserved_at": "2026-12-06T12:38:01.527Z",
         "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-        "method": "visible_creator_browser"
+        "method": "visible_creator_browser",
+        "called_at": "2026-12-06T12:38:29.491Z",
+        "reservation_commit": "1cf5d198b5048b3536b5a91cb5c76905e59e599d",
+        "outcome": "awaiting_identity_verification",
+        "evidence": "Visible Creator page displayed 扫码验证 and asked the logged-in mobile app to verify identity. Editor left open; no success claimed."
       },
       "submission_history": [
         {
