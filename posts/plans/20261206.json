@@ -2,7 +2,7 @@
   "run_id": "window-20261206",
   "timezone": "Asia/Shanghai",
   "cadence": "weekdays_daily",
-  "state": "submission_in_progress",
+  "state": "completed_scheduled",
   "platform_precheck_evidence": "2026-12-06 check_login_status confirmed logged in. Creator note manager loaded all 58 cards; latest recorded Monet post is Dec04 shore group, no scheduled cards observed. All proposed titles checked against observed titles and repository history.",
   "groups": [
     {
@@ -153,7 +153,8 @@
         "Commons_95055586",
         "Commons_87254454"
       ],
-      "status": "submission_in_progress"
+      "status": "scheduled_success",
+      "submission_finished_at": "2026-12-06T13:12:25.343Z"
     }
   ],
   "reviewed_at": "2026-12-06T20:26:02.721678+08:00",
