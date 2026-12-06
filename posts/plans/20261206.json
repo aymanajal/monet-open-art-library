@@ -1,0 +1,206 @@
+{
+  "run_id": "window-20261206",
+  "timezone": "Asia/Shanghai",
+  "cadence": "weekdays_daily",
+  "state": "reserved_not_uploaded",
+  "platform_precheck_evidence": "2026-12-06 check_login_status confirmed logged in. Creator note manager loaded all 58 cards; latest recorded Monet post is Dec04 shore group, no scheduled cards observed. All proposed titles checked against observed titles and repository history.",
+  "groups": [
+    {
+      "group": 42,
+      "schedule_at": "2026-12-07T20:00:00+08:00",
+      "title": "莫奈的雪色｜冬天也有暖光",
+      "content": "道路、屋顶与远处的树，被雪轻轻覆盖。五幅冬景里，白色并不单调，还藏着蓝紫的影子和一点暖光。",
+      "asset_ids": [
+        "Commons_28978524",
+        "Commons_179851880",
+        "Commons_26792573",
+        "Commons_74330578",
+        "Commons_124059640"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 43,
+      "schedule_at": "2026-12-08T20:00:00+08:00",
+      "title": "莫奈的餐桌｜水果与茶香",
+      "content": "把目光从河岸收回餐桌：茶具、水果与篮子，也能成为一幅画。五幅静物，看看莫奈怎样描绘日常的颜色。",
+      "asset_ids": [
+        "Commons_10810616",
+        "Commons_5397741",
+        "Commons_51462943",
+        "Commons_77747453",
+        "Commons_39924282"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 44,
+      "schedule_at": "2026-12-09T20:00:00+08:00",
+      "title": "莫奈的礁石｜海浪的形状",
+      "content": "深色礁石伸向海面，浪花在岩缝间翻涌。五幅贝勒岛海景，停下来听一会儿画里的潮声。",
+      "asset_ids": [
+        "Commons_36198610",
+        "Commons_2026690",
+        "Commons_80866287",
+        "Commons_28369633",
+        "Commons_80548168"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 45,
+      "schedule_at": "2026-12-10T20:00:00+08:00",
+      "title": "莫奈的春光｜树梢先知道",
+      "content": "树枝冒出新绿，花朵散在明亮的空气里。五幅春日风景，把季节刚刚苏醒的颜色留住。",
+      "asset_ids": [
+        "Commons_46657138",
+        "Commons_21879112",
+        "Commons_115527502",
+        "Commons_57670802",
+        "Commons_61455796"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 46,
+      "schedule_at": "2026-12-11T20:00:00+08:00",
+      "title": "莫奈的房屋｜风景里的日常",
+      "content": "桥边、路旁与水岸，房屋安静地融进风景。五幅画里的屋舍，留着光，也留着生活的痕迹。",
+      "asset_ids": [
+        "Commons_19450123",
+        "Commons_19523020",
+        "Commons_143914564",
+        "Commons_82014208",
+        "Commons_9028621"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 47,
+      "schedule_at": "2026-12-14T20:00:00+08:00",
+      "title": "莫奈的河流｜沿着塞纳散步",
+      "content": "河岸、村庄与树影，随着水面慢慢展开。五幅塞纳河风景，不赶路，只看光怎样经过。",
+      "asset_ids": [
+        "Commons_35581559",
+        "Commons_53831157",
+        "Commons_42095742",
+        "Commons_15989711",
+        "Commons_109298734"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 48,
+      "schedule_at": "2026-12-15T20:00:00+08:00",
+      "title": "莫奈的树影｜向天空生长",
+      "content": "细长的树干把天空分成几段，叶色与倒影一起变化。五幅杨树，像一首缓缓展开的竖行诗。",
+      "asset_ids": [
+        "Commons_21970482",
+        "Commons_106018216",
+        "Commons_2327306",
+        "Commons_17625553",
+        "Commons_53525396"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 49,
+      "schedule_at": "2026-12-16T20:00:00+08:00",
+      "title": "莫奈的晴天｜地中海来信",
+      "content": "海面、山坡与屋舍，在明亮的光里连成一片。五幅南方风景，把蓝与绿慢慢看进眼里。",
+      "asset_ids": [
+        "Commons_81496740",
+        "Commons_106018158",
+        "Commons_107553550",
+        "Commons_79326649",
+        "Commons_51458449"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 50,
+      "schedule_at": "2026-12-17T20:00:00+08:00",
+      "title": "莫奈的睡莲｜水面上的停顿",
+      "content": "花朵、浮叶和倒影，铺成没有边界的水面。五幅睡莲，给忙碌的一天留一小段安静。",
+      "asset_ids": [
+        "Commons_189209685",
+        "Commons_189209688",
+        "Commons_189209450",
+        "Commons_112591595",
+        "Commons_68923679"
+      ],
+      "status": "submission_in_progress"
+    },
+    {
+      "group": 51,
+      "schedule_at": "2026-12-18T20:00:00+08:00",
+      "title": "莫奈的麦垛｜季节留下颜色",
+      "content": "同样是麦垛，光线与季节却让画面各不相同。五幅田野里的堆垛，从暖色看到雪意。",
+      "asset_ids": [
+        "Commons_22007598",
+        "Commons_22267680",
+        "Commons_115531599",
+        "Commons_95055586",
+        "Commons_87254454"
+      ],
+      "status": "submission_in_progress"
+    }
+  ],
+  "reviewed_at": "2026-12-06T20:26:02.721678+08:00",
+  "excluded_near_compositions": [
+    {
+      "id": "Commons_189209705",
+      "similar_to": "Commons_22490787",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_189209697",
+      "similar_to": "AIC_14630",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_36880210",
+      "similar_to": "NGA_46657",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_36191866",
+      "similar_to": "AIC_14634",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_155827",
+      "similar_to": "NGA_46652",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_79326125",
+      "similar_to": "Commons_21880400",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_22178614",
+      "similar_to": "Commons_121572893",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_21880325",
+      "similar_to": "Commons_185239051",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_79059073",
+      "similar_to": "Commons_1169962",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_22491623",
+      "similar_to": "Commons_115531599",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_85071401",
+      "reason": "2026-12-06视觉复核：含大幅实体画框，本轮选用无画框的杨树图像；保留待版本复核。"
+    }
+  ]
+}

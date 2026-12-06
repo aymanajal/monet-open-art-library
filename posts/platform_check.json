@@ -1,28 +1,13 @@
 {
-  "checked_on": "2026-11-23",
-  "checked_at": "2026-11-23T10:03:00.448615+08:00",
+  "checked_on": "2026-12-06",
+  "checked_at": "2026-12-06T20:26:02.721678+08:00",
   "timezone": "Asia/Shanghai",
   "login_status": "logged_in",
-  "run_id": "heartbeat-20261123",
-  "evidence": "check_login_status returned logged in; creator saved list confirmed all 10 future scheduled titles/times; no available unscheduled weekday falls within the current 14-day window",
+  "run_id": "window-20261206",
+  "evidence": "2026-12-06 check_login_status confirmed logged in. Creator note manager loaded all 58 cards; latest recorded Monet post is Dec04 shore group, no scheduled cards observed. All proposed titles checked against observed titles and repository history.",
   "new_uploads_this_run": 0,
   "actual_publication_checked": false,
   "tool_version": "v2.5.0",
   "schedule_min_hours": 1,
-  "schedule_max_days": 14,
-  "scheduled_list_checked": true,
-  "confirmed_future_groups": [
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41
-  ],
-  "schedule_evidence_file": "docs/reviews/heartbeat-20261123_platform_schedule_check.json",
-  "next_open_slot": "2026-12-07T20:00:00+08:00"
+  "schedule_max_days": 14
 }

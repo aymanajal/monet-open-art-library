@@ -4594,8 +4594,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:%27Le_Mont_Riboudet_%C3%A0_Rouen_au_Printemps%27_by_Claude_Monet,_1872.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_46657138.jpg",
     "sha256": "02e505737a5e3f2db7c8999e5f760592cc08551f688e5d5f978e4c88662680cc",
     "width": 1200,
@@ -4604,7 +4604,9 @@
     "wikidata_ids": [
       "Q110243318"
     ],
-    "groups": [],
+    "groups": [
+      45
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -4616,6 +4618,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27Le_Mont_Riboudet_%C3%A0_Rouen_au_Printemps%27_by_Claude_Monet,_1872.jpg",
+      "source_revision_id": 1305912831,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q110243318"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_46654",
+          "distance": 20
+        },
+        {
+          "id": "AIC_103139",
+          "distance": 22
+        },
+        {
+          "id": "CMA_125234",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 45
     }
   },
   {
@@ -4942,8 +4974,8 @@
     "museum": "Index collections (not verified current location): Pushkin Museum of Fine Arts",
     "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Pyramids_at_Port-Coton%27_by_Claude_Monet,_1886,_Pushkin_Museum.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_36198610.jpg",
     "sha256": "903b461473a1fd60a127d6230cc28fd096e6b63e2acaed4dbdb667be0c84cc1e",
     "width": 1280,
@@ -4952,7 +4984,9 @@
     "wikidata_ids": [
       "Q3952498"
     ],
-    "groups": [],
+    "groups": [
+      44
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -4970,6 +5004,38 @@
         "Pushkin Museum of Fine Arts"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Pyramids_at_Port-Coton%27_by_Claude_Monet,_1886,_Pushkin_Museum.jpg",
+      "source_revision_id": 1176821065,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q3952498"
+      ],
+      "inventory_numbers": [
+        "Ж-3310"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_36198971",
+          "distance": 18
+        },
+        {
+          "id": "AIC_4783",
+          "distance": 20
+        },
+        {
+          "id": "Commons_148530226",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 44
     }
   },
   {
@@ -4979,8 +5045,8 @@
     "museum": "Index collections (not verified current location): Hermitage Museum; Otto Krebs collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Seine_at_Rouen%27_by_Claude_Monet,_1872,_Hermitage.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_35581559.jpg",
     "sha256": "901b7b9c55dad29aed65176834203a1162e7d48f1b314d423625ad58ea1ff90f",
     "width": 1280,
@@ -4989,7 +5055,9 @@
     "wikidata_ids": [
       "Q27975121"
     ],
-    "groups": [],
+    "groups": [
+      47
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5009,6 +5077,38 @@
         "Otto Krebs collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Seine_at_Rouen%27_by_Claude_Monet,_1872,_Hermitage.JPG",
+      "source_revision_id": 1305912039,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q27975121"
+      ],
+      "inventory_numbers": [
+        "ГЭ-10612"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_16584",
+          "distance": 22
+        },
+        {
+          "id": "AIC_186316",
+          "distance": 22
+        },
+        {
+          "id": "Commons_155845",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 47
     }
   },
   {
@@ -5018,8 +5118,8 @@
     "museum": "Index collections (not verified current location): Dallas Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Tea_Service%27_oil_on_canvas_painting_by_Claude_Monet,_1872.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_10810616.jpg",
     "sha256": "509670616cd7413e9eb8cc6c8578919be805916454867b121e4b2c069d837e3d",
     "width": 960,
@@ -5028,7 +5128,9 @@
     "wikidata_ids": [
       "Q50765334"
     ],
-    "groups": [],
+    "groups": [
+      43
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5046,6 +5148,38 @@
         "Dallas Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Tea_Service%27_oil_on_canvas_painting_by_Claude_Monet,_1872.jpg",
+      "source_revision_id": 1257326885,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50765334"
+      ],
+      "inventory_numbers": [
+        "2019.67.12.McD"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_130727246",
+          "distance": 20
+        },
+        {
+          "id": "Commons_44779061",
+          "distance": 20
+        },
+        {
+          "id": "CMA_130391",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 43
     }
   },
   {
@@ -5055,9 +5189,9 @@
     "museum": "Index collections (not verified current location): Pushkin Museum of Fine Arts",
     "source_url": "https://commons.wikimedia.org/wiki/File:%27V%C3%A9theuil%27_by_Claude_Monet,_1901,_Pushkin_Museum.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_36191866.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_36191866.jpg",
     "sha256": "6624869177d50d6bcebe28b095f379940f60e3d65286b7bf1a5db820fee76933",
     "width": 1280,
     "height": 1186,
@@ -5083,7 +5217,8 @@
         "Pushkin Museum of Fine Arts"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "AIC_14634"
   },
   {
     "id": "Commons_36187633",
@@ -5163,8 +5298,8 @@
     "museum": "Index collections (not verified current location): Alte Nationalgalerie",
     "source_url": "https://commons.wikimedia.org/wiki/File:1873_Monet_Houses_at_Argenteuil_anagoria.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_19450123.jpg",
     "sha256": "7383660a2e11d966ad82df6026d1907df0058a964868db8e62f11df97fd911fa",
     "width": 1280,
@@ -5173,7 +5308,9 @@
     "wikidata_ids": [
       "Q50121187"
     ],
-    "groups": [],
+    "groups": [
+      46
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5191,6 +5328,38 @@
         "Alte Nationalgalerie"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1873_Monet_Houses_at_Argenteuil_anagoria.JPG",
+      "source_revision_id": 1144909514,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50121187"
+      ],
+      "inventory_numbers": [
+        "A I 637"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_121572893",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21857387",
+          "distance": 20
+        },
+        {
+          "id": "Commons_29674708",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 46
     }
   },
   {
@@ -5342,8 +5511,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:1891_Monet_The_four_trees_anagoria.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_21970482.jpg",
     "sha256": "7aba4fd0002fb1ff0ebba34b5f998edbb699fa254a12a36fea552c7f1eaa69d9",
     "width": 1280,
@@ -5352,7 +5521,9 @@
     "wikidata_ids": [
       "Q19905131"
     ],
-    "groups": [],
+    "groups": [
+      48
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5370,6 +5541,38 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1891_Monet_The_four_trees_anagoria.JPG",
+      "source_revision_id": 1307577574,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q19905131"
+      ],
+      "inventory_numbers": [
+        "29.100.110"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_21925466",
+          "distance": 20
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 22
+        },
+        {
+          "id": "Commons_189209668",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 48
     }
   },
   {
@@ -5767,8 +5970,8 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222850.jpeg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_189209685.jpg",
     "sha256": "c48b548147aa13a881080d64f50478557b4b084c48a6ddda77d6f262f86abd84",
     "width": 1280,
@@ -5777,7 +5980,9 @@
     "wikidata_ids": [
       "Q107340204"
     ],
-    "groups": [],
+    "groups": [
+      50
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5795,6 +6000,38 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222850.jpeg",
+      "source_revision_id": 1306894964,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "CC0",
+      "wikidata_ids": [
+        "Q107340204"
+      ],
+      "inventory_numbers": [
+        "NMW A 2480"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "SLAM_7056",
+          "distance": 20
+        },
+        {
+          "id": "AIC_100191",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 50
     }
   },
   {
@@ -5804,8 +6041,8 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222851.jpeg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_189209688.jpg",
     "sha256": "a292bcb6478dc5a25ff925a5acd6de662e258f39cdefd8496059b94ce4682397",
     "width": 1280,
@@ -5814,7 +6051,9 @@
     "wikidata_ids": [
       "Q107340206"
     ],
-    "groups": [],
+    "groups": [
+      50
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5832,6 +6071,38 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222851.jpeg",
+      "source_revision_id": 1200646326,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "CC0",
+      "wikidata_ids": [
+        "Q107340206"
+      ],
+      "inventory_numbers": [
+        "NMW A 2487"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_15418936",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21857387",
+          "distance": 22
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 50
     }
   },
   {
@@ -5841,8 +6112,8 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_2648.jpeg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_189209450.jpg",
     "sha256": "d4b67e72cd1d71ee862e735e461d337bd143f239f671f540d48eb0711c07d64a",
     "width": 1280,
@@ -5851,7 +6122,9 @@
     "wikidata_ids": [
       "Q107340205"
     ],
-    "groups": [],
+    "groups": [
+      50
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -5869,6 +6142,38 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_2648.jpeg",
+      "source_revision_id": 1297458769,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "CC0",
+      "wikidata_ids": [
+        "Q107340205"
+      ],
+      "inventory_numbers": [
+        "NMW A 2484"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_23878728",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 20
+        },
+        {
+          "id": "AIC_81537",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 50
     }
   },
   {
@@ -5949,9 +6254,9 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_San_Giorgio_Maggiore_-_222942.jpeg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_189209705.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_189209705.jpg",
     "sha256": "e1739f7b32f62feba787abeca7fb93faba21e7e7023b046f19f8c4d8e2ff88b0",
     "width": 1280,
     "height": 948,
@@ -5977,7 +6282,8 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_22490787"
   },
   {
     "id": "Commons_189209697",
@@ -5986,9 +6292,9 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Y_Palazzo_Dario_-_The_Palazzo_Dario_-_222918.jpeg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_189209697.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_189209697.jpg",
     "sha256": "c6dcd12073500e039f962b520ce85e1955d8d6adab5eb94a91ecf819d02ae899",
     "width": 1280,
     "height": 1622,
@@ -6014,7 +6320,8 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "AIC_14630"
   },
   {
     "id": "Commons_27720449",
@@ -6074,8 +6381,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Apples_and_Grapes,_by_Claude_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_5397741.jpg",
     "sha256": "3cf6607dd0bae3a46b1bec5d2f847cf2736afe98eb92b4c8c7a7eed660bf2b53",
     "width": 1280,
@@ -6084,7 +6391,9 @@
     "wikidata_ids": [
       "Q19906246"
     ],
-    "groups": [],
+    "groups": [
+      43
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -6102,6 +6411,38 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apples_and_Grapes,_by_Claude_Monet.jpg",
+      "source_revision_id": 1307574189,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q19906246"
+      ],
+      "inventory_numbers": [
+        "57.183"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_113092",
+          "distance": 18
+        },
+        {
+          "id": "CMA_136510",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79058939",
+          "distance": 18
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 43
     }
   },
   {
@@ -6149,8 +6490,8 @@
     "museum": "Index collections (not verified current location): New Orleans Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Art_at_the_New_Orleans_Museum_of_Art_-_Houses_on_the_Old_Bridge_at_Vernon_circa_1883_by_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_19523020.jpg",
     "sha256": "ce8863c19d9b52c34d0a183dcad989843c00c94da7b2cf4f6d590360036679b3",
     "width": 1280,
@@ -6159,7 +6500,9 @@
     "wikidata_ids": [
       "Q50699129"
     ],
-    "groups": [],
+    "groups": [
+      46
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -6177,6 +6520,38 @@
         "New Orleans Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Art_at_the_New_Orleans_Museum_of_Art_-_Houses_on_the_Old_Bridge_at_Vernon_circa_1883_by_Monet.jpg",
+      "source_revision_id": 1308573418,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50699129"
+      ],
+      "inventory_numbers": [
+        "95.387"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "CMA_125234",
+          "distance": 20
+        },
+        {
+          "id": "Commons_57395705",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46523",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 46
     }
   },
   {
@@ -6254,8 +6629,8 @@
     "museum": "Index collections (not verified current location): Columbus Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Basket_of_Grapes_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_51462943.jpg",
     "sha256": "ea9751265ae2d2b48a408f301cdb80e234bd19eea2d9f2fc4507e88589955dce",
     "width": 1280,
@@ -6264,7 +6639,9 @@
     "wikidata_ids": [
       "Q50532761"
     ],
-    "groups": [],
+    "groups": [
+      43
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -6282,6 +6659,38 @@
         "Columbus Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basket_of_Grapes_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
+      "source_revision_id": 1081848814,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50532761"
+      ],
+      "inventory_numbers": [
+        "1991.001.040"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_113092",
+          "distance": 20
+        },
+        {
+          "id": "Commons_105270166",
+          "distance": 20
+        },
+        {
+          "id": "Commons_189209657",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 43
     }
   },
   {
@@ -7346,8 +7755,8 @@
     "museum": "Index collections (not verified current location): Kunsthaus Zürich",
     "source_url": "https://commons.wikimedia.org/wiki/File:Chaumi%C3%A8re_normande_(1885)_de_Claude_Monet_(W_1023)_-_Kunsthaus_Zurich.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_143914564.jpg",
     "sha256": "021c1d5dd1fd79b6f141702a12e6691424ca74f69c7b88900b02e25a7e5eb585",
     "width": 1200,
@@ -7356,7 +7765,9 @@
     "wikidata_ids": [
       "Q124252687"
     ],
-    "groups": [],
+    "groups": [
+      46
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -7374,6 +7785,38 @@
         "Kunsthaus Zürich"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chaumi%C3%A8re_normande_(1885)_de_Claude_Monet_(W_1023)_-_Kunsthaus_Zurich.jpg",
+      "source_revision_id": 1303954803,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q124252687"
+      ],
+      "inventory_numbers": [
+        "1984/0014"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_79433228",
+          "distance": 20
+        },
+        {
+          "id": "Commons_105270166",
+          "distance": 22
+        },
+        {
+          "id": "NGA_46657",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 46
     }
   },
   {
@@ -7524,8 +7967,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French,_Paris_1840%E2%80%931926_Giverny)_-_Haystacks_(Effect_of_Snow_and_Sun)_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_22007598.jpg",
     "sha256": "a1058ecd1d053a64236ea1bbb6fca843f0f94fd37ea046d68f42cf18dad4db1d",
     "width": 1280,
@@ -7534,7 +7977,9 @@
     "wikidata_ids": [
       "Q19905211"
     ],
-    "groups": [],
+    "groups": [
+      51
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -7552,6 +7997,38 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French,_Paris_1840%E2%80%931926_Giverny)_-_Haystacks_(Effect_of_Snow_and_Sun)_-_Google_Art_Project.jpg",
+      "source_revision_id": 1126697235,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q19905211"
+      ],
+      "inventory_numbers": [
+        "29.100.109"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_100191",
+          "distance": 16
+        },
+        {
+          "id": "Commons_121572893",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79004036",
+          "distance": 18
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 51
     }
   },
   {
@@ -7669,9 +8146,9 @@
     "museum": "Index collections (not verified current location): J. Paul Getty Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French_-_Wheatstacks,_Snow_Effect,_Morning_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_22178614.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_22178614.jpg",
     "sha256": "64fa35681e8447eaadb4a7d16ff4dec6d428a4b693c2547ef03654a327decb51",
     "width": 1280,
     "height": 825,
@@ -7697,7 +8174,8 @@
         "J. Paul Getty Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_121572893"
   },
   {
     "id": "Commons_24665512",
@@ -8037,8 +8515,8 @@
     "museum": "Index collections (not verified current location): Pérez Simón Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Antibes.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_81496740.jpg",
     "sha256": "83ea00b7e6f80e01998ab6bb408736c84f5265017f2186f612f3fee04f318984",
     "width": 1280,
@@ -8047,7 +8525,9 @@
     "wikidata_ids": [
       "Q66625806"
     ],
-    "groups": [],
+    "groups": [
+      49
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -8063,6 +8543,36 @@
         "Pérez Simón Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Antibes.jpg",
+      "source_revision_id": 1304798925,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q66625806"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_81706967",
+          "distance": 16
+        },
+        {
+          "id": "NGA_142268",
+          "distance": 18
+        },
+        {
+          "id": "Commons_45589856",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 49
     }
   },
   {
@@ -8255,9 +8765,9 @@
     "museum": "Index collections (not verified current location): 國家藝廊",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Au_Bord_de_la_Seine,_pr%C3%A8s_de_V%C3%A9theuil.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_155827.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_155827.jpg",
     "sha256": "59fd5715b7d6cbafcef107a5e9ac1e2a1bfe000691e7b75ba0c4a790569dafe5",
     "width": 1280,
     "height": 877,
@@ -8283,7 +8793,8 @@
         "國家藝廊"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "NGA_46652"
   },
   {
     "id": "Commons_53831157",
@@ -8292,8 +8803,8 @@
     "museum": "Index collections (not verified current location): High Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Automne_sur_la_Seine_Argenteuil_(1873).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_53831157.jpg",
     "sha256": "4ef102b6e0fb3c4c561d95d6dfc1c3c2436a0abc5425f5711664d19f990fe0c2",
     "width": 1280,
@@ -8302,7 +8813,9 @@
     "wikidata_ids": [
       "Q50766796"
     ],
-    "groups": [],
+    "groups": [
+      47
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -8320,6 +8833,38 @@
         "High Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Automne_sur_la_Seine_Argenteuil_(1873).jpg",
+      "source_revision_id": 1257328203,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50766796"
+      ],
+      "inventory_numbers": [
+        "2000.205"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "SLAM_7056",
+          "distance": 18
+        },
+        {
+          "id": "Commons_141151696",
+          "distance": 20
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 47
     }
   },
   {
@@ -8503,8 +9048,8 @@
     "museum": "Index collections (not verified current location): Artizon Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile,_Rain_Effect.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_2026690.jpg",
     "sha256": "29bb18e670b12d594a6d348bbbcf770c49f14925ed535ccd8d11bd27f1d2aa6c",
     "width": 1059,
@@ -8513,7 +9058,9 @@
     "wikidata_ids": [
       "Q124254551"
     ],
-    "groups": [],
+    "groups": [
+      44
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -8529,6 +9076,36 @@
         "Artizon Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile,_Rain_Effect.jpg",
+      "source_revision_id": 1126697469,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q124254551"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 18
+        },
+        {
+          "id": "Commons_5791927",
+          "distance": 18
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 44
     }
   },
   {
@@ -8538,8 +9115,8 @@
     "museum": "Index collections (not verified current location): Musée Rodin",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile_-_Mus%C3%A9e_Rodin.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_80866287.jpg",
     "sha256": "fd3cde3cd4d5ace2bfd681ef864425e8be2e4a3fd857db519485725d4877bf95",
     "width": 1280,
@@ -8548,7 +9125,9 @@
     "wikidata_ids": [
       "Q65965438"
     ],
-    "groups": [],
+    "groups": [
+      44
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -8566,6 +9145,38 @@
         "Musée Rodin"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile_-_Mus%C3%A9e_Rodin.jpg",
+      "source_revision_id": 1183983149,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q65965438"
+      ],
+      "inventory_numbers": [
+        "P.7329"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_21897502",
+          "distance": 16
+        },
+        {
+          "id": "NGA_46524",
+          "distance": 18
+        },
+        {
+          "id": "Commons_189209668",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 44
     }
   },
   {
@@ -9109,9 +9720,9 @@
     "museum": "Index collections (not verified current location): Musée Marmottan Monet",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Bras_de_Seine_pr%C3%A8s_de_Giverny,_soleil_levant_-_Mus%C3%A9e_Marmottan-Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_79059073.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_79059073.jpg",
     "sha256": "abff2c1fedaf39af7137c5488506cc8c8216dc450ce4b697f6be9e774296b60e",
     "width": 1280,
     "height": 1248,
@@ -9137,7 +9748,8 @@
         "Musée Marmottan Monet"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_1169962"
   },
   {
     "id": "Commons_109298734",
@@ -9146,8 +9758,8 @@
     "museum": "Index collections (not verified current location): Pérez Simón Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil_-_P%C3%A9rez_Sim%C3%B3n_Collection.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_109298734.jpg",
     "sha256": "a9da5f9d5f0db6841502af1086ad6d8ce1140bc8456488aa9832ea7a13c2c92d",
     "width": 1280,
@@ -9156,7 +9768,9 @@
     "wikidata_ids": [
       "Q108274731"
     ],
-    "groups": [],
+    "groups": [
+      47
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -9172,6 +9786,36 @@
         "Pérez Simón Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil_-_P%C3%A9rez_Sim%C3%B3n_Collection.jpg",
+      "source_revision_id": 1175700830,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q108274731"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_185239051",
+          "distance": 18
+        },
+        {
+          "id": "Commons_81706967",
+          "distance": 18
+        },
+        {
+          "id": "AIC_20701",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 47
     }
   },
   {
@@ -10251,8 +10895,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Coin_du_bassin_aux_nymph%C3%A9as_(W_1880).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_112591595.jpg",
     "sha256": "6b66ff55a9b799204b6c360361bf1095a89f62bfc63cbdebe02260c12987f2d1",
     "width": 1280,
@@ -10261,7 +10905,9 @@
     "wikidata_ids": [
       "Q136341511"
     ],
-    "groups": [],
+    "groups": [
+      50
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -10273,6 +10919,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Coin_du_bassin_aux_nymph%C3%A9as_(W_1880).jpg",
+      "source_revision_id": 1088498007,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q136341511"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_14630",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46656",
+          "distance": 20
+        },
+        {
+          "id": "NGA_74796",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 50
     }
   },
   {
@@ -10395,8 +11071,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Entr%C3%A9e_de_Giverny_en_hiver,_soleil_couchant.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_28978524.jpg",
     "sha256": "835b796d2263d2d43c4b2f9e3b4d2c64bf04d95fad47ea993636e5d48a5e56f0",
     "width": 1123,
@@ -10405,7 +11081,9 @@
     "wikidata_ids": [
       "Q50819939"
     ],
-    "groups": [],
+    "groups": [
+      42
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -10417,6 +11095,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Entr%C3%A9e_de_Giverny_en_hiver,_soleil_couchant.jpg",
+      "source_revision_id": 1307463863,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50819939"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_189209657",
+          "distance": 16
+        },
+        {
+          "id": "NGA_71550",
+          "distance": 18
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 42
     }
   },
   {
@@ -10640,8 +11348,8 @@
     "museum": "Index collections (not verified current location): Hungarian National Gallery; Museum of Fine Arts, Budapest",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Flowering_Plum_Trees_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_21879112.jpg",
     "sha256": "00f0e23be4b7dbc3bc4003a4e94eeae80bd75ed5e0b2047783225803d15a4386",
     "width": 1280,
@@ -10650,7 +11358,9 @@
     "wikidata_ids": [
       "Q28777011"
     ],
-    "groups": [],
+    "groups": [
+      45
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -10670,6 +11380,38 @@
         "Museum of Fine Arts, Budapest"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Flowering_Plum_Trees_-_Google_Art_Project.jpg",
+      "source_revision_id": 1309059213,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q28777011"
+      ],
+      "inventory_numbers": [
+        "266.B"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "CMA_135382",
+          "distance": 20
+        },
+        {
+          "id": "Commons_36187633",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15818",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 45
     }
   },
   {
@@ -10893,8 +11635,8 @@
     "museum": "Index collections (not verified current location): Museum of Modern Art, Ibaraki",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Grotte_de_Port-Domois.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_28369633.jpg",
     "sha256": "bccbd3c7ceb12d9d9eda3bffff2302394c4f50bd905a8a3020227a00063a975e",
     "width": 1132,
@@ -10903,7 +11645,9 @@
     "wikidata_ids": [
       "Q71715439"
     ],
-    "groups": [],
+    "groups": [
+      44
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -10921,6 +11665,38 @@
         "Museum of Modern Art, Ibaraki"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Grotte_de_Port-Domois.jpg",
+      "source_revision_id": 1117097653,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q71715439"
+      ],
+      "inventory_numbers": [
+        "O-236"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_21856258",
+          "distance": 18
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        },
+        {
+          "id": "Commons_22136032",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 44
     }
   },
   {
@@ -11068,9 +11844,9 @@
     "museum": "Index collections (not verified current location): Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks,_end_of_Summer_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_21880325.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_21880325.jpg",
     "sha256": "f81ccff74323b4be598405fa3c858024bb9c4a50eae9dfbb64a54f49e5278cb0",
     "width": 1280,
     "height": 753,
@@ -11097,7 +11873,8 @@
         "Musée d'Orsay"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_185239051"
   },
   {
     "id": "Commons_95055586",
@@ -11106,8 +11883,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_95055586.jpg",
     "sha256": "637a2e69054690875cb54b4d97c921d3fc67d995a2209ce22bfaf985f58ae660",
     "width": 1280,
@@ -11116,7 +11893,9 @@
     "wikidata_ids": [
       "Q47774660"
     ],
-    "groups": [],
+    "groups": [
+      51
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -11134,6 +11913,38 @@
         "Impressionism: The Hasso Plattner Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks.jpg",
+      "source_revision_id": 1126698206,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q47774660"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-26"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 20
+        },
+        {
+          "id": "Commons_1868619",
+          "distance": 20
+        },
+        {
+          "id": "Commons_23878728",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 51
     }
   },
   {
@@ -11143,9 +11954,9 @@
     "museum": "Index collections (not verified current location): Ohara Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_22491623.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_22491623.jpg",
     "sha256": "f43593e4eb627b9afea580f0e55ac3b7c956f81677cbcfa2541a88aa37f543bb",
     "width": 1280,
     "height": 1026,
@@ -11171,7 +11982,8 @@
         "Ohara Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_115531599"
   },
   {
     "id": "Commons_87254454",
@@ -11180,8 +11992,8 @@
     "museum": "Index collections (not verified current location): Michele & Donald D'Amour Museum of Fine Arts",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks_-_Springfield,_MA_museum.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_87254454.jpg",
     "sha256": "7cb91bb9b71b0effca0486fd9b90950eb18a26a9a3c274527c626eb0abc8b8d2",
     "width": 1280,
@@ -11190,7 +12002,9 @@
     "wikidata_ids": [
       "Q85567623"
     ],
-    "groups": [],
+    "groups": [
+      51
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -11208,6 +12022,38 @@
         "Michele & Donald D'Amour Museum of Fine Arts"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks_-_Springfield,_MA_museum.jpg",
+      "source_revision_id": 1307410083,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q85567623"
+      ],
+      "inventory_numbers": [
+        "44.06"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_178254",
+          "distance": 18
+        },
+        {
+          "id": "NGA_46652",
+          "distance": 18
+        },
+        {
+          "id": "AIC_108583",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 51
     }
   },
   {
@@ -11256,8 +12102,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hiver_%C3%A0_Giverny_(1886).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_179851880.jpg",
     "sha256": "f5dc04f0f837d26f4a0cb07ae832f02d5f07278bd9b2b7cd7c71444646060044",
     "width": 1280,
@@ -11266,7 +12112,9 @@
     "wikidata_ids": [
       "Q136956854"
     ],
-    "groups": [],
+    "groups": [
+      42
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -11278,6 +12126,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hiver_%C3%A0_Giverny_(1886).jpg",
+      "source_revision_id": 1141647884,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q136956854"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_189209657",
+          "distance": 20
+        },
+        {
+          "id": "SLAM_7822",
+          "distance": 20
+        },
+        {
+          "id": "AIC_100191",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 42
     }
   },
   {
@@ -14208,9 +15086,9 @@
     "museum": "Index collections (not verified current location): Paul G. Allen Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_palais_da_Mula.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_36880210.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_36880210.jpg",
     "sha256": "02469578817ac3542e859cedad7c2b9240b1c0ebc6e8eea7b4efdc8aa9ea5e0f",
     "width": 1280,
     "height": 889,
@@ -14234,7 +15112,8 @@
         "Paul G. Allen Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "NGA_46657"
   },
   {
     "id": "Commons_2000548",
@@ -15115,8 +15994,8 @@
     "museum": "Index collections (not verified current location): Pushkin Museum of Fine Arts",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meule_pr%C3%A8s_de_Giverny_(1889)_-_Pushkin_Museum_%D0%96-3398.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_115531599.jpg",
     "sha256": "f2ffc3c610734ba469ca6a9c203d796188a3c1132849fb84039e3b1c7b10432e",
     "width": 1280,
@@ -15125,7 +16004,9 @@
     "wikidata_ids": [
       "Q3696344"
     ],
-    "groups": [],
+    "groups": [
+      51
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -15145,6 +16026,40 @@
         "Pushkin Museum of Fine Arts"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meule_pr%C3%A8s_de_Giverny_(1889)_-_Pushkin_Museum_%D0%96-3398.jpg",
+      "source_revision_id": 1126699343,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q3696344"
+      ],
+      "inventory_numbers": [
+        "GMNZI: 370",
+        "ГМНЗИ: 370",
+        "Ж-3398"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_189209668",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21856167",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46655",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 51
     }
   },
   {
@@ -15154,8 +16069,8 @@
     "museum": "Index collections (not verified current location): National Gallery of Australia",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meules,_milieu_du_jour_(Haystacks,_midday)_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_22267680.jpg",
     "sha256": "a43e398de912d527d2ad8adeb214f1fb4a033ad229462ccca27972dcc4b14e11",
     "width": 1280,
@@ -15164,7 +16079,9 @@
     "wikidata_ids": [
       "Q48610629"
     ],
-    "groups": [],
+    "groups": [
+      51
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -15182,6 +16099,38 @@
         "National Gallery of Australia"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meules,_milieu_du_jour_(Haystacks,_midday)_-_Google_Art_Project.jpg",
+      "source_revision_id": 1135007170,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q48610629"
+      ],
+      "inventory_numbers": [
+        "NGA 79.16"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_130727246",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15800",
+          "distance": 22
+        },
+        {
+          "id": "Commons_31697395",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 51
     }
   },
   {
@@ -15458,8 +16407,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Kimbell Art Museum; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nature_morte_au_melon_d%E2%80%99Espagne.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_77747453.jpg",
     "sha256": "16a72728ce0f38ad6edd953d3886f17a9be4e06d88a10ced4723dc644f425429",
     "width": 1280,
@@ -15468,7 +16417,9 @@
     "wikidata_ids": [
       "Q108479165"
     ],
-    "groups": [],
+    "groups": [
+      43
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -15490,6 +16441,38 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nature_morte_au_melon_d%E2%80%99Espagne.jpg",
+      "source_revision_id": 1126699493,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q108479165"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-07"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_18843520",
+          "distance": 20
+        },
+        {
+          "id": "Commons_7298555",
+          "distance": 20
+        },
+        {
+          "id": "NGA_66425",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 43
     }
   },
   {
@@ -15569,8 +16552,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nympheas_en_fleur.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_68923679.jpg",
     "sha256": "d429175b1a1e8938e05dc227f568eb1dfb8223e5c0603cdfdd9a5b33dc964747",
     "width": 1280,
@@ -15579,7 +16562,9 @@
     "wikidata_ids": [
       "Q115801348"
     ],
-    "groups": [],
+    "groups": [
+      50
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -15591,6 +16576,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nympheas_en_fleur.jpg",
+      "source_revision_id": 1306897812,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q115801348"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_15809",
+          "distance": 22
+        },
+        {
+          "id": "AIC_16544",
+          "distance": 22
+        },
+        {
+          "id": "Commons_151580852",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 50
     }
   },
   {
@@ -16488,9 +17503,9 @@
     "museum": "Index collections (not verified current location): Dallas Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars,_Pink_Effect_-_2019.67.14.McD_-_Dallas_Museum_of_Art.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_85071401.jpg",
+    "status": "review_version",
+    "notes": "2026-12-06视觉复核：含大幅实体画框，本轮选用无画框的杨树图像；保留待版本复核。",
+    "file": "assets/review/commons/Commons_85071401.jpg",
     "sha256": "7e413b0de22ef0905df9bcbc2ee4713f927dc84ca58353020e242d08885a6ac6",
     "width": 1280,
     "height": 1575,
@@ -16525,8 +17540,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_(Autumn)_II.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_2327306.jpg",
     "sha256": "02324764be17e1190d3e914363ae310262f6af3691b4e521ee7ba941fd333a7c",
     "width": 1280,
@@ -16535,7 +17550,9 @@
     "wikidata_ids": [
       "Q49468199"
     ],
-    "groups": [],
+    "groups": [
+      48
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -16547,6 +17564,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_(Autumn)_II.JPG",
+      "source_revision_id": 1134959011,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q49468199"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_117416219",
+          "distance": 22
+        },
+        {
+          "id": "Commons_90512468",
+          "distance": 22
+        },
+        {
+          "id": "AIC_14598",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 48
     }
   },
   {
@@ -16601,8 +17648,8 @@
     "museum": "Index collections (not verified current location): Museum of Modern Art; Art Institute of Chicago",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_at_Giverny,_Sunrise.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_17625553.jpg",
     "sha256": "a50ccee84293549032cf81e3790a18ce48276652a6856e483f552b876cf0b4da",
     "width": 1280,
@@ -16611,7 +17658,9 @@
     "wikidata_ids": [
       "Q50818935"
     ],
-    "groups": [],
+    "groups": [
+      48
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -16631,6 +17680,38 @@
         "Art Institute of Chicago"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_at_Giverny,_Sunrise.jpg",
+      "source_revision_id": 1092971188,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50818935"
+      ],
+      "inventory_numbers": [
+        "617.51"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_14624",
+          "distance": 20
+        },
+        {
+          "id": "Commons_1868619",
+          "distance": 20
+        },
+        {
+          "id": "Commons_36198971",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 48
     }
   },
   {
@@ -16901,8 +17982,8 @@
     "museum": "Index collections (not verified current location): Yale University Art Gallery",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Port-Domois,_Belle-Isle_-_1983.7.10_-_Yale_University_Art_Gallery.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_80548168.jpg",
     "sha256": "d9064878bd671d0899196aaf5157fb884aba29bfee38adfdc15156405245c95c",
     "width": 1280,
@@ -16911,7 +17992,9 @@
     "wikidata_ids": [
       "Q49221952"
     ],
-    "groups": [],
+    "groups": [
+      44
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -16929,6 +18012,38 @@
         "Yale University Art Gallery"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Port-Domois,_Belle-Isle_-_1983.7.10_-_Yale_University_Art_Gallery.jpg",
+      "source_revision_id": 1190041225,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q49221952"
+      ],
+      "inventory_numbers": [
+        "1983.7.10"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_71550",
+          "distance": 20
+        },
+        {
+          "id": "AIC_81540",
+          "distance": 22
+        },
+        {
+          "id": "Commons_22009532",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 44
     }
   },
   {
@@ -18044,8 +19159,8 @@
     "museum": "Index collections (not verified current location): Clark Art Institute",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Spring_in_Giverny_(1890).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_115527502.jpg",
     "sha256": "2905604727d4032cab6d7f1248577c5484ad068233c42986f89c9a34aba9c3c9",
     "width": 1280,
@@ -18054,7 +19169,9 @@
     "wikidata_ids": [
       "Q104774128"
     ],
-    "groups": [],
+    "groups": [
+      45
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -18072,6 +19189,38 @@
         "Clark Art Institute"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Spring_in_Giverny_(1890).jpg",
+      "source_revision_id": 955471479,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q104774128"
+      ],
+      "inventory_numbers": [
+        "1955.616"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_4783",
+          "distance": 18
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 45
     }
   },
   {
@@ -20151,8 +21300,8 @@
     "museum": "Index collections (not verified current location): Museum of Grenoble; Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Argenteuil_1873.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_42095742.jpg",
     "sha256": "47f8422a7ca778e2a09e67d3778712095697501c5529d675b44078b689bb38ae",
     "width": 1000,
@@ -20161,7 +21310,9 @@
     "wikidata_ids": [
       "Q17492292"
     ],
-    "groups": [],
+    "groups": [
+      47
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -20182,6 +21333,39 @@
         "Musée d'Orsay"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Argenteuil_1873.jpg",
+      "source_revision_id": 1257328215,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q17492292"
+      ],
+      "inventory_numbers": [
+        "DG 2011-1-1",
+        "RF 1951 13"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_52187",
+          "distance": 18
+        },
+        {
+          "id": "AIC_97933",
+          "distance": 22
+        },
+        {
+          "id": "Commons_189209657",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 47
     }
   },
   {
@@ -20231,8 +21415,8 @@
     "museum": "Index collections (not verified current location): Columbus Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Port-Villez_(c._1883-90).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_15989711.jpg",
     "sha256": "df16cda1ea39ecbee4960fa5333d6333bd68207bfd4d0c946d7b343329c14877",
     "width": 1280,
@@ -20241,7 +21425,9 @@
     "wikidata_ids": [
       "Q20854513"
     ],
-    "groups": [],
+    "groups": [
+      47
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -20259,6 +21445,38 @@
         "Columbus Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Port-Villez_(c._1883-90).jpg",
+      "source_revision_id": 1250618946,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q20854513"
+      ],
+      "inventory_numbers": [
+        "1991.001.043"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_12777205",
+          "distance": 20
+        },
+        {
+          "id": "Commons_68950889",
+          "distance": 20
+        },
+        {
+          "id": "AIC_86998",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 47
     }
   },
   {
@@ -21794,8 +23012,8 @@
     "museum": "Index collections (not verified current location): The Frick Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil_en_hiver.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_26792573.jpg",
     "sha256": "516a0668ce3a89afe54fdbadc76957866a868bfd7212197c5ebd8812b00a3876",
     "width": 1280,
@@ -21804,7 +23022,9 @@
     "wikidata_ids": [
       "Q19857354"
     ],
-    "groups": [],
+    "groups": [
+      42
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -21822,6 +23042,38 @@
         "The Frick Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil_en_hiver.jpg",
+      "source_revision_id": 1185707100,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q19857354"
+      ],
+      "inventory_numbers": [
+        "1942.1.146"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_52187",
+          "distance": 18
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        },
+        {
+          "id": "CMA_130391",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 42
     }
   },
   {
@@ -26172,8 +27424,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_effet_de_neige_a_giverny.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_74330578.jpg",
     "sha256": "8a6910ad14aec2bda98b5c572e5e7853e6124eea7e41ccc2dd60d3b84b838347",
     "width": 1280,
@@ -26182,7 +27434,9 @@
     "wikidata_ids": [
       "Q67197234"
     ],
-    "groups": [],
+    "groups": [
+      42
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -26194,6 +27448,36 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_effet_de_neige_a_giverny.jpg",
+      "source_revision_id": 1126708520,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q67197234"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_90512468",
+          "distance": 16
+        },
+        {
+          "id": "Commons_21924670",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16544",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 42
     }
   },
   {
@@ -26234,8 +27518,8 @@
     "museum": "Index collections (not verified current location): Ann & Gordon Getty Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_lavacourt_lhiver024754).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_124059640.jpg",
     "sha256": "092ef171a33595ce5d49b92d765148109f1546779a7e3cf3c10f159e163bc95e",
     "width": 1280,
@@ -26244,7 +27528,9 @@
     "wikidata_ids": [
       "Q114711470"
     ],
-    "groups": [],
+    "groups": [
+      42
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -26260,6 +27546,36 @@
         "Ann & Gordon Getty Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_lavacourt_lhiver024754).jpg",
+      "source_revision_id": 1305373432,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q114711470"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_14598",
+          "distance": 20
+        },
+        {
+          "id": "Commons_30333861",
+          "distance": 20
+        },
+        {
+          "id": "NGA_45872",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 42
     }
   },
   {
@@ -30347,8 +31663,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-23_Monet_Unter-den-Pappeln_1.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_106018216.jpg",
     "sha256": "cc9c183da2d56b76598e7b879b4fe65259e1bbeed33f9456b01faff7c9bff007",
     "width": 1280,
@@ -30357,7 +31673,9 @@
     "wikidata_ids": [
       "Q108479179"
     ],
-    "groups": [],
+    "groups": [
+      48
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -30377,6 +31695,38 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-23_Monet_Unter-den-Pappeln_1.jpg",
+      "source_revision_id": 1295120559,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q108479179"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-23"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_16579",
+          "distance": 22
+        },
+        {
+          "id": "Commons_155884",
+          "distance": 22
+        },
+        {
+          "id": "Commons_18843520",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 48
     }
   },
   {
@@ -30386,8 +31736,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Durand-Ruel & Cie.; Museum Barberini; Museum of Fine Arts Boston",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-25_Monet_Antibes-das-Fort_1.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_106018158.jpg",
     "sha256": "8212f57fe5aa0177e009edc3da31e9e4118051b34c1af34cf37443f318992627",
     "width": 1280,
@@ -30396,7 +31746,9 @@
     "wikidata_ids": [
       "Q46731104"
     ],
-    "groups": [],
+    "groups": [
+      49
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -30420,6 +31772,38 @@
         "Museum of Fine Arts Boston"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-25_Monet_Antibes-das-Fort_1.jpg",
+      "source_revision_id": 1185664864,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q46731104"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-25"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_22136032",
+          "distance": 14
+        },
+        {
+          "id": "Commons_29674708",
+          "distance": 20
+        },
+        {
+          "id": "Commons_44758348",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 49
     }
   },
   {
@@ -30691,8 +32075,8 @@
     "museum": "Index collections (not verified current location): High Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Maisons_au_bord_de_la_route_by_Claude_Monet,_1885.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_82014208.jpg",
     "sha256": "8a09d114651581dea4c6ad56a8c16696cf5d749518b520aed20f38f22b239dae",
     "width": 1057,
@@ -30701,7 +32085,9 @@
     "wikidata_ids": [
       "Q117435200"
     ],
-    "groups": [],
+    "groups": [
+      46
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -30719,6 +32105,38 @@
         "High Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maisons_au_bord_de_la_route_by_Claude_Monet,_1885.jpg",
+      "source_revision_id": 1197125597,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q117435200"
+      ],
+      "inventory_numbers": [
+        "2019.152"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16571",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16579",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 46
     }
   },
   {
@@ -30989,8 +32407,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Bordighera_1884.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_107553550.jpg",
     "sha256": "1db208b943b7067284e43cbf80e2a8fef9bfcbb7514f444040f83a8f2bda696b",
     "width": 1280,
@@ -31000,7 +32418,9 @@
       "Q107529468",
       "Q67168675"
     ],
-    "groups": [],
+    "groups": [
+      49
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -31020,6 +32440,39 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Bordighera_1884.jpg",
+      "source_revision_id": 1295122020,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q107529468",
+        "Q67168675"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-13"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_16564",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15814",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 49
     }
   },
   {
@@ -32454,8 +33907,8 @@
     "museum": "Index collections (not verified current location): Joslyn Art Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Small_Country_Farm_at_Bordighera_(Un_coin_de_ferme_%C3%A0_Bordighera),_1884.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_79326649.jpg",
     "sha256": "e8bf34b2853b11cf3cc44cdc22c386085641b9689768f396bb1daa14b31b6b81",
     "width": 1000,
@@ -32464,7 +33917,9 @@
     "wikidata_ids": [
       "Q67220780"
     ],
-    "groups": [],
+    "groups": [
+      49
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -32482,6 +33937,38 @@
         "Joslyn Art Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Small_Country_Farm_at_Bordighera_(Un_coin_de_ferme_%C3%A0_Bordighera),_1884.jpg",
+      "source_revision_id": 1122144083,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q67220780"
+      ],
+      "inventory_numbers": [
+        "1943.39"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_20701",
+          "distance": 18
+        },
+        {
+          "id": "NGA_61375",
+          "distance": 20
+        },
+        {
+          "id": "Commons_106018412",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 49
     }
   },
   {
@@ -32714,9 +34201,9 @@
     "museum": "Index collections (not verified current location): Santa Barbara Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Villas_in_Bordighera,_1884.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
-    "file": "assets/artworks/commons/Commons_79326125.jpg",
+    "status": "review_near_duplicate",
+    "notes": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。",
+    "file": "assets/review/commons/Commons_79326125.jpg",
     "sha256": "db1e2294f5ba4a0c4bc45f3aa26afd0d9d9eb755392ecaed4639eef43491b925",
     "width": 1200,
     "height": 953,
@@ -32742,7 +34229,8 @@
         "Santa Barbara Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
-    }
+    },
+    "similar_to": "Commons_21880400"
   },
   {
     "id": "Commons_9961074",
@@ -45531,8 +47019,8 @@
     "museum": "Index collections (not verified current location): Philadelphia Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Poplars_on_the_Bank_of_the_Epte_River_(Claude_Monet,_1891).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_53525396.jpg",
     "sha256": "808f55c9cfd212df7ee166cdddf870a04e5ab2d2bde37132a4558bdaea23b854",
     "width": 962,
@@ -45541,7 +47029,9 @@
     "wikidata_ids": [
       "Q20809479"
     ],
-    "groups": [],
+    "groups": [
+      48
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -45559,6 +47049,38 @@
         "Philadelphia Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poplars_on_the_Bank_of_the_Epte_River_(Claude_Monet,_1891).jpg",
+      "source_revision_id": 1019507854,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q20809479"
+      ],
+      "inventory_numbers": [
+        "1954-66-8"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "AIC_20701",
+          "distance": 18
+        },
+        {
+          "id": "Commons_139615640",
+          "distance": 20
+        },
+        {
+          "id": "Commons_29920532",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 48
     }
   },
   {
@@ -46442,8 +47964,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Spring_(Fruit_Trees_in_Bloom)_MET_DT1902.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_57670802.jpg",
     "sha256": "d4a721e999845979b80f9b577dd277b06617ab84716c04209f0715d1c9d5f61f",
     "width": 1280,
@@ -46452,7 +47974,9 @@
     "wikidata_ids": [
       "Q19912572"
     ],
-    "groups": [],
+    "groups": [
+      45
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -46470,6 +47994,38 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spring_(Fruit_Trees_in_Bloom)_MET_DT1902.jpg",
+      "source_revision_id": 1257327809,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "CC0",
+      "wikidata_ids": [
+        "Q19912572"
+      ],
+      "inventory_numbers": [
+        "26.186.1"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_7175900",
+          "distance": 18
+        },
+        {
+          "id": "NGA_46652",
+          "distance": 18
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 45
     }
   },
   {
@@ -46517,8 +48073,8 @@
     "museum": "Index collections (not verified current location): Wallraf–Richartz Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Springtime_near_V%C3%A9theuil_-_Claude_Monet_-_Wallraf-Richartz_Museum_-_Cologne_-_Germany_2017.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_61455796.jpg",
     "sha256": "4fd6aa797a5a6b1c613fc2cceeafc97da0fe77c51657dc5f7c45c099f31a959f",
     "width": 1280,
@@ -46527,7 +48083,9 @@
     "wikidata_ids": [
       "Q116213360"
     ],
-    "groups": [],
+    "groups": [
+      45
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -46545,6 +48103,38 @@
         "Wallraf–Richartz Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Springtime_near_V%C3%A9theuil_-_Claude_Monet_-_Wallraf-Richartz_Museum_-_Cologne_-_Germany_2017.jpg",
+      "source_revision_id": 895010630,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q116213360"
+      ],
+      "inventory_numbers": [
+        "WRM 3620"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "CMA_125234",
+          "distance": 20
+        },
+        {
+          "id": "CMA_135382",
+          "distance": 20
+        },
+        {
+          "id": "Commons_15418936",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 45
     }
   },
   {
@@ -46592,8 +48182,8 @@
     "museum": "Index collections (not verified current location): Calouste Gulbenkian Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Melon_Claude_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_39924282.jpg",
     "sha256": "516452f6d614b595cc39281a29cab1f174d769e7e1770105072ce42a9e27a227",
     "width": 1280,
@@ -46602,7 +48192,9 @@
     "wikidata_ids": [
       "Q10335777"
     ],
-    "groups": [],
+    "groups": [
+      43
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -46620,6 +48212,38 @@
         "Calouste Gulbenkian Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Melon_Claude_Monet.jpg",
+      "source_revision_id": 1257328388,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q10335777"
+      ],
+      "inventory_numbers": [
+        "Inv 450"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "NGA_46658",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16560",
+          "distance": 20
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 43
     }
   },
   {
@@ -47255,8 +48879,8 @@
     "museum": "Index collections (not verified current location): Städel Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_House_on_the_River_Zaan_in_Zaandam.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_9028621.jpg",
     "sha256": "4ac64e50f4dbfde93f419c76953704e411c78c779c5c69b0d5bc73bed8a32eae",
     "width": 1280,
@@ -47265,7 +48889,9 @@
     "wikidata_ids": [
       "Q50775663"
     ],
-    "groups": [],
+    "groups": [
+      46
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -47283,6 +48909,38 @@
         "Städel Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_House_on_the_River_Zaan_in_Zaandam.jpg",
+      "source_revision_id": 1308360668,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50775663"
+      ],
+      "inventory_numbers": [
+        "1385"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_81751002",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15826",
+          "distance": 22
+        },
+        {
+          "id": "Commons_113330414",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 46
     }
   },
   {
@@ -47387,8 +49045,8 @@
     "museum": "Index collections (not verified current location): Columbus Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Mediterranean_(Cap_d%27Antibes)_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-06逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复",
     "file": "assets/artworks/commons/Commons_51458449.jpg",
     "sha256": "30bce31fe23274e2b2985e5afcc420d6b682e35bd68824f9305b493bad4949d1",
     "width": 1280,
@@ -47397,7 +49055,9 @@
     "wikidata_ids": [
       "Q50532798"
     ],
-    "groups": [],
+    "groups": [
+      49
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -47415,6 +49075,38 @@
         "Columbus Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-06T20:26:02.721678+08:00",
+      "run_id": "window-20261206",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Mediterranean_(Cap_d%27Antibes)_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
+      "source_revision_id": 835127075,
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain",
+      "wikidata_ids": [
+        "Q50532798"
+      ],
+      "inventory_numbers": [
+        "1957.061.064"
+      ],
+      "identity_check": "Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts",
+      "historical_comparison": "SHA-256 and full/cropped pHash against 205 historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+      "nearest_historical": [
+        {
+          "id": "Commons_57395705",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15818",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "Inspected whole group; no new cropping, frames, or colour grading applied",
+      "group": 49
     }
   },
   {

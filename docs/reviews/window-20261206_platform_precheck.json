@@ -1,0 +1,353 @@
+{
+  "checked_at": "2026-12-06T12:18:33.097Z",
+  "cards_loaded": 58,
+  "scheduled_cards": 0,
+  "latest_recorded_post": {
+    "group": 41,
+    "title": "莫奈的岸边｜沙滩与海光",
+    "matching_cards": 1,
+    "observed_date": "2026-12-04 20:00",
+    "visible_in_manager": true
+  },
+  "history_checks": [
+    {
+      "group": 1,
+      "title": "莫奈的光｜睡莲与花园",
+      "matching_cards": 1,
+      "observed_date": "2026-09-21 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 2,
+      "title": "莫奈的光｜麦垛与时间",
+      "matching_cards": 1,
+      "observed_date": "2026-09-23 20:03",
+      "visible_in_manager": true
+    },
+    {
+      "group": 3,
+      "title": "莫奈的光｜雾中的城市",
+      "matching_cards": 1,
+      "observed_date": "2026-09-25 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 4,
+      "title": "莫奈的光｜海岸与风",
+      "matching_cards": 1,
+      "observed_date": "2026-09-27 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 5,
+      "title": "莫奈的光｜塞纳河与家园",
+      "matching_cards": 1,
+      "observed_date": "2026-09-29 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 6,
+      "title": "莫奈的光｜旅途中的光",
+      "matching_cards": 1,
+      "observed_date": "2026-10-01 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 7,
+      "title": "莫奈的早期笔触",
+      "matching_cards": 1,
+      "observed_date": "2026-10-03 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 8,
+      "title": "从讽刺画到素描",
+      "matching_cards": 1,
+      "observed_date": "2026-10-05 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 9,
+      "title": "莫奈的雾与花",
+      "matching_cards": 1,
+      "observed_date": "2026-10-07 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 10,
+      "title": "塞纳河边的莫奈",
+      "matching_cards": 1,
+      "observed_date": "2026-10-09 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 11,
+      "title": "莫奈的伦敦与鲁昂",
+      "matching_cards": 1,
+      "observed_date": "2026-10-11 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 12,
+      "title": "河岸边的日常光线",
+      "matching_cards": 0,
+      "visible_in_manager": false
+    },
+    {
+      "group": 13,
+      "title": "桥梁、雾气与倒影",
+      "matching_cards": 1,
+      "observed_date": "2026-10-15 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 14,
+      "title": "花园与水上的风景",
+      "matching_cards": 1,
+      "observed_date": "2026-10-17 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 15,
+      "title": "从静物到睡莲",
+      "matching_cards": 1,
+      "observed_date": "2026-10-19 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 16,
+      "title": "莫奈的花园｜水面与花径",
+      "matching_cards": 1,
+      "observed_date": "2026-10-21 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 17,
+      "title": "莫奈的田野｜麦垛与花海",
+      "matching_cards": 1,
+      "observed_date": "2026-10-23 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 18,
+      "title": "莫奈的旅途｜小镇与海岸",
+      "matching_cards": 1,
+      "observed_date": "2026-10-25 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 19,
+      "title": "莫奈的城市｜雾中的建筑",
+      "matching_cards": 1,
+      "observed_date": "2026-10-27 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 20,
+      "title": "莫奈的乡野｜树影与四季",
+      "matching_cards": 1,
+      "observed_date": "2026-10-29 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 21,
+      "title": "莫奈的海风｜帆影与潮汐",
+      "matching_cards": 1,
+      "observed_date": "2026-10-31 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 22,
+      "title": "莫奈画中人｜衣裙与目光",
+      "matching_cards": 1,
+      "observed_date": "2026-11-02 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 23,
+      "title": "莫奈的水边｜桥影与生活",
+      "matching_cards": 1,
+      "observed_date": "2026-11-04 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 24,
+      "title": "莫奈的观察｜日常里的光",
+      "matching_cards": 1,
+      "observed_date": "2026-11-06 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 25,
+      "title": "莫奈的冬日｜雪落无声",
+      "matching_cards": 1,
+      "observed_date": "2026-11-08 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 26,
+      "title": "莫奈的鲁昂｜一座教堂的光",
+      "matching_cards": 1,
+      "observed_date": "2026-11-10 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 27,
+      "title": "莫奈的海岸｜悬崖与潮声",
+      "matching_cards": 1,
+      "observed_date": "2026-11-12 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 28,
+      "title": "莫奈的杨树｜风与倒影",
+      "matching_cards": 1,
+      "observed_date": "2026-11-14 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 29,
+      "title": "莫奈的花瓶｜把花留在光里",
+      "matching_cards": 1,
+      "observed_date": "2026-11-16 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 30,
+      "title": "莫奈的南方｜棕榈与晴光",
+      "matching_cards": 1,
+      "observed_date": "2026-11-18 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 31,
+      "title": "莫奈的威尼斯｜水上的城",
+      "matching_cards": 1,
+      "observed_date": "2026-11-20 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 32,
+      "title": "莫奈的麦垛｜光的五种颜色",
+      "matching_cards": 1,
+      "observed_date": "2026-11-23 20:01",
+      "visible_in_manager": true
+    },
+    {
+      "group": 33,
+      "title": "莫奈的池塘｜睡莲与水色",
+      "matching_cards": 1,
+      "observed_date": "2026-11-24 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 34,
+      "title": "莫奈的车站｜蒸汽中的巴黎",
+      "matching_cards": 1,
+      "observed_date": "2026-11-25 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 35,
+      "title": "莫奈的荷兰｜风车与水岸",
+      "matching_cards": 1,
+      "observed_date": "2026-11-26 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 36,
+      "title": "莫奈的伦敦｜雾里的颜色",
+      "matching_cards": 1,
+      "observed_date": "2026-11-27 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 37,
+      "title": "莫奈的花径｜走进颜色里",
+      "matching_cards": 1,
+      "observed_date": "2026-11-30 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 38,
+      "title": "莫奈的花田｜草地上的红",
+      "matching_cards": 1,
+      "observed_date": "2026-12-01 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 39,
+      "title": "莫奈的衣裙｜人物与光",
+      "matching_cards": 1,
+      "observed_date": "2026-12-02 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 40,
+      "title": "莫奈的白帆｜水上的风",
+      "matching_cards": 1,
+      "observed_date": "2026-12-03 20:00",
+      "visible_in_manager": true
+    },
+    {
+      "group": 41,
+      "title": "莫奈的岸边｜沙滩与海光",
+      "matching_cards": 1,
+      "observed_date": "2026-12-04 20:00",
+      "visible_in_manager": true
+    }
+  ],
+  "new_title_matches": [
+    {
+      "group": 42,
+      "title": "莫奈的雪色｜冬天也有暖光",
+      "matches": 0
+    },
+    {
+      "group": 43,
+      "title": "莫奈的餐桌｜水果与茶香",
+      "matches": 0
+    },
+    {
+      "group": 44,
+      "title": "莫奈的礁石｜海浪的形状",
+      "matches": 0
+    },
+    {
+      "group": 45,
+      "title": "莫奈的春光｜树梢先知道",
+      "matches": 0
+    },
+    {
+      "group": 46,
+      "title": "莫奈的房屋｜风景里的日常",
+      "matches": 0
+    },
+    {
+      "group": 47,
+      "title": "莫奈的河流｜沿着塞纳散步",
+      "matches": 0
+    },
+    {
+      "group": 48,
+      "title": "莫奈的树影｜向天空生长",
+      "matches": 0
+    },
+    {
+      "group": 49,
+      "title": "莫奈的晴天｜地中海来信",
+      "matches": 0
+    },
+    {
+      "group": 50,
+      "title": "莫奈的睡莲｜水面上的停顿",
+      "matches": 0
+    },
+    {
+      "group": 51,
+      "title": "莫奈的麦垛｜季节留下颜色",
+      "matches": 0
+    }
+  ],
+  "caveat": "Visible management cards verify presence and displayed time; no inference for missing history or final approval. No account identity, metrics or unrelated notes copied."
+}

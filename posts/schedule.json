@@ -1148,6 +1148,266 @@
         "evidence_file": "docs/reviews/window-20261122_platform_schedule_check.json",
         "actual_publication_verified": false
       }
+    },
+    {
+      "group": 42,
+      "title": "莫奈的雪色｜冬天也有暖光",
+      "content": "道路、屋顶与远处的树，被雪轻轻覆盖。五幅冬景里，白色并不单调，还藏着蓝紫的影子和一点暖光。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_28978524.jpg",
+        "assets/artworks/commons/Commons_179851880.jpg",
+        "assets/artworks/commons/Commons_26792573.jpg",
+        "assets/artworks/commons/Commons_74330578.jpg",
+        "assets/artworks/commons/Commons_124059640.jpg"
+      ],
+      "schedule_at": "2026-12-07T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-42",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-07T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 43,
+      "title": "莫奈的餐桌｜水果与茶香",
+      "content": "把目光从河岸收回餐桌：茶具、水果与篮子，也能成为一幅画。五幅静物，看看莫奈怎样描绘日常的颜色。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_10810616.jpg",
+        "assets/artworks/commons/Commons_5397741.jpg",
+        "assets/artworks/commons/Commons_51462943.jpg",
+        "assets/artworks/commons/Commons_77747453.jpg",
+        "assets/artworks/commons/Commons_39924282.jpg"
+      ],
+      "schedule_at": "2026-12-08T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-43",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-08T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 44,
+      "title": "莫奈的礁石｜海浪的形状",
+      "content": "深色礁石伸向海面，浪花在岩缝间翻涌。五幅贝勒岛海景，停下来听一会儿画里的潮声。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_36198610.jpg",
+        "assets/artworks/commons/Commons_2026690.jpg",
+        "assets/artworks/commons/Commons_80866287.jpg",
+        "assets/artworks/commons/Commons_28369633.jpg",
+        "assets/artworks/commons/Commons_80548168.jpg"
+      ],
+      "schedule_at": "2026-12-09T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-44",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-09T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 45,
+      "title": "莫奈的春光｜树梢先知道",
+      "content": "树枝冒出新绿，花朵散在明亮的空气里。五幅春日风景，把季节刚刚苏醒的颜色留住。\n\n图片来源：Wikimedia Commons；公共领域及 CC0 开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_46657138.jpg",
+        "assets/artworks/commons/Commons_21879112.jpg",
+        "assets/artworks/commons/Commons_115527502.jpg",
+        "assets/artworks/commons/Commons_57670802.jpg",
+        "assets/artworks/commons/Commons_61455796.jpg"
+      ],
+      "schedule_at": "2026-12-10T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-45",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-10T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 46,
+      "title": "莫奈的房屋｜风景里的日常",
+      "content": "桥边、路旁与水岸，房屋安静地融进风景。五幅画里的屋舍，留着光，也留着生活的痕迹。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_19450123.jpg",
+        "assets/artworks/commons/Commons_19523020.jpg",
+        "assets/artworks/commons/Commons_143914564.jpg",
+        "assets/artworks/commons/Commons_82014208.jpg",
+        "assets/artworks/commons/Commons_9028621.jpg"
+      ],
+      "schedule_at": "2026-12-11T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-46",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-11T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 47,
+      "title": "莫奈的河流｜沿着塞纳散步",
+      "content": "河岸、村庄与树影，随着水面慢慢展开。五幅塞纳河风景，不赶路，只看光怎样经过。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_35581559.jpg",
+        "assets/artworks/commons/Commons_53831157.jpg",
+        "assets/artworks/commons/Commons_42095742.jpg",
+        "assets/artworks/commons/Commons_15989711.jpg",
+        "assets/artworks/commons/Commons_109298734.jpg"
+      ],
+      "schedule_at": "2026-12-14T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-47",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-14T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 48,
+      "title": "莫奈的树影｜向天空生长",
+      "content": "细长的树干把天空分成几段，叶色与倒影一起变化。五幅杨树，像一首缓缓展开的竖行诗。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_21970482.jpg",
+        "assets/artworks/commons/Commons_106018216.jpg",
+        "assets/artworks/commons/Commons_2327306.jpg",
+        "assets/artworks/commons/Commons_17625553.jpg",
+        "assets/artworks/commons/Commons_53525396.jpg"
+      ],
+      "schedule_at": "2026-12-15T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-48",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-15T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 49,
+      "title": "莫奈的晴天｜地中海来信",
+      "content": "海面、山坡与屋舍，在明亮的光里连成一片。五幅南方风景，把蓝与绿慢慢看进眼里。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_81496740.jpg",
+        "assets/artworks/commons/Commons_106018158.jpg",
+        "assets/artworks/commons/Commons_107553550.jpg",
+        "assets/artworks/commons/Commons_79326649.jpg",
+        "assets/artworks/commons/Commons_51458449.jpg"
+      ],
+      "schedule_at": "2026-12-16T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-49",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-16T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 50,
+      "title": "莫奈的睡莲｜水面上的停顿",
+      "content": "花朵、浮叶和倒影，铺成没有边界的水面。五幅睡莲，给忙碌的一天留一小段安静。\n\n图片来源：Wikimedia Commons；公共领域及 CC0 开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_189209685.jpg",
+        "assets/artworks/commons/Commons_189209688.jpg",
+        "assets/artworks/commons/Commons_189209450.jpg",
+        "assets/artworks/commons/Commons_112591595.jpg",
+        "assets/artworks/commons/Commons_68923679.jpg"
+      ],
+      "schedule_at": "2026-12-17T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-50",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-17T20:00:00+08:00"
+      }
+    },
+    {
+      "group": 51,
+      "title": "莫奈的麦垛｜季节留下颜色",
+      "content": "同样是麦垛，光线与季节却让画面各不相同。五幅田野里的堆垛，从暖色看到雪意。\n\n图片来源：Wikimedia Commons；公共领域开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_22007598.jpg",
+        "assets/artworks/commons/Commons_22267680.jpg",
+        "assets/artworks/commons/Commons_115531599.jpg",
+        "assets/artworks/commons/Commons_95055586.jpg",
+        "assets/artworks/commons/Commons_87254454.jpg"
+      ],
+      "schedule_at": "2026-12-18T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已复核并在主库占用本组；尚未上传，其他电脑禁止重传",
+      "submission_attempt": {
+        "attempt_id": "window-20261206-group-51",
+        "run_id": "window-20261206",
+        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
+        "planned_schedule_at": "2026-12-18T20:00:00+08:00"
+      }
     }
   ],
   "cadence": {

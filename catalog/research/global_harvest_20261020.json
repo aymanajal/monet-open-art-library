@@ -11,10 +11,10 @@
     "downloaded": 1307
   },
   "new_status_counts": {
-    "candidate_ready": 759,
-    "review_version": 91,
-    "approved": 85,
-    "review_near_duplicate": 120,
+    "candidate_ready": 698,
+    "review_version": 92,
+    "approved": 135,
+    "review_near_duplicate": 130,
     "review_low_resolution": 79,
     "review_metadata": 19,
     "review_license": 154

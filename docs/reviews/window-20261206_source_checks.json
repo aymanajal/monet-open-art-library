@@ -1,0 +1,1716 @@
+{
+  "checked_at": "2026-12-06T20:26:02.721678+08:00",
+  "run_id": "window-20261206",
+  "historical_file_count": 205,
+  "scope": "50 selected image versions, source creator/license and work/version checks; no current-museum location guarantee",
+  "images": [
+    {
+      "id": "Commons_28978524",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Entr%C3%A9e_de_Giverny_en_hiver,_soleil_couchant.jpg",
+      "source_revision_id": 1307463863,
+      "source_revision_timestamp": "2026-11-27T15:28:07Z",
+      "source_title": "Entrée de Giverny en hiver, soleil couchant",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:Private collection}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "''Entrée de Giverny en hiver, soleil couchant''"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q50819939"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_189209657",
+          "distance": 16
+        },
+        {
+          "id": "NGA_71550",
+          "distance": 18
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_179851880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Hiver_%C3%A0_Giverny_(1886).jpg",
+      "source_revision_id": 1141647884,
+      "source_revision_timestamp": "2026-01-04T10:54:43Z",
+      "source_title": "Hiver à Giverny",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "",
+        "title": "{{title|''Hiver à Giverny''}}"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q136956854"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_189209657",
+          "distance": 20
+        },
+        {
+          "id": "SLAM_7822",
+          "distance": 20
+        },
+        {
+          "id": "AIC_100191",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_26792573",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil_en_hiver.jpg",
+      "source_revision_id": 1185707100,
+      "source_revision_timestamp": "2026-03-23T15:37:12Z",
+      "source_title": "French: Vétheuil en hiver Vétheuil in Winter \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "1942.1.146",
+        "institution": "{{Institution:Frick Collection}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "1942.1.146"
+      ],
+      "wikidata_ids": [
+        "Q19857354"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_52187",
+          "distance": 18
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        },
+        {
+          "id": "CMA_130391",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_74330578",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_effet_de_neige_a_giverny.jpg",
+      "source_revision_id": 1126708520,
+      "source_revision_timestamp": "2025-12-06T16:54:21Z",
+      "source_title": "Effet de neige à Giverny",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}",
+        "title": "{{fr|1=Effet de neige à Giverny}}"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q67197234"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_90512468",
+          "distance": 16
+        },
+        {
+          "id": "Commons_21924670",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16544",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_124059640",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_lavacourt_lhiver024754).jpg",
+      "source_revision_id": 1305373432,
+      "source_revision_timestamp": "2026-11-23T13:07:55Z",
+      "source_title": "Lavacourt, l'hiver",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}",
+        "title": "Lavacourt, l'hiver"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q114711470"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14598",
+          "distance": 20
+        },
+        {
+          "id": "Commons_30333861",
+          "distance": 20
+        },
+        {
+          "id": "NGA_45872",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_10810616",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Tea_Service%27_oil_on_canvas_painting_by_Claude_Monet,_1872.jpg",
+      "source_revision_id": 1257326885,
+      "source_revision_timestamp": "2026-08-06T09:08:19Z",
+      "source_title": "Still Life, Tea Service \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "2019.67.12.McD"
+      ],
+      "wikidata_ids": [
+        "Q50765334"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_130727246",
+          "distance": 20
+        },
+        {
+          "id": "Commons_44779061",
+          "distance": 20
+        },
+        {
+          "id": "CMA_130391",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_5397741",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apples_and_Grapes,_by_Claude_Monet.jpg",
+      "source_revision_id": 1307574189,
+      "source_revision_timestamp": "2026-11-27T19:21:27Z",
+      "source_title": "Apples and Grapes \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "57.183"
+      ],
+      "wikidata_ids": [
+        "Q19906246"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_113092",
+          "distance": 18
+        },
+        {
+          "id": "CMA_136510",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79058939",
+          "distance": 18
+        }
+      ]
+    },
+    {
+      "id": "Commons_51462943",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basket_of_Grapes_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
+      "source_revision_id": 1081848814,
+      "source_revision_timestamp": "2025-09-06T18:32:25Z",
+      "source_title": "Basket of Grapes",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Columbus Museum of Art }}",
+        "artist": "{{creator:Claude Monet}}",
+        "title": "{{title|1=Basket of Grapes}}"
+      },
+      "inventory_numbers": [
+        "1991.001.040"
+      ],
+      "wikidata_ids": [
+        "Q50532761"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_113092",
+          "distance": 20
+        },
+        {
+          "id": "Commons_105270166",
+          "distance": 20
+        },
+        {
+          "id": "Commons_189209657",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_77747453",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nature_morte_au_melon_d%E2%80%99Espagne.jpg",
+      "source_revision_id": 1126699493,
+      "source_revision_timestamp": "2025-12-06T16:33:05Z",
+      "source_title": "German: Stillleben mit spanischer Melone Still Life with a Honeydew Melon \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "artist": "{{creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "MB-Mon-07"
+      ],
+      "wikidata_ids": [
+        "Q108479165"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_18843520",
+          "distance": 20
+        },
+        {
+          "id": "Commons_7298555",
+          "distance": 20
+        },
+        {
+          "id": "NGA_66425",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_39924282",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Still_Life_with_Melon_Claude_Monet.jpg",
+      "source_revision_id": 1257328388,
+      "source_revision_timestamp": "2026-08-06T09:13:13Z",
+      "source_title": "Still Life with Melon",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "Inv 450",
+        "institution": "{{Institution:Calouste Gulbenkian Museum}}",
+        "artist": "{{creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "Inv 450"
+      ],
+      "wikidata_ids": [
+        "Q10335777"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_46658",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16560",
+          "distance": 20
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_36198610",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Pyramids_at_Port-Coton%27_by_Claude_Monet,_1886,_Pushkin_Museum.jpg",
+      "source_revision_id": 1176821065,
+      "source_revision_timestamp": "2026-03-06T17:22:23Z",
+      "source_title": "Belle-Île Rocks",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{institution:Pushkin Museum}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "Ж-3310"
+      ],
+      "wikidata_ids": [
+        "Q3952498"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_36198971",
+          "distance": 18
+        },
+        {
+          "id": "AIC_4783",
+          "distance": 20
+        },
+        {
+          "id": "Commons_148530226",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_2026690",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile,_Rain_Effect.jpg",
+      "source_revision_id": 1126697469,
+      "source_revision_timestamp": "2025-12-06T16:27:41Z",
+      "source_title": "Belle-Ile, Rain Effect",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:Bridgestone Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Belle-Ile, Rain Effect"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q124254551"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 18
+        },
+        {
+          "id": "Commons_5791927",
+          "distance": 18
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_80866287",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Belle-Ile_-_Mus%C3%A9e_Rodin.jpg",
+      "source_revision_id": 1183983149,
+      "source_revision_timestamp": "2026-03-20T13:06:05Z",
+      "source_title": "French: Belle-Île",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "P.7329"
+      ],
+      "wikidata_ids": [
+        "Q65965438"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_21897502",
+          "distance": 16
+        },
+        {
+          "id": "NGA_46524",
+          "distance": 18
+        },
+        {
+          "id": "Commons_189209668",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_28369633",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Grotte_de_Port-Domois.jpg",
+      "source_revision_id": 1117097653,
+      "source_revision_timestamp": "2025-11-17T01:25:37Z",
+      "source_title": "Grotte de Port-Domois",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "Museum of Modern Art, Ibaraki",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "''Grotte de Port-Domois''"
+      },
+      "inventory_numbers": [
+        "O-236"
+      ],
+      "wikidata_ids": [
+        "Q71715439"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_21856258",
+          "distance": 18
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        },
+        {
+          "id": "Commons_22136032",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_80548168",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Port-Domois,_Belle-Isle_-_1983.7.10_-_Yale_University_Art_Gallery.jpg",
+      "source_revision_id": 1190041225,
+      "source_revision_timestamp": "2026-04-01T12:19:26Z",
+      "source_title": "Port-Domois, Belle-Isle \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "1983.7.10"
+      ],
+      "wikidata_ids": [
+        "Q49221952"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_71550",
+          "distance": 20
+        },
+        {
+          "id": "AIC_81540",
+          "distance": 22
+        },
+        {
+          "id": "Commons_22009532",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_46657138",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27Le_Mont_Riboudet_%C3%A0_Rouen_au_Printemps%27_by_Claude_Monet,_1872.jpg",
+      "source_revision_id": 1305912831,
+      "source_revision_timestamp": "2026-11-24T13:02:22Z",
+      "source_title": "Le Mont Riboudet à Rouen au Printemps",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|en=Le Mont Riboudet à Rouen au Printemps}}"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q110243318"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_46654",
+          "distance": 20
+        },
+        {
+          "id": "AIC_103139",
+          "distance": 22
+        },
+        {
+          "id": "CMA_125234",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_21879112",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Flowering_Plum_Trees_-_Google_Art_Project.jpg",
+      "source_revision_id": 1309059213,
+      "source_revision_timestamp": "2026-11-30T20:13:51Z",
+      "source_title": "Plum Trees in Blossom \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Hungarian National Gallery}}",
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "266.B"
+      ],
+      "wikidata_ids": [
+        "Q28777011"
+      ],
+      "nearest_historical": [
+        {
+          "id": "CMA_135382",
+          "distance": 20
+        },
+        {
+          "id": "Commons_36187633",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15818",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_115527502",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Spring_in_Giverny_(1890).jpg",
+      "source_revision_id": 955471479,
+      "source_revision_timestamp": "2024-11-11T07:04:45Z",
+      "source_title": "Spring in Giverny",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "1955.616",
+        "institution": "{{Institution:Sterling and Francine Clark Art Institute}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|en=Spring in Giverny}}"
+      },
+      "inventory_numbers": [
+        "1955.616"
+      ],
+      "wikidata_ids": [
+        "Q104774128"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_4783",
+          "distance": 18
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_57670802",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spring_(Fruit_Trees_in_Bloom)_MET_DT1902.jpg",
+      "source_revision_id": 1257327809,
+      "source_revision_timestamp": "2026-08-06T09:11:42Z",
+      "source_title": "Spring (Fruit Trees in Bloom)",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "26.186.1",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Spring (Fruit Trees in Bloom)"
+      },
+      "inventory_numbers": [
+        "26.186.1"
+      ],
+      "wikidata_ids": [
+        "Q19912572"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_7175900",
+          "distance": 18
+        },
+        {
+          "id": "NGA_46652",
+          "distance": 18
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_61455796",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Springtime_near_V%C3%A9theuil_-_Claude_Monet_-_Wallraf-Richartz_Museum_-_Cologne_-_Germany_2017.jpg",
+      "source_revision_id": 895010630,
+      "source_revision_timestamp": "2024-07-09T06:16:29Z",
+      "source_title": "French: Au dessus de Vétheuil, effet de printemps Springtime in Vétheuil \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "WRM 3620"
+      ],
+      "wikidata_ids": [
+        "Q116213360"
+      ],
+      "nearest_historical": [
+        {
+          "id": "CMA_125234",
+          "distance": 20
+        },
+        {
+          "id": "CMA_135382",
+          "distance": 20
+        },
+        {
+          "id": "Commons_15418936",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_19450123",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1873_Monet_Houses_at_Argenteuil_anagoria.JPG",
+      "source_revision_id": 1144909514,
+      "source_revision_timestamp": "2026-01-09T16:45:55Z",
+      "source_title": "French: Maisons d’Argenteuil Houses at Argenteuil \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Alte Nationalgalerie}}",
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "A I 637"
+      ],
+      "wikidata_ids": [
+        "Q50121187"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_121572893",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21857387",
+          "distance": 20
+        },
+        {
+          "id": "Commons_29674708",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_19523020",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Art_at_the_New_Orleans_Museum_of_Art_-_Houses_on_the_Old_Bridge_at_Vernon_circa_1883_by_Monet.jpg",
+      "source_revision_id": 1308573418,
+      "source_revision_timestamp": "2026-11-29T20:55:53Z",
+      "source_title": "Houses on the Old Bridge at Vernon",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:New Orleans Museum of Art}} [https://web.archive.org/web/20150407005912/https://noma.org/collection/detail/36/houses-on-the-old-bridge-at-vernon#Italian%20Collection archived webpage of work ]",
+        "artist": "{{creator:Claude Monet}}",
+        "title": "Houses on the Old Bridge at Vernon"
+      },
+      "inventory_numbers": [
+        "95.387"
+      ],
+      "wikidata_ids": [
+        "Q50699129"
+      ],
+      "nearest_historical": [
+        {
+          "id": "CMA_125234",
+          "distance": 20
+        },
+        {
+          "id": "Commons_57395705",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46523",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_143914564",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chaumi%C3%A8re_normande_(1885)_de_Claude_Monet_(W_1023)_-_Kunsthaus_Zurich.jpg",
+      "source_revision_id": 1303954803,
+      "source_revision_timestamp": "2026-11-20T19:37:23Z",
+      "source_title": "Chaumière normande (1885) de Claude Monet (W 1023) - Kunsthaus Zurich",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "1984/0014"
+      ],
+      "wikidata_ids": [
+        "Q124252687"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_79433228",
+          "distance": 20
+        },
+        {
+          "id": "Commons_105270166",
+          "distance": 22
+        },
+        {
+          "id": "NGA_46657",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_82014208",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maisons_au_bord_de_la_route_by_Claude_Monet,_1885.jpg",
+      "source_revision_id": 1197125597,
+      "source_revision_timestamp": "2026-04-14T03:21:00Z",
+      "source_title": "French: Maisons au bord de la route German: Häuser am Rand der Strasse",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "2019.152"
+      ],
+      "wikidata_ids": [
+        "Q117435200"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16571",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16579",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_9028621",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_House_on_the_River_Zaan_in_Zaandam.jpg",
+      "source_revision_id": 1308360668,
+      "source_revision_timestamp": "2026-11-29T11:30:41Z",
+      "source_title": "Houses by the Bank of the River \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "1385"
+      ],
+      "wikidata_ids": [
+        "Q50775663"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_81751002",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15826",
+          "distance": 22
+        },
+        {
+          "id": "Commons_113330414",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_35581559",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27The_Seine_at_Rouen%27_by_Claude_Monet,_1872,_Hermitage.JPG",
+      "source_revision_id": 1305912039,
+      "source_revision_timestamp": "2026-11-24T12:57:54Z",
+      "source_title": "French: La Seine à Rouen Seine at Rouen",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "ГЭ-10612",
+        "institution": "{{Institution:Hermitage Museum}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|en=Seine at Rouen|ru=Сена в Руане|lang=fr|La Seine à Rouen|de=Die Seine in Rouen}}"
+      },
+      "inventory_numbers": [
+        "ГЭ-10612"
+      ],
+      "wikidata_ids": [
+        "Q27975121"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16584",
+          "distance": 22
+        },
+        {
+          "id": "AIC_186316",
+          "distance": 22
+        },
+        {
+          "id": "Commons_155845",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_53831157",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Automne_sur_la_Seine_Argenteuil_(1873).jpg",
+      "source_revision_id": 1257328203,
+      "source_revision_timestamp": "2026-08-06T09:12:39Z",
+      "source_title": "French: Automne sur la Seine Argenteuil Autumn on the Seine, Argenteuil",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "2000.205",
+        "institution": "{{Institution:High Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|en=Autumn on the Seine, Argenteuil|lang=fr|Automne sur la Seine Argenteuil}}"
+      },
+      "inventory_numbers": [
+        "2000.205"
+      ],
+      "wikidata_ids": [
+        "Q50766796"
+      ],
+      "nearest_historical": [
+        {
+          "id": "SLAM_7056",
+          "distance": 18
+        },
+        {
+          "id": "Commons_141151696",
+          "distance": 20
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_42095742",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Argenteuil_1873.jpg",
+      "source_revision_id": 1257328215,
+      "source_revision_timestamp": "2026-08-06T09:12:41Z",
+      "source_title": "The Seine in Argenteuil",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "",
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "DG 2011-1-1",
+        "RF 1951 13"
+      ],
+      "wikidata_ids": [
+        "Q17492292"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_52187",
+          "distance": 18
+        },
+        {
+          "id": "AIC_97933",
+          "distance": 22
+        },
+        {
+          "id": "Commons_189209657",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_15989711",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Seine_at_Port-Villez_(c._1883-90).jpg",
+      "source_revision_id": 1250618946,
+      "source_revision_timestamp": "2026-07-22T16:55:37Z",
+      "source_title": "The Seine at Port-Villez (A Gust of Wind)",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "1991.001.043",
+        "institution": "{{Institution:Columbus Museum of Art}}",
+        "artist": "{{creator:Claude Monet}}",
+        "title": "{{title|en=The Seine at Port-Villez (A Gust of Wind)|fr=La Seine à Port-Villez (Coup de vent)}}"
+      },
+      "inventory_numbers": [
+        "1991.001.043"
+      ],
+      "wikidata_ids": [
+        "Q20854513"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_12777205",
+          "distance": 20
+        },
+        {
+          "id": "Commons_68950889",
+          "distance": 20
+        },
+        {
+          "id": "AIC_86998",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_109298734",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Bras_de_la_Seine_pr%C3%A8s_de_V%C3%A9theuil_-_P%C3%A9rez_Sim%C3%B3n_Collection.jpg",
+      "source_revision_id": 1175700830,
+      "source_revision_timestamp": "2026-03-04T10:14:42Z",
+      "source_title": "Branch of the Seine near Vétheuil",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q108274731"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_185239051",
+          "distance": 18
+        },
+        {
+          "id": "Commons_81706967",
+          "distance": 18
+        },
+        {
+          "id": "AIC_20701",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_21970482",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1891_Monet_The_four_trees_anagoria.JPG",
+      "source_revision_id": 1307577574,
+      "source_revision_timestamp": "2026-11-27T19:31:23Z",
+      "source_title": "The four trees",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "29.100.110"
+      ],
+      "wikidata_ids": [
+        "Q19905131"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_21925466",
+          "distance": 20
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 22
+        },
+        {
+          "id": "Commons_189209668",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_106018216",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-23_Monet_Unter-den-Pappeln_1.jpg",
+      "source_revision_id": 1295120559,
+      "source_revision_timestamp": "2026-11-02T14:08:35Z",
+      "source_title": "German: Unter den Pappeln Under the Poplars \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-23"
+      ],
+      "wikidata_ids": [
+        "Q108479179"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16579",
+          "distance": 22
+        },
+        {
+          "id": "Commons_155884",
+          "distance": 22
+        },
+        {
+          "id": "Commons_18843520",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_2327306",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_(Autumn)_II.JPG",
+      "source_revision_id": 1134959011,
+      "source_revision_timestamp": "2025-12-22T10:04:18Z",
+      "source_title": "Poplars (Autumn)",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Private collection}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{en|1=''Poplars (Autumn) }}"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q49468199"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_117416219",
+          "distance": 22
+        },
+        {
+          "id": "Commons_90512468",
+          "distance": 22
+        },
+        {
+          "id": "AIC_14598",
+          "distance": 24
+        }
+      ]
+    },
+    {
+      "id": "Commons_17625553",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poplars_at_Giverny,_Sunrise.jpg",
+      "source_revision_id": 1092971188,
+      "source_revision_timestamp": "2025-09-29T23:23:57Z",
+      "source_title": "Poplars at Giverny, Sunrise",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}",
+        "title": "{{en|1=''Poplars at Giverny, Sunrise''}}"
+      },
+      "inventory_numbers": [
+        "617.51"
+      ],
+      "wikidata_ids": [
+        "Q50818935"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14624",
+          "distance": 20
+        },
+        {
+          "id": "Commons_1868619",
+          "distance": 20
+        },
+        {
+          "id": "Commons_36198971",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_53525396",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poplars_on_the_Bank_of_the_Epte_River_(Claude_Monet,_1891).jpg",
+      "source_revision_id": 1019507854,
+      "source_revision_timestamp": "2025-04-10T01:05:27Z",
+      "source_title": "Poplars on the Bank of the Epte River",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:Philadelphia Museum of Art}}",
+        "artist": "{{creator:Claude Monet}}",
+        "title": "''Poplars on the Bank of the Epte River''"
+      },
+      "inventory_numbers": [
+        "1954-66-8"
+      ],
+      "wikidata_ids": [
+        "Q20809479"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_20701",
+          "distance": 18
+        },
+        {
+          "id": "Commons_139615640",
+          "distance": 20
+        },
+        {
+          "id": "Commons_29920532",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_81496740",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Antibes.jpg",
+      "source_revision_id": 1304798925,
+      "source_revision_timestamp": "2026-11-22T11:09:12Z",
+      "source_title": "French: Antibes German: Antibes",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q66625806"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_81706967",
+          "distance": 16
+        },
+        {
+          "id": "NGA_142268",
+          "distance": 18
+        },
+        {
+          "id": "Commons_45589856",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_106018158",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-25_Monet_Antibes-das-Fort_1.jpg",
+      "source_revision_id": 1185664864,
+      "source_revision_timestamp": "2026-03-23T14:07:40Z",
+      "source_title": "German: Antibes, das Fort The Fort of Antibes \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-25"
+      ],
+      "wikidata_ids": [
+        "Q46731104"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_22136032",
+          "distance": 14
+        },
+        {
+          "id": "Commons_29674708",
+          "distance": 20
+        },
+        {
+          "id": "Commons_44758348",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_107553550",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Bordighera_1884.jpg",
+      "source_revision_id": 1295122020,
+      "source_revision_timestamp": "2026-11-02T14:12:13Z",
+      "source_title": "German: Bordighera, Italien Bordighera, Italy \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-13"
+      ],
+      "wikidata_ids": [
+        "Q107529468",
+        "Q67168675"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16564",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15814",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_79326649",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Small_Country_Farm_at_Bordighera_(Un_coin_de_ferme_%C3%A0_Bordighera),_1884.jpg",
+      "source_revision_id": 1122144083,
+      "source_revision_timestamp": "2025-11-27T14:09:39Z",
+      "source_title": "Small Country Farm at Bordighera",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "1943.39"
+      ],
+      "wikidata_ids": [
+        "Q67220780"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_20701",
+          "distance": 18
+        },
+        {
+          "id": "NGA_61375",
+          "distance": 20
+        },
+        {
+          "id": "Commons_106018412",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_51458449",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Mediterranean_(Cap_d%27Antibes)_by_Claude_Monet,_Columbus_Museum_of_Art_.JPG",
+      "source_revision_id": 835127075,
+      "source_revision_timestamp": "2023-12-26T03:40:13Z",
+      "source_title": "The Mediterranean (Cap d'Antibes)",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Columbus Museum of Art}}",
+        "artist": "{{creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "1957.061.064"
+      ],
+      "wikidata_ids": [
+        "Q50532798"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_57395705",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15818",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_189209685",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222850.jpeg",
+      "source_revision_id": 1306894964,
+      "source_revision_timestamp": "2026-11-26T12:12:01Z",
+      "source_title": "Waterlilies",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "NMW A 2480",
+        "institution": "{{Institution:Amgueddfa Cymru}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|cy=Lilïau Dŵr|en=Waterlilies}}"
+      },
+      "inventory_numbers": [
+        "NMW A 2480"
+      ],
+      "wikidata_ids": [
+        "Q107340204"
+      ],
+      "nearest_historical": [
+        {
+          "id": "SLAM_7056",
+          "distance": 20
+        },
+        {
+          "id": "AIC_100191",
+          "distance": 22
+        },
+        {
+          "id": "AIC_20535",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_189209688",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_222851.jpeg",
+      "source_revision_id": 1200646326,
+      "source_revision_timestamp": "2026-04-20T11:14:33Z",
+      "source_title": "Waterlilies",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "NMW A 2487",
+        "institution": "{{Institution:Amgueddfa Cymru}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|cy=Lilïau Dŵr|en=Waterlilies}}"
+      },
+      "inventory_numbers": [
+        "NMW A 2487"
+      ],
+      "wikidata_ids": [
+        "Q107340206"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_15418936",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21857387",
+          "distance": 22
+        },
+        {
+          "id": "Commons_84635551",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_189209450",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amgueddfa_Cymru_-_Lil%C3%AFau_D%C5%B5r_-_Waterlilies_-_2648.jpeg",
+      "source_revision_id": 1297458769,
+      "source_revision_timestamp": "2026-11-07T23:43:21Z",
+      "source_title": "Waterlilies",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "NMW A 2484",
+        "institution": "{{Institution:Amgueddfa Cymru}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{title|cy=Lilïau Dŵr|en=Waterlilies}}"
+      },
+      "inventory_numbers": [
+        "NMW A 2484"
+      ],
+      "wikidata_ids": [
+        "Q107340205"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_23878728",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 20
+        },
+        {
+          "id": "AIC_81537",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_112591595",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Coin_du_bassin_aux_nymph%C3%A9as_(W_1880).jpg",
+      "source_revision_id": 1088498007,
+      "source_revision_timestamp": "2025-09-20T20:56:25Z",
+      "source_title": "Coin du bassin aux nymphéas",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "Private Collection",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "''Coin du bassin aux nymphéas''"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q136341511"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14630",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46656",
+          "distance": 20
+        },
+        {
+          "id": "NGA_74796",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_68923679",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nympheas_en_fleur.jpg",
+      "source_revision_id": 1306897812,
+      "source_revision_timestamp": "2026-11-26T12:21:44Z",
+      "source_title": "Nymphéas en fleur",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{unknown}} {{Institution:Private collection}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "''Nymphéas en fleur''"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q115801348"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_15809",
+          "distance": 22
+        },
+        {
+          "id": "AIC_16544",
+          "distance": 22
+        },
+        {
+          "id": "Commons_151580852",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_22007598",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French,_Paris_1840%E2%80%931926_Giverny)_-_Haystacks_(Effect_of_Snow_and_Sun)_-_Google_Art_Project.jpg",
+      "source_revision_id": 1126697235,
+      "source_revision_timestamp": "2025-12-06T16:27:05Z",
+      "source_title": "Haystacks (Effect of Snow and Sun)",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "title": "Haystacks (Effect of Snow and Sun)"
+      },
+      "inventory_numbers": [
+        "29.100.109"
+      ],
+      "wikidata_ids": [
+        "Q19905211"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_100191",
+          "distance": 16
+        },
+        {
+          "id": "Commons_121572893",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79004036",
+          "distance": 18
+        }
+      ]
+    },
+    {
+      "id": "Commons_22267680",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meules,_milieu_du_jour_(Haystacks,_midday)_-_Google_Art_Project.jpg",
+      "source_revision_id": 1135007170,
+      "source_revision_timestamp": "2025-12-22T13:02:25Z",
+      "source_title": "French: Meules, milieu du jour Haystacks, midday",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "title": "Meules, milieu du jour [Haystacks, midday]"
+      },
+      "inventory_numbers": [
+        "NGA 79.16"
+      ],
+      "wikidata_ids": [
+        "Q48610629"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_130727246",
+          "distance": 20
+        },
+        {
+          "id": "AIC_15800",
+          "distance": 22
+        },
+        {
+          "id": "Commons_31697395",
+          "distance": 22
+        }
+      ]
+    },
+    {
+      "id": "Commons_115531599",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Meule_pr%C3%A8s_de_Giverny_(1889)_-_Pushkin_Museum_%D0%96-3398.jpg",
+      "source_revision_id": 1126699343,
+      "source_revision_timestamp": "2025-12-06T16:32:44Z",
+      "source_title": "Haystack near Giverny",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "Ж-3398",
+        "institution": "{{Institution:Pushkin Museum}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "GMNZI: 370",
+        "ГМНЗИ: 370",
+        "Ж-3398"
+      ],
+      "wikidata_ids": [
+        "Q3696344"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_189209668",
+          "distance": 20
+        },
+        {
+          "id": "Commons_21856167",
+          "distance": 20
+        },
+        {
+          "id": "NGA_46655",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_95055586",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks.jpg",
+      "source_revision_id": 1126698206,
+      "source_revision_timestamp": "2025-12-06T16:29:43Z",
+      "source_title": "German: Getreideschober Graynsta \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "{{creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "MB-Mon-26"
+      ],
+      "wikidata_ids": [
+        "Q47774660"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 20
+        },
+        {
+          "id": "Commons_1868619",
+          "distance": 20
+        },
+        {
+          "id": "Commons_23878728",
+          "distance": 20
+        }
+      ]
+    },
+    {
+      "id": "Commons_87254454",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Haystacks_-_Springfield,_MA_museum.jpg",
+      "source_revision_id": 1307410083,
+      "source_revision_timestamp": "2026-11-27T13:41:31Z",
+      "source_title": "Haystack",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "44.06"
+      ],
+      "wikidata_ids": [
+        "Q85567623"
+      ],
+      "nearest_historical": [
+        {
+          "id": "NGA_178254",
+          "distance": 18
+        },
+        {
+          "id": "NGA_46652",
+          "distance": 18
+        },
+        {
+          "id": "AIC_108583",
+          "distance": 20
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "Commons_189209705",
+      "similar_to": "Commons_22490787",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_189209697",
+      "similar_to": "AIC_14630",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_36880210",
+      "similar_to": "NGA_46657",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_36191866",
+      "similar_to": "AIC_14634",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_155827",
+      "similar_to": "NGA_46652",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_79326125",
+      "similar_to": "Commons_21880400",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_22178614",
+      "similar_to": "Commons_121572893",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_21880325",
+      "similar_to": "Commons_185239051",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_79059073",
+      "similar_to": "Commons_1169962",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_22491623",
+      "similar_to": "Commons_115531599",
+      "reason": "2026-12-06逐图视觉复核：与所列作品构图高度近似，可能为同作品不同图像版本；保留素材并暂停排期，待作品版本身份进一步确认。"
+    },
+    {
+      "id": "Commons_85071401",
+      "reason": "2026-12-06视觉复核：含大幅实体画框，本轮选用无画框的杨树图像；保留待版本复核。"
+    }
+  ],
+  "within_plan_identity_check": "50 distinct SHA-256 values; no shared indexed work IDs or collection/inventory pairs. Compared the ten complete image sheets including nearest historical works; replaced ambiguous versions and framed reproduction."
+}
