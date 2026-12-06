@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-06",
-  "checked_at": "2026-12-06T13:10:53.904Z",
+  "checked_at": "2026-12-06T13:11:12.154Z",
   "timezone": "Asia/Shanghai",
   "login_status": "logged_in",
   "run_id": "window-20261206",
   "evidence": "Login remains valid; visible final submission requires mobile-app QR identity verification. Ten groups reviewed and reserved; zero new submissions confirmed.",
-  "new_uploads_this_run": 5,
+  "new_uploads_this_run": 6,
   "actual_publication_checked": false,
   "tool_version": "v2.5.0",
   "schedule_min_hours": 1,
