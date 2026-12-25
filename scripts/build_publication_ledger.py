@@ -4,7 +4,7 @@ from collections import Counter,defaultdict
 from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from schedule_cadence import next_slot,cadence_label
+from schedule_cadence import next_slot,cadence_label,latest_scheduled_slot
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo('Asia/Shanghai')
@@ -48,7 +48,10 @@ def build(as_of=None):
   if e['file'] not in used and e['status'] in ['approved','candidate_ready']:
    pool[theme(e)].append(e)
  # These dates are capacity placeholders, NEVER actual platform reservations.
- anchor=next_slot(max(datetime.fromisoformat(p['schedule_at']) for p in posts),cadence)
+ report=schedule.get('unlinked_schedule_report',{})
+ reported=report.get('posts',[])
+ next_available=next_slot(latest_scheduled_slot(schedule),cadence)
+ anchor=next_available
  minimum=now.replace(hour=20,minute=0,second=0,microsecond=0)+timedelta(days=1)
  while anchor<minimum:anchor=next_slot(anchor,cadence)
  groups=[];remainders=[];slot=anchor
@@ -94,25 +97,35 @@ def build(as_of=None):
    caveat='上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。',
    platform_check=platform_check,
    summary=summary,recorded_posts=history,provisional_batches=groups,partial_pool_ids=remainders,assets=assets)
+ if report:
+  data['unlinked_schedule_report']=report
+  summary['submitted_posts_pending_asset_match']=len(reported)
+  summary['next_available_at']=next_available.isoformat()
  save('posts/publication_ledger.json',data)
  lines=['# 发布总表 · 换电脑从这里继续','',f'清单核对时间：{now.isoformat()}（北京时间）。',
   '', '**重要：历史“排期成功”不等于已核验发布；无主库上传记录不等于能确定从未手动发过。P开头仅为预分组，不能直接上传。**','',
   '## 状态汇总','',f"- 主库素材：{summary['asset_files']}张图像版本。",
-  f"- 曾提交成功：{summary['recorded_submitted_groups']}组 / {summary['asset_files_with_submission_record']}张；其中{summary['historical_due_unverified_groups']}组已到期但未核验发布、{summary['future_submitted_groups']}组为未来排期。",
+  f"- 已关联素材的提交成功记录：{summary['recorded_submitted_groups']}组 / {summary['asset_files_with_submission_record']}张；其中{summary['historical_due_unverified_groups']}组已到期但未核验发布、{summary['future_submitted_groups']}组为未来排期。",
   f"- 备稿未上传：{summary['prepared_not_submitted_groups']}组。最近平台检查（{platform_check['checked_on']}）登录状态：{platform_check['login_status']}；该次新增上传{platform_check['new_uploads_this_run']}组。",
   f"- 已占用待提交/提交中：{summary['submission_in_progress_groups']}组；结果不明：{summary['submission_unknown_groups']}组。两类均禁止在其他电脑重传。",
   f"- 无提交成功记录：{summary['asset_files_without_submission_record']}张（含备稿、候选和复核区）。",
   f"- 按主题预分：{len(groups)}个五图组 / {summary['provisional_group_images']}张；另{len(remainders)}张待补同主题成组，{summary['review_or_license_hold_images']}张暂缓复核。",
   f"- 当前节奏：{cadence_label(cadence)}，每组5张。若预分组全部通过核验，占位可延续至 **{summary['provisional_last']}**；这不是平台已经排好的日期。",'',
-  '[换电脑操作说明](换电脑继续.md) · [逐图上传状态](逐图上传状态.md) · [机器可读总账](publication_ledger.json)','',
-  '## 已有分组：提交记录与备稿','', '| 组 | 标题 | 北京时间 | 上传记录 | 五张素材 |','|---|---|---|---|---|']
+  '[换电脑操作说明](换电脑继续.md) · [逐图上传状态](逐图上传状态.md) · [机器可读总账](publication_ledger.json)','']
+ if reported:
+  lines.extend(['## 已提交定时 · 待关联素材','',f"交接时间：{report['reported_at']}。{report['evidence']}",'',
+                '| 北京时间 | 标题 | 状态 |','|---|---|---|'])
+  for p in sorted(reported,key=lambda item:item['schedule_at']):
+   lines.append(f"| {p['schedule_at']} | {safe(p['title'])} | 已提交定时，实发待核验 |")
+  lines.extend(['',report['prior_report'],'',f'下一排期空档：{next_available.isoformat()}。',''])
+ lines.extend(['## 已有分组：提交记录与备稿','', '| 组 | 标题 | 北京时间 | 上传记录 | 五张素材 |','|---|---|---|---|---|'])
  for h in history:
   imgs='、'.join(f'[{i}](../{f})' for i,f in zip(h['asset_ids'],h['images']))
   lines.append(f"| {h['group']} | {safe(h['title'])} | {h['schedule_at']} | {h['upload_state']} | {imgs} |")
- lines+=['','## 全部候选预分组：未上传、必须先复核','','按来源题名粗分主题，尚未做逐组视觉审美核验；日期为连续占位。不能直接把846张自动初筛素材当作846件已核验的不同作品。','','| 预分组 | 主题 | 暂定时间 | 状态 | 五张素材 |','|---|---|---|---|---|']
+ lines+=['','## 全部候选预分组：使用前须核对平台配图','','按来源题名粗分主题，尚未做逐组视觉审美核验；日期为连续占位。不能直接把846张自动初筛素材当作846件已核验的不同作品。','','| 预分组 | 主题 | 暂定时间 | 状态 | 五张素材 |','|---|---|---|---|---|']
  for g in groups:
   imgs='、'.join(f'[{i}](../{f})' for i,f in zip(g['asset_ids'],g['images']))
-  lines.append(f"| {g['id']} | {g['theme']} | {g['provisional_at']} | 待复核／未上传／未写文案 | {imgs} |")
+  lines.append(f"| {g['id']} | {g['theme']} | {g['provisional_at']} | 待复核／暂无主库逐图提交凭据 | {imgs} |")
  lines+=['','## 尚未成组的同主题余图','', '、'.join(remainders) or '无','', '其他待复核、近似版本、低清和条件许可图片均已列入逐图状态表，不会丢失，也不自动排期。']
  (ROOT/'posts/发布总表.md').write_text('\n'.join(lines)+'\n')
  lines=['# 逐图上传状态','','覆盖全部素材；“无主库上传记录”必须与平台手工操作核对后，才能认定未发布。','','| 素材 | 题名 | 素材审核 | 上传状态 | 原分组 | 候选组 | 来源 |','|---|---|---|---|---|---|---|']
@@ -129,14 +142,15 @@ def build(as_of=None):
  (ROOT/'posts/文案与排期.md').write_text('\n'.join(captions)+'\n')
  readme=(ROOT/'README.md').read_text()
  latest=max((h['schedule_at'] for h in history if h['record_status']=='scheduled_success'),default='无')
+ report_line=(f'另有{len(reported)}篇已提交定时，配图、组号和实发待核验。' if reported else '')
  public_section=f'''## 发布接续与换电脑（{now.date()}核对）
 
 从[发布总表](posts/发布总表.md)继续：[逐图上传状态](posts/逐图上传状态.md) · [换电脑操作说明](posts/换电脑继续.md) · [完整总账](posts/publication_ledger.json)。
 
 - 当前发布节奏：{cadence_label(cadence)}，每组5张；以schedule.json的cadence字段为准。
-- 平台提交成功记录：{summary['recorded_submitted_groups']}组，最近计划时间{latest}；其中{summary['historical_due_unverified_groups']}组已到期但尚未核验实际发布。
+- 已关联素材的提交成功记录：{summary['recorded_submitted_groups']}组，最近计划时间{latest}；其中{summary['historical_due_unverified_groups']}组已到期但尚未核验实际发布。{report_line}
 - 未提交备稿{summary['prepared_not_submitted_groups']}组；已占用/提交中{summary['submission_in_progress_groups']}组；结果不明{summary['submission_unknown_groups']}组。禁止重传已有成功记录和结果不明的组。
-- 最近检查登录状态：{platform_check['login_status']}；本轮新增成功提交{platform_check['new_uploads_this_run']}组。提交不等于到期发布。
+- {platform_check['checked_on']} 登录快照：{platform_check['login_status']}；该次新增成功提交{platform_check['new_uploads_this_run']}组。提交不等于到期发布。
 - 其他素材预分{len(groups)}个五图候选组（{summary['provisional_group_images']}张）、{len(remainders)}张待补组、{summary['review_or_license_hold_images']}张复核暂缓；日期仅占位至{summary['provisional_last']}，不是已上传排期。
 - 新电脑拉取主库并重新登录即可接续；Cookie、二维码、机器绝对路径和原始响应不进入公开仓库。
 
@@ -144,7 +158,7 @@ def build(as_of=None):
  readme=re.sub(r'## 发布接续与换电脑.*?(?=## 素材统计)',lambda _:public_section,readme,flags=re.S)
  readme=re.sub(r'\| 文案分组 \|[^\n]*',f"| 文案分组 | {len(posts)}组 / {len(posts)*5}张次 |",readme)
  readme=re.sub(r'\| 平台已接受的排期 \|[^\n]*',f"| 平台提交成功的排期 | {summary['recorded_submitted_groups']}组，至{latest} |",readme)
- readme=re.sub(r'\| 平台提交成功的排期 \|[^\n]*',f"| 平台提交成功的排期 | {summary['recorded_submitted_groups']}组，至{latest} |",readme)
+ readme=re.sub(r'\| 平台提交成功的排期 \|[^\n]*',f"| 平台提交成功的排期 | 已关联素材{summary['recorded_submitted_groups']}组。{report_line} |",readme)
  readme=re.sub(r'\| 仅备稿、尚未提交 \|[^\n]*',f"| 备稿 / 提交中 / 结果不明 | {summary['prepared_not_submitted_groups']} / {summary['submission_in_progress_groups']} / {summary['submission_unknown_groups']}组 |",readme)
  readme=re.sub(r'\| 备稿 / 提交中 / 结果不明 \|[^\n]*',f"| 备稿 / 提交中 / 结果不明 | {summary['prepared_not_submitted_groups']} / {summary['submission_in_progress_groups']} / {summary['submission_unknown_groups']}组 |",readme)
  manual=sum(bool(e.get('review_verification')) and e['status']=='approved' for e in rows)
@@ -155,15 +169,15 @@ def build(as_of=None):
  (ROOT/'README.md').write_text(readme)
  handoff_path=ROOT/'posts/换电脑继续.md'
  handoff=handoff_path.read_text()
- final_planned=max(datetime.fromisoformat(p['schedule_at']) for p in posts)
- next_slot_text=next_slot(final_planned,cadence).isoformat()
+ final_planned=latest_scheduled_slot(schedule)
+ next_slot_text=next_available.isoformat()
  block=f'''<!--CURRENT-PUBLISHING-STATUS-->
 ## 最新接续状态（{now.date()}核对）
 
-- 正式分组{len(posts)}组；明确提交成功{summary['recorded_submitted_groups']}组，最新成功记录计划时间：{latest}。
+- 正式分组{len(posts)}组；明确提交成功{summary['recorded_submitted_groups']}组，最新一组计划时间：{latest}。{report_line}
 - 备稿{summary['prepared_not_submitted_groups']}组、提交中{summary['submission_in_progress_groups']}组、结果不明{summary['submission_unknown_groups']}组。非成功组先核对，禁止盲目重传。
 - 当前节奏：{cadence_label(cadence)}，每组5张。
-- 正式计划最后时间：{final_planned.isoformat()}；之后下一空档为{next_slot_text}，仍须满足当时的平台窗口与素材核验要求。
+- 已记录的最后排期：{final_planned.isoformat()}；之后下一空档为{next_slot_text}，仍须满足当时的平台窗口与素材核验要求。
 - 登录快照：{platform_check['checked_on']} / {platform_check['login_status']}；换电脑必须重新确认登录。全部状态以[发布总表](发布总表.md)和schedule.json为准。
 
 <!--END-CURRENT-PUBLISHING-STATUS-->

@@ -23,7 +23,8 @@ for e in entries:
         assert e['source_metadata'].get('creator') or e['source_metadata'].get('attribution'),e['id']
 with (ROOT/'catalog/artworks.csv').open(encoding='utf-8-sig',newline='') as f:
     assert {r['id'] for r in csv.DictReader(f)}=={e['id'] for e in entries},'CSV/JSON catalog mismatch'
-posts=load('posts/schedule.json')['posts']
+schedule=load('posts/schedule.json')
+posts=schedule['posts']
 assert len({p['group'] for p in posts})==len(posts),'duplicate groups'
 used=set()
 for p in posts:
@@ -43,6 +44,23 @@ ledger_path=ROOT/'posts/publication_ledger.json'
 if ledger_path.exists():
     from datetime import datetime,timedelta
     ledger=load('posts/publication_ledger.json')
+    report=schedule.get('unlinked_schedule_report')
+    assert ledger.get('unlinked_schedule_report')==report,'rebuild ledger after schedule report change'
+    if report:
+        from schedule_cadence import latest_scheduled_slot
+        occupied={datetime.fromisoformat(p['schedule_at']) for p in posts}
+        titles={p['title'] for p in posts}
+        for item in report['posts']:
+            when=datetime.fromisoformat(item['schedule_at'])
+            assert when not in occupied and item['title'] not in titles,'duplicate reported post or time'
+            assert item['status']=='scheduled_success' and item['title'].strip()
+            assert when.utcoffset()==timedelta(hours=8),'reported schedule requires Beijing time'
+            occupied.add(when)
+            titles.add(item['title'])
+        next_available=next_slot(latest_scheduled_slot(schedule),schedule.get('cadence',{}))
+        assert ledger['summary']['next_available_at']==next_available.isoformat()
+        assert ledger['summary']['submitted_posts_pending_asset_match']==len(report['posts'])
+        assert all(datetime.fromisoformat(b['provisional_at'])>=next_available for b in ledger['provisional_batches'])
     byid={e['id']:e for e in entries}
     assert len(ledger['assets'])==len(entries)
     assert {a['id'] for a in ledger['assets']}==set(byid),'ledger does not cover whole library'

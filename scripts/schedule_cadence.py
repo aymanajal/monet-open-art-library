@@ -1,5 +1,9 @@
 """Pure helpers for current cadence; historical posts keep their actual dates."""
-from datetime import timedelta
+from datetime import datetime,timedelta
+
+def latest_scheduled_slot(schedule):
+    reported = schedule.get('unlinked_schedule_report', {}).get('posts', [])
+    return max(datetime.fromisoformat(p['schedule_at']) for p in schedule['posts'] + reported)
 
 def next_slot(previous,cadence):
     if cadence.get('mode')=='weekdays_daily':
