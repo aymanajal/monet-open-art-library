@@ -6,7 +6,7 @@ import argparse,json
 from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from schedule_cadence import next_slot
+from schedule_cadence import next_slot,latest_scheduled_slot
 
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--plan',required=True);parser.add_argument('--visual-review-confirmed',action='store_true');args=parser.parse_args()
@@ -19,7 +19,7 @@ rows=load('catalog/artworks.json');byid={e['id']:e for e in rows};schedule=load(
 assert all(p['status']=='scheduled_success' for p in posts),'Resolve earlier draft/unknown/in-progress records first'
 assert not set(g['group'] for g in plan['groups'])&{p['group'] for p in posts}
 used={f for p in posts for f in p['images']};now=datetime.now(ZoneInfo('Asia/Shanghai'));stamp=now.isoformat()
-previous=max(datetime.fromisoformat(p['schedule_at']) for p in posts)
+previous=latest_scheduled_slot(schedule)
 for g in plan['groups']:
  when=datetime.fromisoformat(g['schedule_at'])
  assert now+timedelta(hours=1)<=when<=now+timedelta(days=14),g['schedule_at']

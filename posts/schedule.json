@@ -1517,6 +1517,43 @@
       }
     }
   ],
+  "unlinked_schedule_report": {
+    "reported_at": "2026-12-25T11:26+08:00",
+    "evidence": "据创作服务平台核对后的交接，以下六个标题均已提交定时。平台配图、图序、正式组号和到期实发均待核验。",
+    "prior_report": "12月24日的交接称前51组已实发、新增六篇当时在审核中。所列30个候选文件的路径和SHA-256均已在主库核对，与历史255个文件无字节重复。六份清单分别与当时P001至P006的五图集合吻合，六组顺序均与主库候选顺序不同。实际用图及历史逐篇实发凭据仍待核对。P007仅为当时提出的候选。",
+    "posts": [
+      {
+        "title": "莫奈的早年｜人物与静物",
+        "schedule_at": "2026-12-25T20:00:00+08:00",
+        "status": "scheduled_success"
+      },
+      {
+        "title": "莫奈的人物｜日常里的身影",
+        "schedule_at": "2026-12-28T20:00:00+08:00",
+        "status": "scheduled_success"
+      },
+      {
+        "title": "莫奈的肖像｜近处的日常",
+        "schedule_at": "2026-12-29T20:00:00+08:00",
+        "status": "scheduled_success"
+      },
+      {
+        "title": "莫奈的城市｜雾与蒸汽",
+        "schedule_at": "2026-12-30T20:00:00+08:00",
+        "status": "scheduled_success"
+      },
+      {
+        "title": "莫奈的城市｜从车站到教堂",
+        "schedule_at": "2026-12-31T20:00:00+08:00",
+        "status": "scheduled_success"
+      },
+      {
+        "title": "莫奈的鲁昂｜同一座城的光",
+        "schedule_at": "2027-01-01T20:00:00+08:00",
+        "status": "scheduled_success"
+      }
+    ]
+  },
   "cadence": {
     "mode": "weekdays_daily",
     "weekdays": [
