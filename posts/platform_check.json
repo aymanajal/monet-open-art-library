@@ -1,11 +1,14 @@
 {
   "checked_on": "2026-12-26",
-  "checked_at": "2026-12-26T13:34:27.178063+08:00",
+  "checked_at": "2026-12-26T13:52:04.713448+08:00",
   "timezone": "Asia/Shanghai",
   "login_status": "logged_in",
   "run_id": "window-20261226",
-  "evidence": "创作平台本日下午再次核对：仍为75篇，12月25日20:00已展示发布记录，12月28日–1月1日20:00五篇显示定时发布；12月26–27日未见排期，无其他新增。待关联素材保守排除。",
-  "new_uploads_this_run": 0,
+  "evidence": "创作平台返回发布成功；笔记管理显示76条、新增第52组审核中，定时发布2026-12-26 20:00北京。原有12月28日至1月1日20:00五篇定时未变；12月27日仍空。",
+  "new_uploads_this_run": 1,
   "actual_publication_checked": false,
-  "tool_version": "visible_creator_browser"
+  "tool_version": "visible_creator_browser",
+  "scheduled_groups_verified": [
+    52
+  ]
 }

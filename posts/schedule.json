@@ -1523,8 +1523,8 @@
       "tags": [
         "莫奈",
         "印象派",
-        "冬日",
         "艺术分享",
+        "冬日",
         "光影"
       ],
       "images": [
@@ -1535,13 +1535,18 @@
         "assets/artworks/commons/Commons_98960441.jpg"
       ],
       "schedule_at": "2026-12-26T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "逐图复核来源、作品身份、历史和待关联素材；12月26日下午平台再次核对空档，主库预留，尚未上传。其他电脑禁止重传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2026-12-26 20:00（GMT+8:00 北京时间）。未声称已到期发布。",
       "submission_attempt": {
         "attempt_id": "window-20261226-group-52",
         "run_id": "window-20261226",
         "reserved_at": "2026-12-26T13:34:27.178063+08:00",
-        "planned_schedule_at": "2026-12-26T20:00:00+08:00"
+        "planned_schedule_at": "2026-12-26T20:00:00+08:00",
+        "reservation_commit": "a1cf76564c3a3be6765f02e7b35ed9fcf6f87ca5",
+        "method": "visible_creator_browser",
+        "finished_at": "2026-12-26T13:52:04.713448+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "创作服务平台返回发布成功，笔记管理总数75→76，题名和定时精确时间匹配，审核中。"
       }
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-26T13:34:27+08:00",
+  "as_of": "2026-12-26T13:52:04+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,26 +23,29 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-26",
-    "checked_at": "2026-12-26T13:34:27.178063+08:00",
+    "checked_at": "2026-12-26T13:52:04.713448+08:00",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261226",
-    "evidence": "创作平台本日下午再次核对：仍为75篇，12月25日20:00已展示发布记录，12月28日–1月1日20:00五篇显示定时发布；12月26–27日未见排期，无其他新增。待关联素材保守排除。",
-    "new_uploads_this_run": 0,
+    "evidence": "创作平台返回发布成功；笔记管理显示76条、新增第52组审核中，定时发布2026-12-26 20:00北京。原有12月28日至1月1日20:00五篇定时未变；12月27日仍空。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": false,
-    "tool_version": "visible_creator_browser"
+    "tool_version": "visible_creator_browser",
+    "scheduled_groups_verified": [
+      52
+    ]
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 51,
+    "recorded_submitted_groups": 52,
     "publication_verified_groups": 0,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 0,
-    "asset_files_with_submission_record": 255,
-    "asset_files_without_submission_record": 1201,
+    "future_submitted_groups": 1,
+    "asset_files_with_submission_record": 260,
+    "asset_files_without_submission_record": 1196,
     "provisional_full_groups": 136,
     "provisional_group_images": 680,
     "pool_leftovers": 18,
@@ -1230,8 +1233,8 @@
       "group": 52,
       "title": "莫奈的冬天｜雪与余晖",
       "schedule_at": "2026-12-26T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_9060613",
@@ -1247,7 +1250,7 @@
         "assets/artworks/commons/Commons_17577672.jpg",
         "assets/artworks/commons/Commons_98960441.jpg"
       ],
-      "verification": "逐图复核来源、作品身份、历史和待关联素材；12月26日下午平台再次核对空档，主库预留，尚未上传。其他电脑禁止重传。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2026-12-26 20:00（GMT+8:00 北京时间）。未声称已到期发布。"
     }
   ],
   "provisional_batches": [
@@ -11953,7 +11956,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Soleil_couchant_sur_la_Seine_%C3%A0_Lavacourt,_effet_d%27hiver_-_PPP439_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         52
       ],
@@ -18680,7 +18683,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Snow_at_Argenteuil_1875.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         52
       ],
@@ -20554,7 +20557,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_A_Cart_on_the_Snowy_Road_at_Honfleur_(1865_or_1867).jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         52
       ],
@@ -20822,7 +20825,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Lavacourt-Sunshine-and-Snow.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         52
       ],
@@ -21203,7 +21206,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:MuMA_-_Monet_-_Soleil_d%27hiver_%C3%A0_Lavacourt.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         52
       ],
