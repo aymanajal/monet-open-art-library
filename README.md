@@ -43,6 +43,7 @@
 - [素材 JSON](catalog/artworks.json) / [CSV](catalog/artworks.csv)：包含尺寸、SHA-256、版权、作品来源、分组关联。
 - [全部文案与排期](posts/文案与排期.md) / [排期 JSON](posts/schedule.json)。
 - [去重与核验说明](docs/去重与核验.md)。
+- [小红书云端自动排期实践](docs/cloud-automation-xiaohongshu.md)：GitHub 授权、定时任务、去重、提交预留及状态回写。
 - [版权与来源约定](RIGHTS.md)。
 - [本轮扩充报告](docs/20261020资源扩充.md) / [逐图下载结果](catalog/research/global_download_outcomes_20261020.json)。
 - [CC BY / BY-SA 逐图署名与许可](docs/CC图像署名.md)。
