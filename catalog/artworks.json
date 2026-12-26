@@ -19037,8 +19037,8 @@
     "museum": "Index collections (not verified current location): Musée des Beaux-Arts de la ville de Paris",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Soleil_couchant_sur_la_Seine_%C3%A0_Lavacourt,_effet_d%27hiver_-_PPP439_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-26逐图核对馆方来源、Commons许可、作品身份、主题画面及历史和待关联组去重；未发现重复。",
     "file": "assets/artworks/commons/Commons_98960441.jpg",
     "sha256": "fcb9834dee0336065ea0e587b904eb5d17759faebe5b252895457a721f2c69aa",
     "width": 1280,
@@ -19047,7 +19047,9 @@
     "wikidata_ids": [
       "Q50818703"
     ],
-    "groups": [],
+    "groups": [
+      52
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -19065,6 +19067,39 @@
         "Musée des Beaux-Arts de la ville de Paris"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-26T09:15:07.204992+08:00",
+      "run_id": "window-20261226",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Soleil_couchant_sur_la_Seine_%C3%A0_Lavacourt,_effet_d%27hiver_-_PPP439_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+      "source_revision_id": 1070298611,
+      "museum_reference": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/soleil-couchant-sur-la-seine-a-lavacourt-effet-d-hiver",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；馆方及Commons CC0数字复制图",
+      "wikidata_ids": [
+        "Q50818703"
+      ],
+      "inventory_numbers": [
+        "PPP439"
+      ],
+      "identity_check": "馆藏编号及作品题名核对；与255个历史素材和30个待关联可能使用素材的已知作品ID、SHA-256无重合；相近冬景单独画面对照。",
+      "historical_comparison": "与285张历史及待关联可能使用文件进行全图/裁边pHash与最近三幅人工视觉对照，未发现重复构图或版本；平台核对题名及待安排时间，未确认所有历史图片逐张平台关联。",
+      "nearest_historical": [
+        {
+          "id": "Commons_48959761",
+          "distance": 16
+        },
+        {
+          "id": "Commons_68238936",
+          "distance": 18
+        },
+        {
+          "id": "AIC_86998",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅实图核对，冬日雪景、河畔村庄及夕阳主题连贯；使用仓库原图，不另加边框、裁剪或调色。",
+      "group": 52
     }
   },
   {
@@ -39238,8 +39273,8 @@
     "museum": "Index collections (not verified current location): National Gallery",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Snow_at_Argenteuil_1875.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-26逐图核对馆方来源、Commons许可、作品身份、主题画面及历史和待关联组去重；未发现重复。",
     "file": "assets/artworks/commons/Commons_9060613.jpg",
     "sha256": "503ce1403408ca5ef0b22ec0e20fdc5078986bdd6168e146afb2d1bd57fa0ebe",
     "width": 1280,
@@ -39248,7 +39283,9 @@
     "wikidata_ids": [
       "Q7548371"
     ],
-    "groups": [],
+    "groups": [
+      52
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -39266,6 +39303,39 @@
         "National Gallery"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-26T09:15:07.204992+08:00",
+      "run_id": "window-20261226",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Snow_at_Argenteuil_1875.jpg",
+      "source_revision_id": 1083113966,
+      "museum_reference": "https://www.nationalgallery.org.uk/paintings/claude-monet-snow-scene-at-argenteuil",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons公共领域标记",
+      "wikidata_ids": [
+        "Q7548371"
+      ],
+      "inventory_numbers": [
+        "NG6607"
+      ],
+      "identity_check": "馆藏编号及作品题名核对；与255个历史素材和30个待关联可能使用素材的已知作品ID、SHA-256无重合；相近冬景单独画面对照。",
+      "historical_comparison": "与285张历史及待关联可能使用文件进行全图/裁边pHash与最近三幅人工视觉对照，未发现重复构图或版本；平台核对题名及待安排时间，未确认所有历史图片逐张平台关联。",
+      "nearest_historical": [
+        {
+          "id": "SLAM_2727",
+          "distance": 16
+        },
+        {
+          "id": "Commons_81706967",
+          "distance": 18
+        },
+        {
+          "id": "AIC_20701",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅实图核对，冬日雪景、河畔村庄及夕阳主题连贯；使用仓库原图，不另加边框、裁剪或调色。",
+      "group": 52
     }
   },
   {
@@ -44295,8 +44365,8 @@
     "museum": "Index collections (not verified current location): Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_A_Cart_on_the_Snowy_Road_at_Honfleur_(1865_or_1867).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-26逐图核对馆方来源、Commons许可、作品身份、主题画面及历史和待关联组去重；未发现重复。",
     "file": "assets/artworks/commons/Commons_37307121.jpg",
     "sha256": "4bde1d674ea814d11e273a42cdfdfa59e96ea2fd7e70929535203c3f8391a4ef",
     "width": 1280,
@@ -44305,7 +44375,9 @@
     "wikidata_ids": [
       "Q17491886"
     ],
-    "groups": [],
+    "groups": [
+      52
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -44323,6 +44395,39 @@
         "Musée d'Orsay"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-26T09:15:07.204992+08:00",
+      "run_id": "window-20261226",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_A_Cart_on_the_Snowy_Road_at_Honfleur_(1865_or_1867).jpg",
+      "source_revision_id": 1321680360,
+      "museum_reference": "https://www.musee-orsay.fr/en/artworks/la-charrette-route-sous-la-neige-honfleur-805",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons公共领域标记",
+      "wikidata_ids": [
+        "Q17491886"
+      ],
+      "inventory_numbers": [
+        "RF 2011"
+      ],
+      "identity_check": "馆藏编号及作品题名核对；与255个历史素材和30个待关联可能使用素材的已知作品ID、SHA-256无重合；相近冬景单独画面对照。",
+      "historical_comparison": "与285张历史及待关联可能使用文件进行全图/裁边pHash与最近三幅人工视觉对照，未发现重复构图或版本；平台核对题名及待安排时间，未确认所有历史图片逐张平台关联。",
+      "nearest_historical": [
+        {
+          "id": "Commons_68931667",
+          "distance": 16
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 18
+        },
+        {
+          "id": "Commons_109298734",
+          "distance": 18
+        }
+      ],
+      "visual_theme_review": "五幅实图核对，冬日雪景、河畔村庄及夕阳主题连贯；使用仓库原图，不另加边框、裁剪或调色。",
+      "group": 52
     }
   },
   {
@@ -45154,8 +45259,8 @@
     "museum": "Index collections (not verified current location): National Gallery; Hugh Lane Gallery",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Lavacourt-Sunshine-and-Snow.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-26逐图核对馆方来源、Commons许可、作品身份、主题画面及历史和待关联组去重；未发现重复。",
     "file": "assets/artworks/commons/Commons_6595394.jpg",
     "sha256": "b2c7a7b2a28a9e4180775184a3e760d78b03a274f3bc4b4bc6ebe4ce55e8665f",
     "width": 1280,
@@ -45164,7 +45269,9 @@
     "wikidata_ids": [
       "Q3827992"
     ],
-    "groups": [],
+    "groups": [
+      52
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -45185,6 +45292,40 @@
         "Hugh Lane Gallery"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-26T09:15:07.204992+08:00",
+      "run_id": "window-20261226",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Lavacourt-Sunshine-and-Snow.jpg",
+      "source_revision_id": 1307507344,
+      "museum_reference": "https://www.nationalgallery.org.uk/paintings/claude-monet-lavacourt-under-snow",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons公共领域标记",
+      "wikidata_ids": [
+        "Q3827992"
+      ],
+      "inventory_numbers": [
+        "3262",
+        "NG3262"
+      ],
+      "identity_check": "馆藏编号及作品题名核对；与255个历史素材和30个待关联可能使用素材的已知作品ID、SHA-256无重合；相近冬景单独画面对照。",
+      "historical_comparison": "与285张历史及待关联可能使用文件进行全图/裁边pHash与最近三幅人工视觉对照，未发现重复构图或版本；平台核对题名及待安排时间，未确认所有历史图片逐张平台关联。",
+      "nearest_historical": [
+        {
+          "id": "AIC_15803",
+          "distance": 18
+        },
+        {
+          "id": "Commons_21856258",
+          "distance": 20
+        },
+        {
+          "id": "Commons_31697395",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅实图核对，冬日雪景、河畔村庄及夕阳主题连贯；使用仓库原图，不另加边框、裁剪或调色。",
+      "group": 52
     }
   },
   {
@@ -46254,8 +46395,8 @@
     "museum": "Index collections (not verified current location): MuMa Museum of modern art André Malraux",
     "source_url": "https://commons.wikimedia.org/wiki/File:MuMA_-_Monet_-_Soleil_d%27hiver_%C3%A0_Lavacourt.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-26逐图核对馆方来源、Commons许可、作品身份、主题画面及历史和待关联组去重；未发现重复。",
     "file": "assets/artworks/commons/Commons_17577672.jpg",
     "sha256": "033f530c72394951b3c0efd79601334ba063fd5cd41f033b70dfc09928daddc2",
     "width": 1280,
@@ -46264,7 +46405,9 @@
     "wikidata_ids": [
       "Q50775646"
     ],
-    "groups": [],
+    "groups": [
+      52
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -46282,6 +46425,39 @@
         "MuMa Museum of modern art André Malraux"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-26T09:15:07.204992+08:00",
+      "run_id": "window-20261226",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MuMA_-_Monet_-_Soleil_d%27hiver_%C3%A0_Lavacourt.jpg",
+      "source_revision_id": 1315561730,
+      "museum_reference": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons公共领域标记",
+      "wikidata_ids": [
+        "Q50775646"
+      ],
+      "inventory_numbers": [
+        "A 485"
+      ],
+      "identity_check": "馆藏编号及作品题名核对；与255个历史素材和30个待关联可能使用素材的已知作品ID、SHA-256无重合；相近冬景单独画面对照。",
+      "historical_comparison": "与285张历史及待关联可能使用文件进行全图/裁边pHash与最近三幅人工视觉对照，未发现重复构图或版本；平台核对题名及待安排时间，未确认所有历史图片逐张平台关联。",
+      "nearest_historical": [
+        {
+          "id": "Commons_80549155",
+          "distance": 18
+        },
+        {
+          "id": "AIC_14620",
+          "distance": 20
+        },
+        {
+          "id": "AIC_14634",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅实图核对，冬日雪景、河畔村庄及夕阳主题连贯；使用仓库原图，不另加边框、裁剪或调色。",
+      "group": 52
     }
   },
   {

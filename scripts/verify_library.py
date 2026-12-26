@@ -1,6 +1,7 @@
 """Verify asset hashes, catalog links and schedule references using the standard library."""
 import csv,hashlib,json
 from schedule_cadence import next_slot
+from datetime import datetime
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -26,6 +27,7 @@ with (ROOT/'catalog/artworks.csv').open(encoding='utf-8-sig',newline='') as f:
 schedule=load('posts/schedule.json')
 posts=schedule['posts']
 assert len({p['group'] for p in posts})==len(posts),'duplicate groups'
+assert len({datetime.fromisoformat(p['schedule_at']) for p in posts})==len(posts),'duplicate linked scheduled time'
 used=set()
 for p in posts:
     assert len(p['images'])==5,p['group']

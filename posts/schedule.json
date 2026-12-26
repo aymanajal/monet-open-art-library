@@ -1515,6 +1515,34 @@
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
       }
+    },
+    {
+      "group": 52,
+      "title": "莫奈的冬天｜雪与余晖",
+      "content": "雪后的街道、河畔的村庄、渐淡的夕阳。在莫奈的画里，冬天不是单纯的白色，冷蓝、灰紫和暖橙随着光线一起变化。\n\n图片来源：Wikimedia Commons；公共领域及 CC0 开放图像。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "冬日",
+        "艺术分享",
+        "光影"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_9060613.jpg",
+        "assets/artworks/commons/Commons_37307121.jpg",
+        "assets/artworks/commons/Commons_6595394.jpg",
+        "assets/artworks/commons/Commons_17577672.jpg",
+        "assets/artworks/commons/Commons_98960441.jpg"
+      ],
+      "schedule_at": "2026-12-26T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "逐图复核来源、作品身份、历史和待关联素材；12月26日下午平台再次核对空档，主库预留，尚未上传。其他电脑禁止重传。",
+      "submission_attempt": {
+        "attempt_id": "window-20261226-group-52",
+        "run_id": "window-20261226",
+        "reserved_at": "2026-12-26T13:34:27.178063+08:00",
+        "planned_schedule_at": "2026-12-26T20:00:00+08:00"
+      }
     }
   ],
   "unlinked_schedule_report": {
@@ -1555,19 +1583,21 @@
     ]
   },
   "cadence": {
-    "mode": "weekdays_daily",
+    "mode": "daily",
     "weekdays": [
       0,
       1,
       2,
       3,
-      4
+      4,
+      5,
+      6
     ],
     "hour": 20,
     "minute": 0,
     "timezone": "Asia/Shanghai",
-    "effective_from": "2026-11-22T00:00:00+08:00",
-    "requested_on": "2026-11-22",
-    "user_instruction": "改成周一到周五 日更吧"
+    "effective_from": "2026-12-25T12:47:57+08:00",
+    "requested_on": "2026-12-25",
+    "user_instruction": "改一下吧，每天都发布，周末也发布"
   }
 }

@@ -1,0 +1,176 @@
+{
+  "run_id": "window-20261226",
+  "historical_file_count": 285,
+  "images": [
+    {
+      "id": "Commons_9060613",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Snow_at_Argenteuil_1875.jpg",
+      "source_revision_id": 1083113966,
+      "source_revision_timestamp": "2025-09-09T08:22:29Z",
+      "source_title": "Snow Scene at Argenteuil",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "NG6607",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Key facts, Claude Monet, Snow Scene at Argenteuil, NG6607, The National Gallery, London|accessdate=2010-06-29 |format= |work= }}"
+      },
+      "inventory_numbers": [
+        "NG6607"
+      ],
+      "wikidata_ids": [
+        "Q7548371"
+      ],
+      "nearest_historical": [
+        {
+          "id": "SLAM_2727",
+          "distance": 16
+        },
+        {
+          "id": "Commons_81706967",
+          "distance": 18
+        },
+        {
+          "id": "AIC_20701",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.nationalgallery.org.uk/paintings/claude-monet-snow-scene-at-argenteuil"
+    },
+    {
+      "id": "Commons_37307121",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_A_Cart_on_the_Snowy_Road_at_Honfleur_(1865_or_1867).jpg",
+      "source_revision_id": 1321680360,
+      "source_revision_timestamp": "2026-12-21T12:49:12Z",
+      "source_title": "French: La Charrette, route sous la neige à Honfleur A Cart on the Snowy Road at Honfleur \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{Creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "RF 2011"
+      ],
+      "wikidata_ids": [
+        "Q17491886"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_68931667",
+          "distance": 16
+        },
+        {
+          "id": "AIC_16584",
+          "distance": 18
+        },
+        {
+          "id": "Commons_109298734",
+          "distance": 18
+        }
+      ],
+      "museum_reference": "https://www.musee-orsay.fr/en/artworks/la-charrette-route-sous-la-neige-honfleur-805"
+    },
+    {
+      "id": "Commons_6595394",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Lavacourt-Sunshine-and-Snow.jpg",
+      "source_revision_id": 1307507344,
+      "source_revision_timestamp": "2026-11-27T16:37:52Z",
+      "source_title": "Lavacourt under Snow",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "{{en|1=Lavacourt under Snow}} {{fr|1=Coucher de soleil sur la neige à Lavacourt}}"
+      },
+      "inventory_numbers": [
+        "3262",
+        "NG3262"
+      ],
+      "wikidata_ids": [
+        "Q3827992"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_15803",
+          "distance": 18
+        },
+        {
+          "id": "Commons_21856258",
+          "distance": 20
+        },
+        {
+          "id": "Commons_31697395",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.nationalgallery.org.uk/paintings/claude-monet-lavacourt-under-snow"
+    },
+    {
+      "id": "Commons_17577672",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MuMA_-_Monet_-_Soleil_d%27hiver_%C3%A0_Lavacourt.jpg",
+      "source_revision_id": 1315561730,
+      "source_revision_timestamp": "2026-12-12T18:41:40Z",
+      "source_title": "Soleil d'hiver à Lavacourt",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "institution": "{{Institution:Musée d'Art moderne André Malraux}}",
+        "artist": "{{creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "A 485"
+      ],
+      "wikidata_ids": [
+        "Q50775646"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_80549155",
+          "distance": 18
+        },
+        {
+          "id": "AIC_14620",
+          "distance": 20
+        },
+        {
+          "id": "AIC_14634",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt"
+    },
+    {
+      "id": "Commons_98960441",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Soleil_couchant_sur_la_Seine_%C3%A0_Lavacourt,_effet_d%27hiver_-_PPP439_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+      "source_revision_id": 1070298611,
+      "source_revision_timestamp": "2025-08-11T17:49:43Z",
+      "source_title": "French: Soleil couchant sur la Seine à Lavacourt, effet d'hiver Sunset on the Seine at Lavacourt, in winter \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "PPP439"
+      ],
+      "wikidata_ids": [
+        "Q50818703"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_48959761",
+          "distance": 16
+        },
+        {
+          "id": "Commons_68238936",
+          "distance": 18
+        },
+        {
+          "id": "AIC_86998",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/soleil-couchant-sur-la-seine-a-lavacourt-effet-d-hiver"
+    }
+  ],
+  "scope": "逐图来源及馆方身份、历史255张与30张可能使用素材的比较。",
+  "checked_at": "2026-12-26T09:15:07.204992+08:00"
+}

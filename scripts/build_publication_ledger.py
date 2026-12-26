@@ -117,7 +117,7 @@ def build(as_of=None):
                 '| 北京时间 | 标题 | 状态 |','|---|---|---|'])
   for p in sorted(reported,key=lambda item:item['schedule_at']):
    lines.append(f"| {p['schedule_at']} | {safe(p['title'])} | 已提交定时，实发待核验 |")
-  lines.extend(['',report['prior_report'],'',f'下一排期空档：{next_available.isoformat()}。',''])
+  lines.extend(['',report['prior_report'],'',f'末条记录之后的下一占位：{next_available.isoformat()}；实际空档还须逐日核对平台，包括既有排期之间的空档。',''])
  lines.extend(['## 已有分组：提交记录与备稿','', '| 组 | 标题 | 北京时间 | 上传记录 | 五张素材 |','|---|---|---|---|---|'])
  for h in history:
   imgs='、'.join(f'[{i}](../{f})' for i,f in zip(h['asset_ids'],h['images']))
@@ -177,7 +177,7 @@ def build(as_of=None):
 - 正式分组{len(posts)}组；明确提交成功{summary['recorded_submitted_groups']}组，最新一组计划时间：{latest}。{report_line}
 - 备稿{summary['prepared_not_submitted_groups']}组、提交中{summary['submission_in_progress_groups']}组、结果不明{summary['submission_unknown_groups']}组。非成功组先核对，禁止盲目重传。
 - 当前节奏：{cadence_label(cadence)}，每组5张。
-- 已记录的最后排期：{final_planned.isoformat()}；之后下一空档为{next_slot_text}，仍须满足当时的平台窗口与素材核验要求。
+- 已记录的最后排期：{final_planned.isoformat()}；之后下一占位为{next_slot_text}；实际空档需逐日核对平台（含已有排期之间的日期），仍须满足平台窗口与素材核验要求。
 - 登录快照：{platform_check['checked_on']} / {platform_check['login_status']}；换电脑必须重新确认登录。全部状态以[发布总表](发布总表.md)和schedule.json为准。
 
 <!--END-CURRENT-PUBLISHING-STATUS-->
