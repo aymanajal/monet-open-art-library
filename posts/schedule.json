@@ -1547,6 +1547,36 @@
         "finished_at": "2026-12-26T13:52:04.713448+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作服务平台返回发布成功，笔记管理总数75→76，题名和定时精确时间匹配，审核中。"
+      },
+      "publication_verified_at": "2026-12-27T09:12:40.701318+08:00",
+      "publication_evidence": "2026-12-27 核对创作服务平台已发布筛选：唯一对应标题，显示实际发布于2026-12-26 20:01（北京时间），并展示观看、互动指标。"
+    },
+    {
+      "group": 53,
+      "title": "莫奈的海岸｜从石门看海",
+      "content": "第一张的岩洞像一扇窗。更巧的是，莫奈把这幅画画在旅店的衣柜门上。换一个角度，石拱几乎占满画面；再退回岸边，浪花和远去的渔帆又让岩石显得格外安静。\n\n图片来源：Wikimedia Commons（公共领域）。第1幅W1041作品目录；第2–5幅分别为大都会艺术博物馆、维多利亚国家美术馆（1883《埃特勒塔的风浪》）、奥赛博物馆、迪戎美术馆馆藏。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "诺曼底",
+        "海岸",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_81752350.jpg",
+        "assets/artworks/commons/Commons_18886108.jpg",
+        "assets/artworks/commons/Commons_21988466.jpg",
+        "assets/artworks/commons/Commons_44770635.jpg",
+        "assets/artworks/commons/Commons_4266266.jpg"
+      ],
+      "schedule_at": "2026-12-27T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "逐图复核通过，主库预留今日空档，尚未上传；其他电脑禁止重传。",
+      "submission_attempt": {
+        "attempt_id": "window-20261227-group-53",
+        "run_id": "window-20261227",
+        "reserved_at": "2026-12-27T09:12:40.701318+08:00",
+        "planned_schedule_at": "2026-12-27T20:00:00+08:00"
       }
     }
   ],

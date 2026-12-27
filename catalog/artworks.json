@@ -12745,8 +12745,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%27aiguille_d%27%C3%89tretat_vue_%C3%A0_travers_la_porte_d%27Amont.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_81752350.jpg",
     "sha256": "4bbe4c583c311f1596433578f24650fb31eae45c76ae736f75bb95a936827592",
     "width": 1280,
@@ -12755,7 +12755,9 @@
     "wikidata_ids": [
       "Q66929477"
     ],
-    "groups": [],
+    "groups": [
+      53
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -12767,6 +12769,51 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:12:40.701318+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%27aiguille_d%27%C3%89tretat_vue_%C3%A0_travers_la_porte_d%27Amont.jpg",
+      "source_revision_id": 1304266804,
+      "museum_reference": "https://www.christies.com/lot/lot-1685861",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926",
+      "wikidata_ids": [
+        "Q66929477"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Wildenstein W1041，佳士得目录确认莫奈签名，1885–1886，旅店衣柜木门板；现藏者不推断；与260张已关联及30张历史疑似配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较290张历史与待关联素材，人工视觉比对最相近的四幅及疑似历史配图；平台全部76条列表核对，未见新题名、额外未来排期或同主题未关联条目；并未逐张核实所有旧笔记配图，疑似30张及同作版本继续排除。",
+      "nearest_historical": [
+        {
+          "id": "AIC_186316",
+          "distance": 20
+        },
+        {
+          "id": "Commons_12374439",
+          "distance": 20
+        },
+        {
+          "id": "Commons_185239051",
+          "distance": 20
+        },
+        {
+          "id": "Commons_7186182",
+          "distance": 20
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_89347418",
+          "distance": 22
+        },
+        {
+          "id": "Commons_48959761",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "五幅原图逐一核对：穿过天然岩拱的画面、巨大石拱、浪中岸边人物、宽幅风浪及出港渔帆。同一海岸不同视角、岩拱与时期，不误称为同一石门；不裁剪、不加字或调色。",
+      "group": 53
     }
   },
   {
@@ -13162,8 +13209,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Manneporte_pr%C3%A8s_d%27%C3%89tretat.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_18886108.jpg",
     "sha256": "9d1e5f1a44d9f26ae6772edcd1e6e04b0b3da5a851fa5a26597e26e801e0f714",
     "width": 1280,
@@ -13172,7 +13219,9 @@
     "wikidata_ids": [
       "Q3820962"
     ],
-    "groups": [],
+    "groups": [
+      53
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -13190,6 +13239,53 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:12:40.701318+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Manneporte_pr%C3%A8s_d%27%C3%89tretat.jpg",
+      "source_revision_id": 1304279033,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437119",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926",
+      "wikidata_ids": [
+        "Q3820962"
+      ],
+      "inventory_numbers": [
+        "31.67.11"
+      ],
+      "identity_check": "大都会艺术博物馆 31.67.11，1886；不同于同馆51.30.5的1883版；与260张已关联及30张历史疑似配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较290张历史与待关联素材，人工视觉比对最相近的四幅及疑似历史配图；平台全部76条列表核对，未见新题名、额外未来排期或同主题未关联条目；并未逐张核实所有旧笔记配图，疑似30张及同作版本继续排除。",
+      "nearest_historical": [
+        {
+          "id": "AIC_59927",
+          "distance": 18
+        },
+        {
+          "id": "Commons_9028621",
+          "distance": 20
+        },
+        {
+          "id": "NGA_61378",
+          "distance": 20
+        },
+        {
+          "id": "AIC_20701",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_189209464",
+          "distance": 24
+        },
+        {
+          "id": "Commons_21857417",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "五幅原图逐一核对：穿过天然岩拱的画面、巨大石拱、浪中岸边人物、宽幅风浪及出港渔帆。同一海岸不同视角、岩拱与时期，不误称为同一石门；不裁剪、不加字或调色。",
+      "group": 53
     }
   },
   {
@@ -18733,8 +18829,8 @@
     "museum": "Index collections (not verified current location): National Gallery of Victoria",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rough_weather_at_%C3%89tretat_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_21988466.jpg",
     "sha256": "e869f65a8f64c93f9054d1d5bc36fac06b399a8555a6fd81bbc91f801f118523",
     "width": 1280,
@@ -18743,7 +18839,9 @@
     "wikidata_ids": [
       "Q20414899"
     ],
-    "groups": [],
+    "groups": [
+      53
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -18761,6 +18859,53 @@
         "National Gallery of Victoria"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:12:40.701318+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rough_weather_at_%C3%89tretat_-_Google_Art_Project.jpg",
+      "source_revision_id": 1304804984,
+      "museum_reference": "https://www.ngv.vic.gov.au/explore/collection/work/4190/",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons精确文件 PD-Art|PD-old-auto-1923|deathyear=1926",
+      "wikidata_ids": [
+        "Q20414899"
+      ],
+      "inventory_numbers": [
+        "582-2"
+      ],
+      "identity_check": "维多利亚国家美术馆 582-2，1883；馆方标公共领域；使用Commons完整图像，保留馆藏来源；与260张已关联及30张历史疑似配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较290张历史与待关联素材，人工视觉比对最相近的四幅及疑似历史配图；平台全部76条列表核对，未见新题名、额外未来排期或同主题未关联条目；并未逐张核实所有旧笔记配图，疑似30张及同作版本继续排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_113330414",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16554",
+          "distance": 22
+        },
+        {
+          "id": "Commons_2026690",
+          "distance": 22
+        },
+        {
+          "id": "Commons_22009552",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_27612622",
+          "distance": 24
+        },
+        {
+          "id": "Commons_63434793",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "五幅原图逐一核对：穿过天然岩拱的画面、巨大石拱、浪中岸边人物、宽幅风浪及出港渔帆。同一海岸不同视角、岩拱与时期，不误称为同一石门；不裁剪、不加字或调色。",
+      "group": 53
     }
   },
   {
@@ -27208,8 +27353,8 @@
     "museum": "Index collections (not verified current location): Musée des Beaux-Arts de Dijon",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet-Etretat_the_Aval_door_fishing_boats_leaving_the_harbour_mg_1819.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_4266266.jpg",
     "sha256": "ba5514aeb45f8993b5880e2b9af0f5a0c379515ea31154280352404fc38b7204",
     "width": 1280,
@@ -27218,7 +27363,9 @@
     "wikidata_ids": [
       "Q15951345"
     ],
-    "groups": [],
+    "groups": [
+      53
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -27236,6 +27383,53 @@
         "Musée des Beaux-Arts de Dijon"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:12:40.701318+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet-Etretat_the_Aval_door_fishing_boats_leaving_the_harbour_mg_1819.jpg",
+      "source_revision_id": 1304808028,
+      "museum_reference": "https://musees.dijon.fr/artworks/etretat-la-porte-daval-bateaux-de-peche-sortant-du-port/",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons精确文件 PD-Art|PD-old-100-expired",
+      "wikidata_ids": [
+        "Q15951345"
+      ],
+      "inventory_numbers": [
+        "E 2961"
+      ],
+      "identity_check": "迪戎美术馆 E 2961，1885；并与已发的Commons_36198971同题异作画面核对，悬崖颜色、帆船位置与明暗不同；使用Commons公共领域复制图，不取馆方网站照片；与260张已关联及30张历史疑似配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较290张历史与待关联素材，人工视觉比对最相近的四幅及疑似历史配图；平台全部76条列表核对，未见新题名、额外未来排期或同主题未关联条目；并未逐张核实所有旧笔记配图，疑似30张及同作版本继续排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_36198971",
+          "distance": 14
+        },
+        {
+          "id": "Commons_12374439",
+          "distance": 20
+        },
+        {
+          "id": "Commons_117416219",
+          "distance": 22
+        },
+        {
+          "id": "Commons_189209450",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "AIC_113093",
+          "distance": 24
+        },
+        {
+          "id": "Commons_21857417",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "五幅原图逐一核对：穿过天然岩拱的画面、巨大石拱、浪中岸边人物、宽幅风浪及出港渔帆。同一海岸不同视角、岩拱与时期，不误称为同一石门；不裁剪、不加字或调色。",
+      "group": 53
     }
   },
   {
@@ -28901,8 +29095,8 @@
     "museum": "Index collections (not verified current location): Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Grosse_mer_%C3%A0_%C3%89tretat_-_Claude_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_44770635.jpg",
     "sha256": "20632c639c51957e0882c39548705d163a98aa829ad4acb9e3270b6384302dfd",
     "width": 1280,
@@ -28911,7 +29105,9 @@
     "wikidata_ids": [
       "Q17491613"
     ],
-    "groups": [],
+    "groups": [
+      53
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -28929,6 +29125,53 @@
         "Musée d'Orsay"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:12:40.701318+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grosse_mer_%C3%A0_%C3%89tretat_-_Claude_Monet.jpg",
+      "source_revision_id": 1103191153,
+      "museum_reference": "https://www.musee-orsay.fr/fr/oeuvres/grosse-mer-etretat-995",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Public domain；Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926",
+      "wikidata_ids": [
+        "Q17491613"
+      ],
+      "inventory_numbers": [
+        "RF 1678"
+      ],
+      "identity_check": "奥赛博物馆 RF 1678，1868–1869；画幅下端人物与宽横幅核对；与260张已关联及30张历史疑似配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较290张历史与待关联素材，人工视觉比对最相近的四幅及疑似历史配图；平台全部76条列表核对，未见新题名、额外未来排期或同主题未关联条目；并未逐张核实所有旧笔记配图，疑似30张及同作版本继续排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_25702346",
+          "distance": 22
+        },
+        {
+          "id": "Commons_34059825",
+          "distance": 22
+        },
+        {
+          "id": "Commons_49215132",
+          "distance": 22
+        },
+        {
+          "id": "Commons_60125697",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_25702346",
+          "distance": 22
+        },
+        {
+          "id": "Commons_49215132",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "五幅原图逐一核对：穿过天然岩拱的画面、巨大石拱、浪中岸边人物、宽幅风浪及出港渔帆。同一海岸不同视角、岩拱与时期，不误称为同一石门；不裁剪、不加字或调色。",
+      "group": 53
     }
   },
   {
