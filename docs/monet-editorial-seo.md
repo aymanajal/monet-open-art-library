@@ -26,7 +26,6 @@
 | 莫奈 伦敦 大雾 | 莫奈画伦敦时在看什么？ | 泰晤士河的雾、桥和不同时间的气氛；关注视觉变化而非虚构趣闻 | [橘园展览研究说明](https://www.musee-orangerie.fr/en/whats-on/exhibitions/presentation/monet-painting-time) |
 | 莫奈 百年展 伦敦 | 2027伦敦泰特莫奈展 | 巴黎展之后于2027-02-25至06-27在泰特现代美术馆展出；发布前再核对官方最新信息 | [橘园法文展览页](https://www.musee-orangerie.fr/fr/programme/agenda/expositions/monet-peindre-le-temps)、[Tate 官方展览记录](https://media.tate.org.uk/art/immunity-from-seizure/list.html) |
 | 莫奈 生平 印象派入门 | 从海边少年到印象派大师 | 诺曼底成长、布丹的户外写生影响，到系列绘画和睡莲；选具体人生节点而不是夸张轶事 | [大都会博物馆艺术家专题](https://www.metmuseum.org/fr/essays/claude-monet-1840-1926)、[玛摩丹馆藏](https://www.marmottan.fr/en/collections/claude-monet/) |
-
 | 莫奈 挪威雪景 富士山 | 莫奈为何在挪威想起富士山？ | 1895 年旅居挪威写生，信中将科尔索斯山与日本富士山相联想；不要写成莫奈到过日本 | [芝加哥艺术博物馆研究目录](https://publications.artic.edu/node/135608)、[玛摩丹 Monet/Soriano](https://www.marmottan.fr/expositions/monet-soriano/) |
 | 莫奈展 挪威 奥斯陆 2027 | 2027奥斯陆莫奈展 | MUNCH 的独立展览 Wild and Tamed，联系自然荒野、挪威雪景与吉维尼花园，接近 2 月开幕再复核 | [MUNCH 主办方](https://www.munch.no/en/exhibitions/monet/) |
 
@@ -42,15 +41,16 @@
 - 奥斯陆 MUNCH *Monet: Wild and Tamed*：2027-02-19 至 05-23，主办方介绍展出逾 50 件作品，比较自然风景与人工营造的花园；不是泰特的 *Painting Time* 巡展。
 - 巴黎玛摩丹 *Monet/Soriano*：2026-09-24 至 2027-01-31，艺术家 Peter Soriano 回应莫奈 1895 年挪威科尔索斯山主题的当代墙绘，不能称为五幅莫奈原作展示或使用未授权的墙绘照片。
 
+使用时务必再核对展期、票务、场馆原作与数字展属性；不转发未经授权的展览照片、海报或宣传视频。未取得准确配图时暂缓，而非用错误图片代替。数字展不称为莫奈原作展。
+
 ### 挪威主题素材特别核验
 
-仅为候选线索：Commons_148038547、Commons_100484414、Commons_15260794。三者仍需逐图身份、图像质量、历史重复与平台核验。以下两个精确文件暂缓： 
+仅为候选线索：Commons_148038547、Commons_100484414、Commons_15260794。三者仍需逐图身份、图像质量、历史重复与平台核验。以下两个精确文件暂缓：
+
 - [Commons_127732447](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Mount_Kols%C3%A5s_-_NMK.DEP.2019.0010_-_National_Museum_of_Art,_Architecture_and_Design.jpg)：复制图标注 CC BY 4.0，摄影者 Børre Høstland。不能仅凭原画公共领域或目录的简化许可字段直接发布；复核署名、[许可链接](https://creativecommons.org/licenses/by/4.0/)、更改说明与平台适配后再决定。
 - [Commons_79468425](https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1393.png)：源页提示尚需作品美国公共领域依据，且图像仅 757 × 591；先暂停，不自动入选。
 
 没有五张完整已核验素材时换其它主题。下次主库维护同步上述精确文件的许可待复核状态。
-
-使用时务必再核对展期、票务、场馆原作与数字展属性；不转发未经授权的展览照片、海报或宣传视频。未取得准确配图时暂缓，而非用错误图片代替。数字展不称为莫奈原作展。
 
 ## 单篇小红书 SEO 模板
 
