@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-27T09:12:41.008366+08:00",
+  "as_of": "2026-12-27T09:16:31.953016+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,30 +23,32 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-27",
-    "checked_at": "2026-12-27T09:12:40.701318+08:00",
+    "checked_at": "2026-12-27T09:16:31.895075+08:00",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261227",
-    "evidence": "全部76条笔记；已发布筛选确认第52组12月26日20:01发布，12月25日早年题名亦实发但仍未关联素材。12月28日至1月1日五篇精确20:00定时，12月27日及1月2日起无未来排期记录。新题名未出现。",
-    "new_uploads_this_run": 0,
+    "evidence": "创作平台发布成功，笔记管理总数77条，新增第53组审核中、定时发布2026-12-27 20:00北京；12月28日至1月1日五篇20:00定时均未变。已发布筛选确认第52组2026-12-26 20:01实际发布。1月2日起暂无平台定时记录。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [
       52
     ],
     "tool_version": "visible_creator_browser",
-    "scheduled_groups_verified": []
+    "scheduled_groups_verified": [
+      53
+    ]
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 52,
+    "recorded_submitted_groups": 53,
     "publication_verified_groups": 1,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 0,
-    "asset_files_with_submission_record": 260,
-    "asset_files_without_submission_record": 1196,
+    "future_submitted_groups": 1,
+    "asset_files_with_submission_record": 265,
+    "asset_files_without_submission_record": 1191,
     "provisional_full_groups": 135,
     "provisional_group_images": 675,
     "pool_leftovers": 18,
@@ -1257,8 +1259,8 @@
       "group": 53,
       "title": "莫奈的海岸｜从石门看海",
       "schedule_at": "2026-12-27T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_81752350",
@@ -1274,7 +1276,7 @@
         "assets/artworks/commons/Commons_44770635.jpg",
         "assets/artworks/commons/Commons_4266266.jpg"
       ],
-      "verification": "逐图复核通过，主库预留今日空档，尚未上传；其他电脑禁止重传。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认新增唯一对应标题，审核中、定时发布2026-12-27 20:00（GMT+8:00 北京时间）。未声称已到期发布。"
     }
   ],
   "provisional_batches": [
@@ -9963,7 +9965,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_L%27aiguille_d%27%C3%89tretat_vue_%C3%A0_travers_la_porte_d%27Amont.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         53
       ],
@@ -10110,7 +10112,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Manneporte_pr%C3%A8s_d%27%C3%89tretat.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         53
       ],
@@ -11870,7 +11872,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Rough_weather_at_%C3%89tretat_-_Google_Art_Project.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         53
       ],
@@ -14559,7 +14561,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet-Etretat_the_Aval_door_fishing_boats_leaving_the_harbour_mg_1819.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         53
       ],
@@ -15130,7 +15132,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Grosse_mer_%C3%A0_%C3%89tretat_-_Claude_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         53
       ],
