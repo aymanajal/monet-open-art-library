@@ -1,17 +1,18 @@
 {
   "checked_on": "2026-12-27",
-  "checked_at": "2026-12-27T09:19:58.114168+08:00",
+  "checked_at": "2026-12-27T09:22:44.461389+08:00",
   "timezone": "Asia/Shanghai",
   "login_status": "logged_in",
   "run_id": "window-20261227",
-  "evidence": "创作平台发布成功，笔记管理总数77条，新增第53组审核中、定时发布2026-12-27 20:00北京；12月28日至1月1日五篇20:00定时均未变。已发布筛选确认第52组2026-12-26 20:01实际发布。1月2日起暂无平台定时记录。 第54组已完成复核，预留1月2日20:00待上传。",
-  "new_uploads_this_run": 1,
+  "evidence": "创作平台两次返回发布成功，笔记管理总数76→78；第53组12月27日20:00已定时，第54组1月2日20:00已定时、审核中；原定12月28日至1月1日五篇20:00未变。连续七个日历日2026-12-27至2027-01-02均有真实排期。已发布筛选确认第52组2026-12-26 20:01实际发布。",
+  "new_uploads_this_run": 2,
   "actual_publication_checked": true,
   "publication_verified_groups": [
     52
   ],
   "tool_version": "visible_creator_browser",
   "scheduled_groups_verified": [
-    53
+    53,
+    54
   ]
 }

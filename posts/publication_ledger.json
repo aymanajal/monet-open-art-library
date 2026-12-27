@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-27T09:19:58.411609+08:00",
+  "as_of": "2026-12-27T09:22:44.521224+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,32 +23,33 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-27",
-    "checked_at": "2026-12-27T09:19:58.114168+08:00",
+    "checked_at": "2026-12-27T09:22:44.461389+08:00",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261227",
-    "evidence": "创作平台发布成功，笔记管理总数77条，新增第53组审核中、定时发布2026-12-27 20:00北京；12月28日至1月1日五篇20:00定时均未变。已发布筛选确认第52组2026-12-26 20:01实际发布。1月2日起暂无平台定时记录。 第54组已完成复核，预留1月2日20:00待上传。",
-    "new_uploads_this_run": 1,
+    "evidence": "创作平台两次返回发布成功，笔记管理总数76→78；第53组12月27日20:00已定时，第54组1月2日20:00已定时、审核中；原定12月28日至1月1日五篇20:00未变。连续七个日历日2026-12-27至2027-01-02均有真实排期。已发布筛选确认第52组2026-12-26 20:01实际发布。",
+    "new_uploads_this_run": 2,
     "actual_publication_checked": true,
     "publication_verified_groups": [
       52
     ],
     "tool_version": "visible_creator_browser",
     "scheduled_groups_verified": [
-      53
+      53,
+      54
     ]
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 53,
+    "recorded_submitted_groups": 54,
     "publication_verified_groups": 1,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 1,
-    "asset_files_with_submission_record": 265,
-    "asset_files_without_submission_record": 1191,
+    "future_submitted_groups": 2,
+    "asset_files_with_submission_record": 270,
+    "asset_files_without_submission_record": 1186,
     "provisional_full_groups": 134,
     "provisional_group_images": 670,
     "pool_leftovers": 18,
@@ -1282,8 +1283,8 @@
       "group": 54,
       "title": "莫奈的冬日｜火车与霜光",
       "schedule_at": "2027-01-02T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_30347832",
@@ -1299,7 +1300,7 @@
         "assets/artworks/commons/Commons_117016708.jpg",
         "assets/artworks/commons/Commons_94701513.jpg"
       ],
-      "verification": "逐图复核通过，主库预留1月2日空档，尚未上传；其他电脑禁止重传。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认新增唯一对应标题，审核中、定时发布2027-01-02 20:00（GMT+8:00 北京时间）。未声称已到期发布。"
     }
   ],
   "provisional_batches": [
@@ -13218,7 +13219,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_W_1287_-_Meule,_effet_de_neige,_soleil.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         54
       ],
@@ -14123,7 +14124,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_1875,_Train_in_the_Snow,_oil_on_canvas,_59_%C3%97_78_cm,_Mus%C3%A9e_Marmottan_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         54
       ],
@@ -14954,7 +14955,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Der_T%C3%BCmpel_im_Schnee.png",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         54
       ],
@@ -15895,7 +15896,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-05_Monet_Raureif.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         54
       ],
@@ -16312,7 +16313,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Chemin_de_halage_%C3%A0_Argenteuil_(Towpath_at_Argenteuil,_Winter),_1875-1876.tif",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         54
       ],

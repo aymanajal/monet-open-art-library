@@ -1603,13 +1603,18 @@
         "assets/artworks/commons/Commons_94701513.jpg"
       ],
       "schedule_at": "2027-01-02T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "逐图复核通过，主库预留1月2日空档，尚未上传；其他电脑禁止重传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认新增唯一对应标题，审核中、定时发布2027-01-02 20:00（GMT+8:00 北京时间）。未声称已到期发布。",
       "submission_attempt": {
         "attempt_id": "window-20261227-group-54",
         "run_id": "window-20261227",
         "reserved_at": "2026-12-27T09:19:58.114168+08:00",
-        "planned_schedule_at": "2027-01-02T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-02T20:00:00+08:00",
+        "reservation_commit": "416743d4c246b84a010f418159c17cebf0a1142d",
+        "method": "visible_creator_browser",
+        "finished_at": "2026-12-27T09:22:44.461389+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "创作平台返回发布成功；笔记管理总数77→78，新增标题、封面、准确20:00时间一致，审核中。"
       }
     }
   ],
