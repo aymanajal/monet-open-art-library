@@ -1583,6 +1583,34 @@
         "outcome": "scheduled_success",
         "evidence": "创作平台返回发布成功；笔记管理总数76→77，新增标题、封面、准确20:00时间一致，审核中。"
       }
+    },
+    {
+      "group": 54,
+      "title": "莫奈的冬日｜火车与霜光",
+      "content": "雪地里驶来的火车，是莫奈冬景中一抹特别的动感。沿河的小路、树下的池塘、覆霜的田野，画面渐渐安静下来。最后一幅麦垛被冬日阳光照亮，雪也有了金色。\n\n图片来源：Wikimedia Commons（公共领域）。第1幅玛摩丹莫奈博物馆，第2幅布法罗AKG艺术博物馆，第3–5幅巴贝里尼博物馆（哈索·普拉特纳收藏）。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "冬日",
+        "光影",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_30347832.jpg",
+        "assets/artworks/commons/Commons_79297805.jpg",
+        "assets/artworks/commons/Commons_121777607.png",
+        "assets/artworks/commons/Commons_117016708.jpg",
+        "assets/artworks/commons/Commons_94701513.jpg"
+      ],
+      "schedule_at": "2027-01-02T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "逐图复核通过，主库预留1月2日空档，尚未上传；其他电脑禁止重传。",
+      "submission_attempt": {
+        "attempt_id": "window-20261227-group-54",
+        "run_id": "window-20261227",
+        "reserved_at": "2026-12-27T09:19:58.114168+08:00",
+        "planned_schedule_at": "2027-01-02T20:00:00+08:00"
+      }
     }
   ],
   "unlinked_schedule_report": {

@@ -23331,8 +23331,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_W_1287_-_Meule,_effet_de_neige,_soleil.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图复核馆方记录、Commons许可、作品及历史图像，未发现重复。",
     "file": "assets/artworks/commons/Commons_94701513.jpg",
     "sha256": "238657ef331d543cb2e8ac3dadfb4c93b06374f9d922f92549eef41bc26a2bb2",
     "width": 1242,
@@ -23341,7 +23341,9 @@
     "wikidata_ids": [
       "Q106879983"
     ],
-    "groups": [],
+    "groups": [
+      54
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -23359,6 +23361,53 @@
         "Impressionism: The Hasso Plattner Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:19:58.114168+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_W_1287_-_Meule,_effet_de_neige,_soleil.jpg",
+      "source_page_id": 94701513,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-27_claude-monet-grainstack-in-the-sunlight-snow-effect",
+      "creator_evidence": "Claude Monet；馆方目录及Commons条目",
+      "rights_evidence": "Public domain；Commons API精确文件许可 PD-Art|PD-old-auto-expired|deathyear=1926",
+      "wikidata_ids": [
+        "Q106879983"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-27"
+      ],
+      "identity_check": "巴贝里尼博物馆 MB-Mon-27，1891，W1287；额外对照17件已有麦垛图，金黄光线及单个堆垛位置、背景与历史近景不同，非同一图像或色调版本；与265张已关联及30张待核疑似历史配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较295张历史与待关联素材，视觉比对最相近的四幅及疑似历史配图；麦垛另逐幅对照历史题名筛选的17件；平台全部76条及随后第53组定时记录核对，未见新题名或其他1月2日定时。六篇历史配图仍保留排除，不声称逐张平台已核验。",
+      "nearest_historical": [
+        {
+          "id": "AIC_186316",
+          "distance": 16
+        },
+        {
+          "id": "Commons_130727246",
+          "distance": 18
+        },
+        {
+          "id": "Commons_189209668",
+          "distance": 18
+        },
+        {
+          "id": "Commons_10810616",
+          "distance": 20
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_117630285",
+          "distance": 22
+        },
+        {
+          "id": "Commons_11899987",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "雪中机车、河畔散步、池塘雪景、结霜的田野及阳光下的雪中麦垛；视觉从冷灰、淡蓝到明亮的金黄，主题一致，不改变原始画面。",
+      "group": 54
     }
   },
   {
@@ -26030,8 +26079,8 @@
     "museum": "Index collections (not verified current location): Musée Marmottan Monet",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_1875,_Train_in_the_Snow,_oil_on_canvas,_59_%C3%97_78_cm,_Mus%C3%A9e_Marmottan_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图复核馆方记录、Commons许可、作品及历史图像，未发现重复。",
     "file": "assets/artworks/commons/Commons_30347832.jpg",
     "sha256": "d990f838ab05fa69af6aa2a1e3227bfbe07abc212cd7dac4b6a5f475dfcf44ee",
     "width": 1280,
@@ -26040,7 +26089,9 @@
     "wikidata_ids": [
       "Q50415955"
     ],
-    "groups": [],
+    "groups": [
+      54
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -26058,6 +26109,53 @@
         "Musée Marmottan Monet"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:19:58.114168+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_1875,_Train_in_the_Snow,_oil_on_canvas,_59_%C3%97_78_cm,_Mus%C3%A9e_Marmottan_Monet.jpg",
+      "source_page_id": 30347832,
+      "museum_reference": "https://www.marmottan.fr/notice/4017/",
+      "creator_evidence": "Claude Monet；馆方目录及Commons条目",
+      "rights_evidence": "Public domain；Commons API精确文件许可 PD-Art|PD-old-auto-1923|deathyear=1926",
+      "wikidata_ids": [
+        "Q50415955"
+      ],
+      "inventory_numbers": [
+        "4017"
+      ],
+      "identity_check": "玛摩丹莫奈博物馆4017，1875，雪中机车，签名和年代与馆方目录吻合；机车为一组冬景中别具现代感的主题；与265张已关联及30张待核疑似历史配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较295张历史与待关联素材，视觉比对最相近的四幅及疑似历史配图；麦垛另逐幅对照历史题名筛选的17件；平台全部76条及随后第53组定时记录核对，未见新题名或其他1月2日定时。六篇历史配图仍保留排除，不声称逐张平台已核验。",
+      "nearest_historical": [
+        {
+          "id": "AIC_81545",
+          "distance": 18
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        },
+        {
+          "id": "Commons_34059825",
+          "distance": 20
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_63434793",
+          "distance": 24
+        },
+        {
+          "id": "AIC_113093",
+          "distance": 26
+        }
+      ],
+      "visual_theme_review": "雪中机车、河畔散步、池塘雪景、结霜的田野及阳光下的雪中麦垛；视觉从冷灰、淡蓝到明亮的金黄，主题一致，不改变原始画面。",
+      "group": 54
     }
   },
   {
@@ -28509,8 +28607,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Der_T%C3%BCmpel_im_Schnee.png",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图复核馆方记录、Commons许可、作品及历史图像，未发现重复。",
     "file": "assets/artworks/commons/Commons_121777607.png",
     "sha256": "1cabfadcff52bbf750d55f2f3c821b015d9e31107f70f243f8b67b302788b980",
     "width": 1240,
@@ -28519,7 +28617,9 @@
     "wikidata_ids": [
       "Q113520917"
     ],
-    "groups": [],
+    "groups": [
+      54
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -28537,6 +28637,53 @@
         "Impressionism: The Hasso Plattner Collection"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:19:58.114168+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Der_T%C3%BCmpel_im_Schnee.png",
+      "source_page_id": 121777607,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-35_claude-monet-the-pond-snow-effect",
+      "creator_evidence": "Claude Monet；馆方目录及Commons条目",
+      "rights_evidence": "Public domain；Commons API精确文件许可 PD-Art|PD-old-auto-1923|deathyear=1926",
+      "wikidata_ids": [
+        "Q113520917"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-35"
+      ],
+      "identity_check": "巴贝里尼博物馆 MB-Mon-35，1874/75；积雪池塘附近散步人群及互补色，馆方记录与实图相符；与265张已关联及30张待核疑似历史配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较295张历史与待关联素材，视觉比对最相近的四幅及疑似历史配图；麦垛另逐幅对照历史题名筛选的17件；平台全部76条及随后第53组定时记录核对，未见新题名或其他1月2日定时。六篇历史配图仍保留排除，不声称逐张平台已核验。",
+      "nearest_historical": [
+        {
+          "id": "Commons_63434793",
+          "distance": 20
+        },
+        {
+          "id": "AIC_87088",
+          "distance": 22
+        },
+        {
+          "id": "Commons_16737531",
+          "distance": 22
+        },
+        {
+          "id": "Commons_81751002",
+          "distance": 22
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_63434793",
+          "distance": 20
+        },
+        {
+          "id": "AIC_113093",
+          "distance": 26
+        }
+      ],
+      "visual_theme_review": "雪中机车、河畔散步、池塘雪景、结霜的田野及阳光下的雪中麦垛；视觉从冷灰、淡蓝到明亮的金黄，主题一致，不改变原始画面。",
+      "group": 54
     }
   },
   {
@@ -31436,8 +31583,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-05_Monet_Raureif.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图复核馆方记录、Commons许可、作品及历史图像，未发现重复。",
     "file": "assets/artworks/commons/Commons_117016708.jpg",
     "sha256": "68299ad5ee3914a0c8e8611a5a5af3691d32b5c65d24631ecf25911bb1d9a21c",
     "width": 1280,
@@ -31446,7 +31593,9 @@
     "wikidata_ids": [
       "Q108479164"
     ],
-    "groups": [],
+    "groups": [
+      54
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -31466,6 +31615,53 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:19:58.114168+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-05_Monet_Raureif.jpg",
+      "source_page_id": 117016708,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-05_claude-monet-frost",
+      "creator_evidence": "Claude Monet；馆方目录及Commons条目",
+      "rights_evidence": "Public domain；Commons API精确文件许可 PD-art|PD-old-100-expired",
+      "wikidata_ids": [
+        "Q108479164"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-05"
+      ],
+      "identity_check": "巴贝里尼博物馆 MB-Mon-05，1875，《霜》，W363，画中树影与光照区域分隔，非既有雪景构图；与265张已关联及30张待核疑似历史配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较295张历史与待关联素材，视觉比对最相近的四幅及疑似历史配图；麦垛另逐幅对照历史题名筛选的17件；平台全部76条及随后第53组定时记录核对，未见新题名或其他1月2日定时。六篇历史配图仍保留排除，不声称逐张平台已核验。",
+      "nearest_historical": [
+        {
+          "id": "AIC_100191",
+          "distance": 18
+        },
+        {
+          "id": "NGA_72138",
+          "distance": 18
+        },
+        {
+          "id": "AIC_16560",
+          "distance": 20
+        },
+        {
+          "id": "AIC_81540",
+          "distance": 20
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_7175403",
+          "distance": 26
+        },
+        {
+          "id": "AIC_113093",
+          "distance": 28
+        }
+      ],
+      "visual_theme_review": "雪中机车、河畔散步、池塘雪景、结霜的田野及阳光下的雪中麦垛；视觉从冷灰、淡蓝到明亮的金黄，主题一致，不改变原始画面。",
+      "group": 54
     }
   },
   {
@@ -32834,8 +33030,8 @@
     "museum": "Index collections (not verified current location): Buffalo AKG Art Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Chemin_de_halage_%C3%A0_Argenteuil_(Towpath_at_Argenteuil,_Winter),_1875-1876.tif",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-27逐图复核馆方记录、Commons许可、作品及历史图像，未发现重复。",
     "file": "assets/artworks/commons/Commons_79297805.jpg",
     "sha256": "e7c0c36532e01c53ab4abf662b23aadad0070fc91855ea142dbc906b6e15efec",
     "width": 1280,
@@ -32844,7 +33040,9 @@
     "wikidata_ids": [
       "Q77467845"
     ],
-    "groups": [],
+    "groups": [
+      54
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -32862,6 +33060,53 @@
         "Buffalo AKG Art Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-27T09:19:58.114168+08:00",
+      "run_id": "window-20261227",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Chemin_de_halage_%C3%A0_Argenteuil_(Towpath_at_Argenteuil,_Winter),_1875-1876.tif",
+      "source_page_id": 79297805,
+      "museum_reference": "https://buffaloakg.org/timelines/journey-through-modern-art",
+      "creator_evidence": "Claude Monet；馆方目录及Commons条目",
+      "rights_evidence": "Public domain；Commons API精确文件许可 PD-art|PD-old-auto-expired|deathyear=1926",
+      "wikidata_ids": [
+        "Q77467845"
+      ],
+      "inventory_numbers": [
+        "1919:8"
+      ],
+      "identity_check": "布法罗AKG艺术博物馆1919:8，1875–76；河畔纤道和行人，馆方作品说明一致；Commons原文件页面常规搜索打开失败，但以准确page ID的Commons API元数据及wikitext直接核对许可成功；与265张已关联及30张待核疑似历史配图的SHA-256、作品ID和馆藏号对照无重合。",
+      "historical_comparison": "全图及裁边pHash比较295张历史与待关联素材，视觉比对最相近的四幅及疑似历史配图；麦垛另逐幅对照历史题名筛选的17件；平台全部76条及随后第53组定时记录核对，未见新题名或其他1月2日定时。六篇历史配图仍保留排除，不声称逐张平台已核验。",
+      "nearest_historical": [
+        {
+          "id": "Commons_79327189",
+          "distance": 18
+        },
+        {
+          "id": "Commons_12374439",
+          "distance": 20
+        },
+        {
+          "id": "Commons_80381223",
+          "distance": 20
+        },
+        {
+          "id": "Commons_9028621",
+          "distance": 20
+        }
+      ],
+      "nearest_held": [
+        {
+          "id": "Commons_129881145",
+          "distance": 24
+        },
+        {
+          "id": "Commons_144943477",
+          "distance": 24
+        }
+      ],
+      "visual_theme_review": "雪中机车、河畔散步、池塘雪景、结霜的田野及阳光下的雪中麦垛；视觉从冷灰、淡蓝到明亮的金黄，主题一致，不改变原始画面。",
+      "group": 54
     }
   },
   {
