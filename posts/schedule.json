@@ -1653,6 +1653,38 @@
         "schedule_at": "2027-01-01T20:00:00+08:00",
         "status": "scheduled_success"
       }
+    ],
+    "possible_asset_ids": [
+      "AIC_113090",
+      "AIC_113093",
+      "Commons_10370865",
+      "Commons_7175403",
+      "Commons_199281661",
+      "Commons_89347418",
+      "Commons_27612622",
+      "Commons_117630285",
+      "Commons_65211425",
+      "Commons_129881145",
+      "Commons_748732",
+      "Commons_2327007",
+      "Commons_29675116",
+      "Commons_76621738",
+      "Commons_80549155",
+      "Commons_189209464",
+      "Commons_80070642",
+      "Commons_144943477",
+      "Commons_25702346",
+      "Commons_25702387",
+      "Commons_25702488",
+      "Commons_56716992",
+      "Commons_11899987",
+      "Commons_21857417",
+      "Commons_2327225",
+      "Commons_2327252",
+      "Commons_48959761",
+      "Commons_49215132",
+      "Commons_63434793",
+      "Commons_94101769"
     ]
   },
   "cadence": {

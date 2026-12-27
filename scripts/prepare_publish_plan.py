@@ -7,6 +7,7 @@ from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from schedule_cadence import next_slot,latest_scheduled_slot
+from history_hold import possible_asset_ids
 
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--plan',required=True);parser.add_argument('--visual-review-confirmed',action='store_true');args=parser.parse_args()
@@ -16,6 +17,9 @@ def save(p,d):(ROOT/p).write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n'
 plan_path=(ROOT/args.plan).resolve();assert plan_path.is_relative_to(ROOT)
 plan=json.loads(plan_path.read_text());run_id=plan['run_id'];proof=load('.cache/'+run_id+'/source_checks.json');byproof={e['id']:e for e in proof['images']}
 rows=load('catalog/artworks.json');byid={e['id']:e for e in rows};schedule=load('posts/schedule.json');posts=schedule['posts']
+held=possible_asset_ids(schedule,rows)
+assert not held.intersection(i for g in plan['groups'] for i in g['asset_ids']),'Plan contains a platform-history hold'
+assert proof.get('possible_history_asset_ids',[])==sorted(held),'Review must include current platform-history hold images'
 assert all(p['status']=='scheduled_success' for p in posts),'Resolve earlier draft/unknown/in-progress records first'
 assert not set(g['group'] for g in plan['groups'])&{p['group'] for p in posts}
 used={f for p in posts for f in p['images']};now=datetime.now(ZoneInfo('Asia/Shanghai'));stamp=now.isoformat()
@@ -31,8 +35,8 @@ for g in plan['groups']:
   assert e['status']=='candidate_ready' and e['file'] not in used and source['license'] in ['Public domain','CC0']
   e['status']='approved';e['notes']=str(now.date())+'逐图复核来源许可、作品身份、主题画面及历史版本；未发现与已记录分组重复'
   e['review_verification']=dict(checked_at=stamp,run_id=run_id,source_url=source['source_url'],source_revision_id=source['source_revision_id'],creator_evidence=source['source_artist'],rights_evidence=source['license'],wikidata_ids=e.get('wikidata_ids',[]),inventory_numbers=e.get('source_metadata',{}).get('inventory_numbers',[]),
-    identity_check='Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded posts',
-    historical_comparison=f"SHA-256 and full/cropped pHash against {proof['historical_file_count']} historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
+    identity_check='Compared indexed work IDs and source collection/inventory facts where available; no overlap with known IDs of recorded or possibly used works',
+    historical_comparison=f"SHA-256 and full/cropped pHash against {proof['historical_file_count']} recorded/possibly used historical files; visually inspected selected image and three nearest historical matches; coherent five-image themes",
     nearest_historical=source['nearest_historical'],visual_theme_review='Inspected whole group; no new cropping, frames, or colour grading applied',group=g['group'])
   e['groups']=sorted(set(e.get('groups',[])+[g['group']]));used.add(e['file']);images.append(e['file'])
  rights='公共领域及 CC0 开放图像' if any(byproof[i]['license']=='CC0' for i in g['asset_ids']) else '公共领域开放图像'

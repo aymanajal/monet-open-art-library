@@ -1,6 +1,7 @@
 """Verify asset hashes, catalog links and schedule references using the standard library."""
 import csv,hashlib,json
 from schedule_cadence import next_slot
+from history_hold import possible_asset_ids
 from datetime import datetime
 from pathlib import Path
 
@@ -26,6 +27,7 @@ with (ROOT/'catalog/artworks.csv').open(encoding='utf-8-sig',newline='') as f:
     assert {r['id'] for r in csv.DictReader(f)}=={e['id'] for e in entries},'CSV/JSON catalog mismatch'
 schedule=load('posts/schedule.json')
 posts=schedule['posts']
+held=possible_asset_ids(schedule,entries)
 assert len({p['group'] for p in posts})==len(posts),'duplicate groups'
 assert len({datetime.fromisoformat(p['schedule_at']) for p in posts})==len(posts),'duplicate linked scheduled time'
 used=set()
@@ -70,6 +72,8 @@ if ledger_path.exists():
         original=byid[a['id']]
         assert a['file']==original['file'] and a['sha256']==original['sha256'],a['id']
         assert a['review_status']==original['status'],a['id']
+        if a['id'] in held:
+            assert a['upload_state']=='平台历史配图待核验_禁止新备稿' and not a['recorded_groups'] and a['provisional_group'] is None,a['id']
     old={p['group']:p for p in posts}
     assert {p['group'] for p in ledger['recorded_posts']}==set(old)
     for p in ledger['recorded_posts']:
@@ -85,12 +89,15 @@ if ledger_path.exists():
         if previous:assert when==next_slot(previous,ledger.get('cadence',{}))
         previous=when
         for ident,f in zip(batch['asset_ids'],batch['images']):
+            assert ident not in held,('platform-history hold leaked into provisional batch',ident)
             assert byid[ident]['file']==f and f not in allocated,(batch['id'],ident)
             assert byid[ident]['status'] in ['approved','candidate_ready']
             allocated.add(f)
     for ident in ledger['partial_pool_ids']:
+        assert ident not in held,('platform-history hold leaked into leftovers',ident)
         f=byid[ident]['file'];assert f not in allocated;allocated.add(f)
     assert ledger['summary']['asset_files']==len(entries)
+    assert ledger['summary']['possible_history_hold_images']==len(held)
 for p in ROOT.rglob('*'):
     if '.git' in p.parts or '.cache' in p.parts:continue
     assert p.name!='cookies.json' and not p.name.endswith('.pem') and '二维码' not in p.name,p

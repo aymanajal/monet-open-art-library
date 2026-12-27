@@ -3,6 +3,7 @@ import argparse,json,sys
 from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from history_hold import possible_asset_ids
 
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description=__doc__)
@@ -10,7 +11,8 @@ parser.add_argument('--group',type=int,help='existing schedule group, e.g. 23; P
 parser.add_argument('--as-of',help='timezone-aware ISO8601 for testing only')
 args=parser.parse_args()
 data=json.loads((ROOT/'posts/schedule.json').read_text())
-rows={e['file']:e for e in json.loads((ROOT/'catalog/artworks.json').read_text())}
+entries=json.loads((ROOT/'catalog/artworks.json').read_text());rows={e['file']:e for e in entries}
+possible_asset_ids(data,entries)
 pending=[p for p in data['posts'] if p['status']=='prepared_outside_window']
 if args.group is not None:
  pending=[p for p in data['posts'] if p['group']==args.group]

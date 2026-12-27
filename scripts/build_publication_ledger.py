@@ -5,6 +5,7 @@ from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from schedule_cadence import next_slot,cadence_label,latest_scheduled_slot
+from history_hold import possible_asset_ids
 
 ROOT=Path(__file__).resolve().parents[1]
 TZ=ZoneInfo('Asia/Shanghai')
@@ -26,6 +27,7 @@ def safe(s):return str(s).replace('|',' / ').replace('\n',' ')
 def build(as_of=None):
  now=as_of or datetime.now(TZ)
  rows=load('catalog/artworks.json');schedule=load('posts/schedule.json');posts=schedule['posts'];cadence=schedule.get('cadence',{})
+ held=possible_asset_ids(schedule,rows)
  byfile={e['file']:e for e in rows};used=defaultdict(list)
  for p in posts:
   for f in p['images']:used[f].append(p)
@@ -45,7 +47,7 @@ def build(as_of=None):
                       asset_ids=[byfile[f]['id'] for f in p['images']],images=p['images'],verification=p.get('verification','')))
  pool=defaultdict(list)
  for e in rows:
-  if e['file'] not in used and e['status'] in ['approved','candidate_ready']:
+  if e['id'] not in held and e['file'] not in used and e['status'] in ['approved','candidate_ready']:
    pool[theme(e)].append(e)
  # These dates are capacity placeholders, NEVER actual platform reservations.
  report=schedule.get('unlinked_schedule_report',{})
@@ -73,6 +75,7 @@ def build(as_of=None):
   if links:
    states=[next(h['upload_state'] for h in history if h['group']==p['group']) for p in links]
    state='；'.join(states)
+  elif e['id'] in held:state='平台历史配图待核验_禁止新备稿'
   elif e['id'] in pending_map:state='无主库上传记录_预分组待复核'
   elif e['id'] in remainders:state='无主库上传记录_主题不足五张待补组'
   else:state='无主库上传记录_素材待复核'
@@ -89,7 +92,7 @@ def build(as_of=None):
    future_submitted_groups=sum(h['upload_state']=='已提交_未来排期' for h in history),
    asset_files_with_submission_record=len({f for p in posts if p['status']=='scheduled_success' for f in p['images']}),
    asset_files_without_submission_record=len(rows)-len({f for p in posts if p['status']=='scheduled_success' for f in p['images']}),
-   provisional_full_groups=len(groups),provisional_group_images=sum(len(g['images']) for g in groups),
+   possible_history_hold_images=len(held),provisional_full_groups=len(groups),provisional_group_images=sum(len(g['images']) for g in groups),
    pool_leftovers=len(remainders),review_or_license_hold_images=sum(not e['recorded_groups'] and not e['provisional_group'] and e['id'] not in remainders for e in assets),
    provisional_first=groups[0]['provisional_at'] if groups else None,provisional_last=groups[-1]['provisional_at'] if groups else None)
  platform_check=load('posts/platform_check.json')
@@ -109,7 +112,7 @@ def build(as_of=None):
   f"- 备稿未上传：{summary['prepared_not_submitted_groups']}组。最近平台检查（{platform_check['checked_on']}）登录状态：{platform_check['login_status']}；该次新增上传{platform_check['new_uploads_this_run']}组。",
   f"- 已占用待提交/提交中：{summary['submission_in_progress_groups']}组；结果不明：{summary['submission_unknown_groups']}组。两类均禁止在其他电脑重传。",
   f"- 无提交成功记录：{summary['asset_files_without_submission_record']}张（含备稿、候选和复核区）。",
-  f"- 按主题预分：{len(groups)}个五图组 / {summary['provisional_group_images']}张；另{len(remainders)}张待补同主题成组，{summary['review_or_license_hold_images']}张暂缓复核。",
+  f"- 按主题预分：{len(groups)}个五图组 / {summary['provisional_group_images']}张；另{len(remainders)}张待补同主题成组，{summary['review_or_license_hold_images']}张暂缓复核（其中{len(held)}张平台历史配图待核验）。",
   f"- 当前节奏：{cadence_label(cadence)}，每组5张。若预分组全部通过核验，占位可延续至 **{summary['provisional_last']}**；这不是平台已经排好的日期。",'',
   '[换电脑操作说明](换电脑继续.md) · [逐图上传状态](逐图上传状态.md) · [机器可读总账](publication_ledger.json)','']
  if reported:
@@ -118,6 +121,8 @@ def build(as_of=None):
   for p in sorted(reported,key=lambda item:item['schedule_at']):
    lines.append(f"| {p['schedule_at']} | {safe(p['title'])} | 已提交定时，实发待核验 |")
   lines.extend(['',report['prior_report'],'',f'末条记录之后的下一占位：{next_available.isoformat()}；实际空档还须逐日核对平台，包括既有排期之间的空档。',''])
+ if held:
+  lines.extend(['### 平台历史配图待核验（禁止作为新备稿）','',f'共 {len(held)} 张可能已使用的素材，非实际配图确认；同一作品的其他版本仍需核对。','', '、'.join(report['possible_asset_ids']),''])
  lines.extend(['## 已有分组：提交记录与备稿','', '| 组 | 标题 | 北京时间 | 上传记录 | 五张素材 |','|---|---|---|---|---|'])
  for h in history:
   imgs='、'.join(f'[{i}](../{f})' for i,f in zip(h['asset_ids'],h['images']))
@@ -151,7 +156,7 @@ def build(as_of=None):
 - 已关联素材的提交成功记录：{summary['recorded_submitted_groups']}组，最近计划时间{latest}；其中{summary['historical_due_unverified_groups']}组已到期但尚未核验实际发布。{report_line}
 - 未提交备稿{summary['prepared_not_submitted_groups']}组；已占用/提交中{summary['submission_in_progress_groups']}组；结果不明{summary['submission_unknown_groups']}组。禁止重传已有成功记录和结果不明的组。
 - {platform_check['checked_on']} 登录快照：{platform_check['login_status']}；该次新增成功提交{platform_check['new_uploads_this_run']}组。提交不等于到期发布。
-- 其他素材预分{len(groups)}个五图候选组（{summary['provisional_group_images']}张）、{len(remainders)}张待补组、{summary['review_or_license_hold_images']}张复核暂缓；日期仅占位至{summary['provisional_last']}，不是已上传排期。
+- 其他素材预分{len(groups)}个五图候选组（{summary['provisional_group_images']}张）、{len(remainders)}张待补组、{summary['review_or_license_hold_images']}张复核暂缓（其中{len(held)}张平台历史配图待核验）；日期仅占位至{summary['provisional_last']}，不是已上传排期。
 - 新电脑拉取主库并重新登录即可接续；Cookie、二维码、机器绝对路径和原始响应不进入公开仓库。
 
 '''

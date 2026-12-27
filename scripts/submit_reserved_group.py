@@ -3,6 +3,7 @@ import argparse,hashlib,json,re,subprocess,sys,urllib.request
 from datetime import datetime,timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from history_hold import possible_asset_ids
 
 ROOT=Path(__file__).resolve().parents[1];TZ=ZoneInfo('Asia/Shanghai')
 def run(*args):return subprocess.check_output(args,cwd=ROOT,text=True).strip()
@@ -18,7 +19,8 @@ assert p['status']=='submission_in_progress' and p.get('submission_attempt'),'No
 assert not p['submission_attempt'].get('called_at'),'This attempt was already called; verify platform before retry'
 now=datetime.now(TZ);due=datetime.fromisoformat(p['schedule_at'])
 assert now+timedelta(hours=1)<=due<=now+timedelta(days=14),'Do not fall back to immediate publication'
-assets={e['file']:e for e in load('catalog/artworks.json')}
+rows=load('catalog/artworks.json');assets={e['file']:e for e in rows}
+possible_asset_ids(data,rows)
 assert len(p['images'])==5 and len(p['title'])<=20 and len(p['content'])<=1000
 for f in p['images']:
  assert assets[f]['status']=='approved' and (ROOT/f).is_file()
