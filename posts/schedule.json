@@ -1638,13 +1638,18 @@
         "assets/artworks/commons/Commons_5765797.jpg"
       ],
       "schedule_at": "2027-01-03T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "已完成逐图来源、作品身份、视觉和历史去重；创作服务平台已确认1月3日20:00空位；主库预留尚未上传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2027-01-03 20:00（GMT+8:00 北京时间）。尚未实际发布。",
       "submission_attempt": {
         "attempt_id": "window-20261228-group-55",
         "run_id": "window-20261228",
         "reserved_at": "2026-12-28T09:13:11+08:00",
-        "planned_schedule_at": "2027-01-03T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-03T20:00:00+08:00",
+        "reservation_commit": "a235ba4b3a58d750a6cf0a18b5e0bfc633101e58",
+        "method": "visible_creator_browser",
+        "finished_at": "2026-12-28T09:16:49+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "创作服务平台返回发布成功，全部笔记78→79；笔记管理新增唯一匹配标题、定时2027-01-03 20:00北京时间、审核中，5图与预览顺序及五个实际话题匹配。"
       }
     }
   ],

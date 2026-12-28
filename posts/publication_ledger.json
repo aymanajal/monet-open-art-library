@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-28T09:13:11+08:00",
+  "as_of": "2026-12-28T09:16:49+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,32 +23,33 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-28",
-    "checked_at": "2026-12-28T09:13:11+08:00",
+    "checked_at": "2026-12-28T09:16:49+08:00",
     "timezone": "Asia/Shanghai",
     "login_status": "logged_in",
     "run_id": "window-20261228",
-    "evidence": "平台全部78篇，12月28日至1月2日六日20:00均已定时，1月3日20:00无占用；已发布筛选确认第53组12月27日20:01实发。已保留6条未关联配图的历史记录及30图排除名单。",
-    "new_uploads_this_run": 0,
+    "evidence": "平台创作页明确发布成功，笔记管理总数78→79；新第55组1月3日20:00定时成功、审核中；原12月28日–1月2日六日20:00均未变，连续七日已定时。已发布筛选核对第53组12月27日20:01实发。历史6篇配图仍待关联、30图排除名单保留。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [
       53
     ],
     "tool_version": "visible_creator_browser",
     "scheduled_groups_verified": [
-      54
+      54,
+      55
     ]
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 54,
+    "recorded_submitted_groups": 55,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 1,
-    "asset_files_with_submission_record": 270,
-    "asset_files_without_submission_record": 1186,
+    "future_submitted_groups": 2,
+    "asset_files_with_submission_record": 275,
+    "asset_files_without_submission_record": 1181,
     "possible_history_hold_images": 30,
     "provisional_full_groups": 127,
     "provisional_group_images": 635,
@@ -1306,8 +1307,8 @@
       "group": 55,
       "title": "莫奈67岁第一次去威尼斯",
       "schedule_at": "2027-01-03T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_57670823",
@@ -1323,7 +1324,7 @@
         "assets/artworks/commons/Commons_151599936.jpg",
         "assets/artworks/commons/Commons_5765797.jpg"
       ],
-      "verification": "已完成逐图来源、作品身份、视觉和历史去重；创作服务平台已确认1月3日20:00空位；主库预留尚未上传。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2027-01-03 20:00（GMT+8:00 北京时间）。尚未实际发布。"
     }
   ],
   "provisional_batches": [
@@ -10235,7 +10236,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Grand_Canal_et_Santa_Maria_della_Salute_W_1740.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         55
       ],
@@ -14164,7 +14165,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Saint-Georges_majeur_au_cr%C3%A9puscule.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         55
       ],
@@ -14391,7 +14392,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         55
       ],
@@ -20563,7 +20564,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Twilight,_Venice_-_Artizon_Museum.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         55
       ],
@@ -21907,7 +21908,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Doge%27s_Palace_Seen_from_San_Giorgio_Maggiore_MET_DT1904.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         55
       ],
