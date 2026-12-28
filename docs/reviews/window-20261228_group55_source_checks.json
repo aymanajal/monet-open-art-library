@@ -1,0 +1,223 @@
+{
+  "run_id": "window-20261228",
+  "historical_file_count": 300,
+  "possible_history_asset_ids": [
+    "AIC_113090",
+    "AIC_113093",
+    "Commons_10370865",
+    "Commons_117630285",
+    "Commons_11899987",
+    "Commons_129881145",
+    "Commons_144943477",
+    "Commons_189209464",
+    "Commons_199281661",
+    "Commons_21857417",
+    "Commons_2327007",
+    "Commons_2327225",
+    "Commons_2327252",
+    "Commons_25702346",
+    "Commons_25702387",
+    "Commons_25702488",
+    "Commons_27612622",
+    "Commons_29675116",
+    "Commons_48959761",
+    "Commons_49215132",
+    "Commons_56716992",
+    "Commons_63434793",
+    "Commons_65211425",
+    "Commons_7175403",
+    "Commons_748732",
+    "Commons_76621738",
+    "Commons_80070642",
+    "Commons_80549155",
+    "Commons_89347418",
+    "Commons_94101769"
+  ],
+  "images": [
+    {
+      "id": "Commons_57670823",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Doge%27s_Palace_Seen_from_San_Giorgio_Maggiore_MET_DT1904.jpg",
+      "source_revision_id": 1046058745,
+      "source_revision_timestamp": "2025-06-19T22:34:31Z",
+      "source_title": "The Doge's Palace Seen from San Giorgio Maggiore \" \"",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "59.188.1"
+      ],
+      "wikidata_ids": [
+        "Q19914267"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_36187633",
+          "distance": 18
+        },
+        {
+          "id": "SLAM_7822",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16571",
+          "distance": 22
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437129",
+      "identity_check": "Met 59.188.1 / W1755，1908，隔水自圣乔治岛望总督宫，淡粉黄建筑、蓝紫水面；Met的馆方作品记录与Commons精确图相符。",
+      "rights_evidence": "CC0；Commons精确文件 {{Cc-zero}}；Met作品页仅用于作品身份，并未使用其受限制的下载界面。"
+    },
+    {
+      "id": "Commons_106742902",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg",
+      "source_revision_id": 1221068971,
+      "source_revision_timestamp": "2026-05-27T08:48:59Z",
+      "source_title": "The Palazzo Ducale, Seen from San Giorgio Maggiore",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "artist": "{{creator:Claude Monet}}"
+      },
+      "inventory_numbers": [
+        "91.3910"
+      ],
+      "wikidata_ids": [
+        "Q19882862"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_36187633",
+          "distance": 20
+        },
+        {
+          "id": "Commons_51462943",
+          "distance": 20
+        },
+        {
+          "id": "Commons_79433228",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.guggenheim.org/wp-content/uploads/2016/08/guggenheim-pub-capolavori-del-guggenheim-2005.pdf#page=89",
+      "identity_check": "Guggenheim 91.3910，1908，总督宫位置更靠右、灰粉天色及水面细金光；馆方目录第87页确认同名独立作品、65×100.5cm。",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1908作品；原Flickr复制图 Dr. Alexey Yakovlev 标为CC BY-SA 2.0，另行保留摄影者、许可链接与未改动说明。"
+    },
+    {
+      "id": "Commons_118121769",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Grand_Canal_et_Santa_Maria_della_Salute_W_1740.jpg",
+      "source_revision_id": 1191519178,
+      "source_revision_timestamp": "2026-04-04T18:02:57Z",
+      "source_title": "Le Grand Canal et Santa Maria della Salute",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "Private Collection",
+        "artist": "{{creator:Claude Monet}}",
+        "title": "{{title|Le Grand Canal et Santa Maria della Salute}}"
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q136341503"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 20
+        },
+        {
+          "id": "AIC_113093",
+          "distance": 22
+        },
+        {
+          "id": "Commons_12777205",
+          "distance": 22
+        }
+      ],
+      "museum_reference": "https://www.sothebys.com/en/buy/auction/2022/modern-evening-auction/le-grand-canal-et-santa-maria-della-salute-2",
+      "identity_check": "1908《威尼斯大运河与安康圣母教堂》W1740，2022苏富比 Lot 8 确认署名、尺寸73.5×92.5cm及1912展览史；不推断当前持有人；左前景石阶和碧绿水面与历史第18组别作不同。",
+      "rights_evidence": "Commons精确文件 PD-old-auto-expired|deathyear=1926；作品1908且1912公开展出；使用Commons版本而非拍卖网站图。"
+    },
+    {
+      "id": "Commons_151599936",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Twilight,_Venice_-_Artizon_Museum.jpg",
+      "source_revision_id": 980663198,
+      "source_revision_timestamp": "2025-01-07T11:51:08Z",
+      "source_title": "Twilight, Venice",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "",
+        "institution": "{{Institution:Bridgestone Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": ""
+      },
+      "inventory_numbers": [],
+      "wikidata_ids": [
+        "Q47781873"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_20535",
+          "distance": 18
+        },
+        {
+          "id": "Commons_106018412",
+          "distance": 18
+        },
+        {
+          "id": "Commons_155878",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.artizon.museum/en/collection/search/detail/22492",
+      "identity_check": "Artizon《Twilight, Venice》约1908，W1769；馆方确认教堂轮廓、天水不同笔触；独立画作，800×629原文件逐图检查笔触可辨、无额外缩放或改色。",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926。"
+    },
+    {
+      "id": "Commons_5765797",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Saint-Georges_majeur_au_cr%C3%A9puscule.jpg",
+      "source_revision_id": 1198410146,
+      "source_revision_timestamp": "2026-04-16T13:20:58Z",
+      "source_title": "San Giorgio Maggiore by Twilight \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "accession number": "NMW A 2485",
+        "institution": "",
+        "artist": "",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "NMW A 2485"
+      ],
+      "wikidata_ids": [
+        "Q3947218"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_106018412",
+          "distance": 18
+        },
+        {
+          "id": "Commons_22009559",
+          "distance": 20
+        },
+        {
+          "id": "AIC_14634",
+          "distance": 22
+        }
+      ],
+      "museum_reference": "https://museum.wales/collections/online/object/3c177aac-974b-33fe-9afc-34f7ba533d36/San-Giorgio-Maggiore-Twilight/?field0=agent_uuid&value0=a83d5681-82df-3757-90a1-e0ee8fb59775",
+      "identity_check": "Museum Wales NMW A 2485，1908，圣乔治马焦雷教堂暮色；馆方确认65.2×92.4cm、1912巴黎展购藏；相比Artizon画版本更鲜明夕阳且钟楼位置、水波笔触不同。",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1912公开展出的作品。"
+    }
+  ],
+  "checked_at": "2026-12-28T09:13:11+08:00",
+  "scope": "5 exact Commons versions; official museum/catalog references, source creator/license, 270 linked and 30 presumed-history works plus live title/date search; 800px Artizon visual quality; not all unlinked platform photos identified."
+}

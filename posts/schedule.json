@@ -1582,7 +1582,9 @@
         "finished_at": "2026-12-27T09:16:31.895075+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作平台返回发布成功；笔记管理总数76→77，新增标题、封面、准确20:00时间一致，审核中。"
-      }
+      },
+      "publication_verified_at": "2026-12-28T09:13:11+08:00",
+      "publication_evidence": "2026-12-28 创作服务平台已发布筛选中唯一对应标题，显示实际发布于2026-12-27 20:01（北京时间）；可见观看及互动指标。"
     },
     {
       "group": 54,
@@ -1615,6 +1617,34 @@
         "finished_at": "2026-12-27T09:22:44.461389+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作平台返回发布成功；笔记管理总数77→78，新增标题、封面、准确20:00时间一致，审核中。"
+      }
+    },
+    {
+      "group": 55,
+      "title": "莫奈67岁第一次去威尼斯",
+      "content": "1908年秋天，67岁的莫奈和妻子爱丽丝第一次来到威尼斯。他隔水画总督宫，也沿大运河看水面的倒影。\n\n前两幅《从圣乔治马焦雷岛看总督宫》，同样的建筑在蓝紫和灰金色的光里，像是不同的城市。第三幅《威尼斯大运河与安康圣母教堂》里，立柱与水波形成鲜明对比。最后两幅《威尼斯暮色》《圣乔治马焦雷教堂的暮色》，天空的笔触翻涌，水面的笔触横着走。\n\n作品：莫奈，1908年（图4约1908年）。依次来源：大都会艺术博物馆、古根海姆博物馆、苏富比作品目录W1740、东京Artizon美术馆、威尔士国家博物馆。\n图源：Wikimedia Commons（公共领域及CC0）；图2复制图摄影 Dr. Alexey Yakovlev，CC BY-SA 2.0（creativecommons.org/licenses/by-sa/2.0/），未修改。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "威尼斯",
+        "油画欣赏",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_57670823.jpg",
+        "assets/artworks/commons/Commons_106742902.jpg",
+        "assets/artworks/commons/Commons_118121769.jpg",
+        "assets/artworks/commons/Commons_151599936.jpg",
+        "assets/artworks/commons/Commons_5765797.jpg"
+      ],
+      "schedule_at": "2027-01-03T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已完成逐图来源、作品身份、视觉和历史去重；创作服务平台已确认1月3日20:00空位；主库预留尚未上传。",
+      "submission_attempt": {
+        "attempt_id": "window-20261228-group-55",
+        "run_id": "window-20261228",
+        "reserved_at": "2026-12-28T09:13:11+08:00",
+        "planned_schedule_at": "2027-01-03T20:00:00+08:00"
       }
     }
   ],

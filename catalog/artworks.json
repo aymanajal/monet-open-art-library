@@ -14186,8 +14186,8 @@
     "museum": "Index collections (not verified current location): unspecified",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Grand_Canal_et_Santa_Maria_della_Salute_W_1740.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-28逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_118121769.jpg",
     "sha256": "878ed2ff15e1ead4824eec7ae5a66720498e4a3f7ba13851dd69315157fa0f6a",
     "width": 1280,
@@ -14196,7 +14196,9 @@
     "wikidata_ids": [
       "Q136341503"
     ],
-    "groups": [],
+    "groups": [
+      55
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -14208,6 +14210,37 @@
       "harvest": "20261020-global",
       "collection_names": [],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-28T09:13:11+08:00",
+      "run_id": "window-20261228",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Grand_Canal_et_Santa_Maria_della_Salute_W_1740.jpg",
+      "source_revision_id": 1191519178,
+      "museum_reference": "https://www.sothebys.com/en/buy/auction/2022/modern-evening-auction/le-grand-canal-et-santa-maria-della-salute-2",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-old-auto-expired|deathyear=1926；作品1908且1912公开展出；使用Commons版本而非拍卖网站图。",
+      "wikidata_ids": [
+        "Q136341503"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "1908《威尼斯大运河与安康圣母教堂》W1740，2022苏富比 Lot 8 确认署名、尺寸73.5×92.5cm及1912展览史；不推断当前持有人；左前景石阶和碧绿水面与历史第18组别作不同。",
+      "historical_comparison": "SHA-256、作品ID、馆藏号及全图/裁边pHash与270已关联及30历史疑似图比对；人工逐图查看三近邻、全部30疑似图及两种总督宫、两种暮色、大运河历史相近作品；创作平台搜索威尼斯返回4篇，标题和时间均与第6、9、18、31组匹配。未声称已逐张核实全部平台历史配图，30疑似图仍排除。",
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 20
+        },
+        {
+          "id": "AIC_113093",
+          "distance": 22
+        },
+        {
+          "id": "Commons_12777205",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "五图均为威尼斯独立作品；两幅总督宫及两幅圣乔治岛暮色是同题不同画，中央大运河连接清晨/暮色观画角度，不宣称严格时间序列。无新增裁剪、调色或覆盖。",
+      "group": 55
     }
   },
   {
@@ -26808,8 +26841,8 @@
     "museum": "Index collections (not verified current location): Amgueddfa Cymru – Museum Wales",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Saint-Georges_majeur_au_cr%C3%A9puscule.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-28逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_5765797.jpg",
     "sha256": "008c467529457b7b187b26813941e977b1eff8c3bf821117615a48c23d37c0b5",
     "width": 1280,
@@ -26818,7 +26851,9 @@
     "wikidata_ids": [
       "Q3947218"
     ],
-    "groups": [],
+    "groups": [
+      55
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -26836,6 +26871,39 @@
         "Amgueddfa Cymru – Museum Wales"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-28T09:13:11+08:00",
+      "run_id": "window-20261228",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Saint-Georges_majeur_au_cr%C3%A9puscule.jpg",
+      "source_revision_id": 1198410146,
+      "museum_reference": "https://museum.wales/collections/online/object/3c177aac-974b-33fe-9afc-34f7ba533d36/San-Giorgio-Maggiore-Twilight/?field0=agent_uuid&value0=a83d5681-82df-3757-90a1-e0ee8fb59775",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1912公开展出的作品。",
+      "wikidata_ids": [
+        "Q3947218"
+      ],
+      "inventory_numbers": [
+        "NMW A 2485"
+      ],
+      "identity_check": "Museum Wales NMW A 2485，1908，圣乔治马焦雷教堂暮色；馆方确认65.2×92.4cm、1912巴黎展购藏；相比Artizon画版本更鲜明夕阳且钟楼位置、水波笔触不同。",
+      "historical_comparison": "SHA-256、作品ID、馆藏号及全图/裁边pHash与270已关联及30历史疑似图比对；人工逐图查看三近邻、全部30疑似图及两种总督宫、两种暮色、大运河历史相近作品；创作平台搜索威尼斯返回4篇，标题和时间均与第6、9、18、31组匹配。未声称已逐张核实全部平台历史配图，30疑似图仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_106018412",
+          "distance": 18
+        },
+        {
+          "id": "Commons_22009559",
+          "distance": 20
+        },
+        {
+          "id": "AIC_14634",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "五图均为威尼斯独立作品；两幅总督宫及两幅圣乔治岛暮色是同题不同画，中央大运河连接清晨/暮色观画角度，不宣称严格时间序列。无新增裁剪、调色或覆盖。",
+      "group": 55
     }
   },
   {
@@ -27537,8 +27605,8 @@
     "museum": "Index collections (not verified current location): Solomon R. Guggenheim Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-28逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_106742902.jpg",
     "sha256": "31834c205cc32515efbfdf8fb07c7f32dac0c94cb5225c273e137613492b64ad",
     "width": 1280,
@@ -27547,7 +27615,9 @@
     "wikidata_ids": [
       "Q19882862"
     ],
-    "groups": [],
+    "groups": [
+      55
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -27565,6 +27635,39 @@
         "Solomon R. Guggenheim Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-28T09:13:11+08:00",
+      "run_id": "window-20261228",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg",
+      "source_revision_id": 1221068971,
+      "museum_reference": "https://www.guggenheim.org/wp-content/uploads/2016/08/guggenheim-pub-capolavori-del-guggenheim-2005.pdf#page=89",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1908作品；原Flickr复制图 Dr. Alexey Yakovlev 标为CC BY-SA 2.0，另行保留摄影者、许可链接与未改动说明。",
+      "wikidata_ids": [
+        "Q19882862"
+      ],
+      "inventory_numbers": [
+        "91.3910"
+      ],
+      "identity_check": "Guggenheim 91.3910，1908，总督宫位置更靠右、灰粉天色及水面细金光；馆方目录第87页确认同名独立作品、65×100.5cm。",
+      "historical_comparison": "SHA-256、作品ID、馆藏号及全图/裁边pHash与270已关联及30历史疑似图比对；人工逐图查看三近邻、全部30疑似图及两种总督宫、两种暮色、大运河历史相近作品；创作平台搜索威尼斯返回4篇，标题和时间均与第6、9、18、31组匹配。未声称已逐张核实全部平台历史配图，30疑似图仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_36187633",
+          "distance": 20
+        },
+        {
+          "id": "Commons_51462943",
+          "distance": 20
+        },
+        {
+          "id": "Commons_79433228",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五图均为威尼斯独立作品；两幅总督宫及两幅圣乔治岛暮色是同题不同画，中央大运河连接清晨/暮色观画角度，不宣称严格时间序列。无新增裁剪、调色或覆盖。",
+      "group": 55
     }
   },
   {
@@ -45478,8 +45581,8 @@
     "museum": "Index collections (not verified current location): Artizon Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Twilight,_Venice_-_Artizon_Museum.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-28逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_151599936.jpg",
     "sha256": "6a139ba25e7d54e211954c02796a106c5ab69f6370e42f4ddbcd49f56fc5c672",
     "width": 800,
@@ -45488,7 +45591,9 @@
     "wikidata_ids": [
       "Q47781873"
     ],
-    "groups": [],
+    "groups": [
+      55
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [],
@@ -45504,6 +45609,37 @@
         "Artizon Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-28T09:13:11+08:00",
+      "run_id": "window-20261228",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Twilight,_Venice_-_Artizon_Museum.jpg",
+      "source_revision_id": 980663198,
+      "museum_reference": "https://www.artizon.museum/en/collection/search/detail/22492",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926。",
+      "wikidata_ids": [
+        "Q47781873"
+      ],
+      "inventory_numbers": [],
+      "identity_check": "Artizon《Twilight, Venice》约1908，W1769；馆方确认教堂轮廓、天水不同笔触；独立画作，800×629原文件逐图检查笔触可辨、无额外缩放或改色。",
+      "historical_comparison": "SHA-256、作品ID、馆藏号及全图/裁边pHash与270已关联及30历史疑似图比对；人工逐图查看三近邻、全部30疑似图及两种总督宫、两种暮色、大运河历史相近作品；创作平台搜索威尼斯返回4篇，标题和时间均与第6、9、18、31组匹配。未声称已逐张核实全部平台历史配图，30疑似图仍排除。",
+      "nearest_historical": [
+        {
+          "id": "AIC_20535",
+          "distance": 18
+        },
+        {
+          "id": "Commons_106018412",
+          "distance": 18
+        },
+        {
+          "id": "Commons_155878",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五图均为威尼斯独立作品；两幅总督宫及两幅圣乔治岛暮色是同题不同画，中央大运河连接清晨/暮色观画角度，不宣称严格时间序列。无新增裁剪、调色或覆盖。",
+      "group": 55
     }
   },
   {
@@ -49471,8 +49607,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Doge%27s_Palace_Seen_from_San_Giorgio_Maggiore_MET_DT1904.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-28逐图核对馆方或作品目录、Commons许可、作品身份、画面及历史和待关联素材，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670823.jpg",
     "sha256": "272b71f834906ba81f4154317fdadeb030ff305c8f9fcdd4c8de89de10f40e7d",
     "width": 1280,
@@ -49481,7 +49617,9 @@
     "wikidata_ids": [
       "Q19914267"
     ],
-    "groups": [],
+    "groups": [
+      55
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -49499,6 +49637,39 @@
         "Metropolitan Museum of Art"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2026-12-28T09:13:11+08:00",
+      "run_id": "window-20261228",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Doge%27s_Palace_Seen_from_San_Giorgio_Maggiore_MET_DT1904.jpg",
+      "source_revision_id": 1046058745,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437129",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "CC0；Commons精确文件 {{Cc-zero}}；Met作品页仅用于作品身份，并未使用其受限制的下载界面。",
+      "wikidata_ids": [
+        "Q19914267"
+      ],
+      "inventory_numbers": [
+        "59.188.1"
+      ],
+      "identity_check": "Met 59.188.1 / W1755，1908，隔水自圣乔治岛望总督宫，淡粉黄建筑、蓝紫水面；Met的馆方作品记录与Commons精确图相符。",
+      "historical_comparison": "SHA-256、作品ID、馆藏号及全图/裁边pHash与270已关联及30历史疑似图比对；人工逐图查看三近邻、全部30疑似图及两种总督宫、两种暮色、大运河历史相近作品；创作平台搜索威尼斯返回4篇，标题和时间均与第6、9、18、31组匹配。未声称已逐张核实全部平台历史配图，30疑似图仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_36187633",
+          "distance": 18
+        },
+        {
+          "id": "SLAM_7822",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16571",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "五图均为威尼斯独立作品；两幅总督宫及两幅圣乔治岛暮色是同题不同画，中央大运河连接清晨/暮色观画角度，不宣称严格时间序列。无新增裁剪、调色或覆盖。",
+      "group": 55
     }
   },
   {
