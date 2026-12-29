@@ -1,9 +1,10 @@
 # CC BY / BY-SA 图像署名与许可
 
-下列图像仅作带条件授权归档，未自动进入发布计划。作品作者与摄影者可能不是同一人；使用时逐件查看来源页，保留署名、许可链接，并遵守相同方式共享等条件。工作图仅缩放，未作内容修改。
+本表包含待复核的带条件授权图像及已逐件核验、另行保留摄影许可的图像。作品作者与摄影者可能不是同一人；仅有明确审核证据的记录才可进入发布计划。使用时逐件核对来源、署名及许可，包括相同方式共享条件；工作图可能为缩放版本。
 
 | 文件 | 来源提供的作者/摄影者 | 指定署名 / Credit | 许可 | 来源 |
 |---|---|---|---|---|
+| [Commons_106742902](../assets/artworks/commons/Commons_106742902.jpg) | Dr. Alexey Yakovlev | Dr. Alexey Yakovlev（逐件审核；已归档Commons 1280×817工作图（源4032×2572）；无进一步编辑或改色/裁切。） | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [页面](https://commons.wikimedia.org/wiki/File:Claude_Monet._The_Palazzo_Ducale,_Seen_from_San_Giorgio_Maggiore_(Le_Palais_Ducal_vu_de_Saint-Georges_Majeur),_1908_(48813686101).jpg) · [摄影来源](https://www.flickr.com/photos/30628571@N04/48813686101/) |
 | [Commons_150025342](../assets/review/commons/Commons_150025342.jpg) | José Luiz | © José Luiz Bernardes Ribeiro | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [页面](https://commons.wikimedia.org/wiki/File:%27Landscape_at_Giverny%27_(1887)_by_Claude_Monet_-_Museo_Soumaya_-_Mexico_2024.jpg) |
 | [Commons_76524046](../assets/review/commons/Commons_76524046.jpg) | Claude Monet | http://art-monet.com/1850_72.html | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [页面](https://commons.wikimedia.org/wiki/File:1867_The_Road_in_front_of_Saint-Simeon_Farm_in_Winter.jpg) |
 | [Commons_71579112](../assets/review/commons/Commons_71579112.jpg) | Dguendel | Own work | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [页面](https://commons.wikimedia.org/wiki/File:Alte_Nationalgalerie,_Claude_Monet,_Saint-Germain-l%27Auxerrois_Paris.JPG) |

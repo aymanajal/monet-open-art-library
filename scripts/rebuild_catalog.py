@@ -51,10 +51,13 @@ def cell(s):return str(s).replace('|',' / ').replace('\n',' ')
 lines=['# 全部图片目录','','approved为原批已核验记录；candidate_ready仅通过自动初筛。review条目保留完整文件和来源，暂不自动排期。图片版本数不等于不同作品数。','','| ID | 作品 | 状态 | 图片 | 来源 |','|---|---|---|---|---|']
 for e in rows:lines.append(f"| {e['id']} | {cell(e['title'])} | {e['status']} | [查看](../{e['file']}) | [来源]({e['source_url']}) |")
 (ROOT/'catalog/全部图片目录.md').write_text('\n'.join(lines)+'\n')
-credit=['# CC BY / BY-SA 图像署名与许可','','下列图像仅作带条件授权归档，未自动进入发布计划。作品作者与摄影者可能不是同一人；使用时逐件查看来源页，保留署名、许可链接，并遵守相同方式共享等条件。工作图仅缩放，未作内容修改。','','| 文件 | 来源提供的作者/摄影者 | 指定署名 / Credit | 许可 | 来源 |','|---|---|---|---|---|']
+credit=['# CC BY / BY-SA 图像署名与许可','','本表包含待复核的带条件授权图像及已逐件核验、另行保留摄影许可的图像。作品作者与摄影者可能不是同一人；仅有明确审核证据的记录才可进入发布计划。使用时逐件核对来源、署名及许可，包括相同方式共享条件；工作图可能为缩放版本。','','| 文件 | 来源提供的作者/摄影者 | 指定署名 / Credit | 许可 | 来源 |','|---|---|---|---|---|']
 for e in rows:
-    if e['status']!='review_license':continue
-    m=e['source_metadata'];credit.append(f"| [{e['id']}](../{e['file']}) | {cell(m.get('creator',''))} | {cell(m.get('attribution') or m.get('credit') or m.get('creator',''))} | [{cell(e['rights'])}]({m['license_url']}) | [页面]({e['source_url']}) |")
+    m=e.get('source_metadata',{});photo=m.get('reviewed_photo_credit')
+    if photo:
+        credit.append(f"| [{e['id']}](../{e['file']}) | {cell(photo['photographer'])} | {cell(photo['photographer'])}（逐件审核；{cell(photo['rendition'])}） | [{cell(photo['photo_license'])}]({photo['license_url']}) | [页面]({e['source_url']}) · [摄影来源]({photo['source_url']}) |")
+    elif e['status']=='review_license':
+        credit.append(f"| [{e['id']}](../{e['file']}) | {cell(m.get('creator',''))} | {cell(m.get('attribution') or m.get('credit') or m.get('creator',''))} | [{cell(e['rights'])}]({m['license_url']}) | [页面]({e['source_url']}) |")
 (ROOT/'docs/CC图像署名.md').write_text('\n'.join(credit)+'\n')
 candidate_file=ROOT/'catalog/research/global_candidates_20261020.json'
 if candidate_file.exists():

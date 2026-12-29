@@ -103,6 +103,8 @@ def build(as_of=None):
  if report:
   data['unlinked_schedule_report']=report
   summary['submitted_posts_pending_asset_match']=len(reported)
+  summary['publication_verified_unlinked_titles']=sum(bool(p.get('publication_verified_at') and p.get('actual_published_at')) for p in reported)
+  summary['unlinked_visual_match_observed']=sum(bool(p.get('image_visual_match_order')) for p in reported)
   summary['next_available_at']=next_available.isoformat()
  save('posts/publication_ledger.json',data)
  lines=['# 发布总表 · 换电脑从这里继续','',f'清单核对时间：{now.isoformat()}（北京时间）。',
@@ -119,7 +121,9 @@ def build(as_of=None):
   lines.extend(['## 已提交定时 · 待关联素材','',f"交接时间：{report['reported_at']}。{report['evidence']}",'',
                 '| 北京时间 | 标题 | 状态 |','|---|---|---|'])
   for p in sorted(reported,key=lambda item:item['schedule_at']):
-   lines.append(f"| {p['schedule_at']} | {safe(p['title'])} | 已提交定时，实发待核验 |")
+   status=(f"实发已核验 {p['actual_published_at']}（标题与时间）" if p.get('publication_verified_at') and p.get('actual_published_at') else "已提交定时，实发待核验")
+   status+=("；逐图视觉对应已记录，正式关联待完成" if p.get('image_visual_match_order') else "；配图待核验")
+   lines.append(f"| {p['schedule_at']} | {safe(p['title'])} | {safe(status)} |")
   lines.extend(['',report['prior_report'],'',f'末条记录之后的下一占位：{next_available.isoformat()}；实际空档还须逐日核对平台，包括既有排期之间的空档。',''])
  if held:
   lines.extend(['### 平台历史配图待核验（禁止作为新备稿）','',f'共 {len(held)} 张可能已使用的素材，非实际配图确认；同一作品的其他版本仍需核对。','', '、'.join(report['possible_asset_ids']),''])
@@ -147,7 +151,7 @@ def build(as_of=None):
  (ROOT/'posts/文案与排期.md').write_text('\n'.join(captions)+'\n')
  readme=(ROOT/'README.md').read_text()
  latest=max((h['schedule_at'] for h in history if h['record_status']=='scheduled_success'),default='无')
- report_line=(f'另有{len(reported)}篇已提交定时，配图、组号和实发待核验。' if reported else '')
+ report_line=(f"另有{len(reported)}篇已提交定时，正式素材关联仍待完成；其中{summary['publication_verified_unlinked_titles']}篇标题及实际发布时间已核验，{summary['unlinked_visual_match_observed']}篇逐图视觉对应已记录。" if reported else '')
  public_section=f'''## 发布接续与换电脑（{now.date()}核对）
 
 从[发布总表](posts/发布总表.md)继续：[逐图上传状态](posts/逐图上传状态.md) · [换电脑操作说明](posts/换电脑继续.md) · [完整总账](posts/publication_ledger.json)。

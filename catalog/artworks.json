@@ -13295,8 +13295,8 @@
     "museum": "Index collections (not verified current location): Kimbell Art Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Pointe_de_la_H%C3%A8ve_at_Low_Tide_-_Google_Art_Project.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-29逐图核实来源、身份、许可、历史视觉比对及五图观画主题，未发现重复。",
     "file": "assets/artworks/commons/Commons_23608660.jpg",
     "sha256": "5d5c7fdbb673b09aac81c6fd67006b9c0f25a96fd33b48a96992da119a45695c",
     "width": 1280,
@@ -13305,7 +13305,9 @@
     "wikidata_ids": [
       "Q28776277"
     ],
-    "groups": [],
+    "groups": [
+      56
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -13322,7 +13324,41 @@
       "collection_names": [
         "Kimbell Art Museum"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1865"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-29T09:14:20+08:00",
+      "run_id": "window-20261229",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Pointe_de_la_H%C3%A8ve_at_Low_Tide_-_Google_Art_Project.jpg",
+      "source_revision_id": 1256834571,
+      "museum_reference": "https://kimbellart.org/collection/ap-196807",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1865作品，馆方证实1865沙龙；来自Commons的Google Art Project复制图。",
+      "wikidata_ids": [
+        "Q28776277"
+      ],
+      "inventory_numbers": [
+        "AP 1968.07"
+      ],
+      "identity_check": "Kimbell Art Museum AP 1968.07，1865 Salon参展大型画，源图为湿沙、暗云、马车与右方海岬，与历史海岸组不同；不是1864年伦敦国家美术馆小稿。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与275已关联及30历史 held 图对比；人工查看三近邻、30张排除图、海岸/白杨/花园/睡莲等相近历史主题图；创作平台查日出、白杨、睡莲命中历史有对应正式标题/时间及12月25日早年旧文通用字样；12月25日与28日已公开的两篇逐张视觉核对后确认各五张均为既有hold中独立作品，与本组无重合。其余四篇历史尚未逐图核对，30张排除仍保持。",
+      "nearest_historical": [
+        {
+          "id": "Commons_79058939",
+          "distance": 18
+        },
+        {
+          "id": "AIC_4887",
+          "distance": 20
+        },
+        {
+          "id": "Commons_39569723",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "按1865海岸→1872港口晨雾→1878公园光影→1891白杨系列→1916–19睡莲排列，五幅独立作品，逐张原图无改色、裁剪、拼贴或叠字；第四图避开1月1日已排鲁昂题材，第三图为蒙索公园而非东京展借展街景。",
+      "group": 56
     }
   },
   {
@@ -21060,8 +21096,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art; Hermann Göring Collection",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Parc_Monceau.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-29逐图核实来源、身份、许可、历史视觉比对及五图观画主题，未发现重复。",
     "file": "assets/artworks/commons/Commons_23880609.jpg",
     "sha256": "254757de642e05375df331ebd0a5fe198da32e19de9a269ec97d1678fd195cda",
     "width": 1280,
@@ -21070,7 +21106,9 @@
     "wikidata_ids": [
       "Q15876313"
     ],
-    "groups": [],
+    "groups": [
+      56
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -21090,7 +21128,42 @@
         "Metropolitan Museum of Art",
         "Hermann Göring Collection"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1878"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-29T09:14:20+08:00",
+      "run_id": "window-20261229",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Parc_Monceau.jpg",
+      "source_revision_id": 1307885007,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437108",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926，1878作品；Met作品页仅作身份对照，不取网站受限制下载。",
+      "wikidata_ids": [
+        "Q15876313"
+      ],
+      "inventory_numbers": [
+        "1278",
+        "59.142"
+      ],
+      "identity_check": "大都会博物馆59.142/W1278，1878蒙索公园，前景草地斜射光、两侧深色树影、路径人群；区别1876同题67.187.51。馆方现藏归属不以历史收藏索引推断。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与275已关联及30历史 held 图对比；人工查看三近邻、30张排除图、海岸/白杨/花园/睡莲等相近历史主题图；创作平台查日出、白杨、睡莲命中历史有对应正式标题/时间及12月25日早年旧文通用字样；12月25日与28日已公开的两篇逐张视觉核对后确认各五张均为既有hold中独立作品，与本组无重合。其余四篇历史尚未逐图核对，30张排除仍保持。",
+      "nearest_historical": [
+        {
+          "id": "AIC_4783",
+          "distance": 20
+        },
+        {
+          "id": "AIC_20545",
+          "distance": 22
+        },
+        {
+          "id": "AIC_81537",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "按1865海岸→1872港口晨雾→1878公园光影→1891白杨系列→1916–19睡莲排列，五幅独立作品，逐张原图无改色、裁剪、拼贴或叠字；第四图避开1月1日已排鲁昂题材，第三图为蒙索公园而非东京展借展街景。",
+      "group": 56
     }
   },
   {
@@ -27634,7 +27707,19 @@
       "collection_names": [
         "Solomon R. Guggenheim Museum"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_photo_credit": {
+        "underlying_artwork_license": "Public domain / PD-Art",
+        "photographer": "Dr. Alexey Yakovlev",
+        "photo_license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://www.flickr.com/photos/30628571@N04/48813686101/",
+        "commons_reviewed_on": "2021-06-19",
+        "reviewed_on": "2026-12-29",
+        "credit_required_for_project": true,
+        "rendition": "已归档Commons 1280×817工作图（源4032×2572）；无进一步编辑或改色/裁切。",
+        "evidence": "Commons文件许可证区同时标注二维原作PD-Art与FlickreviewR确认原Flickr摄影图CC BY-SA 2.0；保留原始采集attribution_required=false及license_url为空作为机器原值，按更保守的摄影图署名使用。"
+      }
     },
     "review_verification": {
       "checked_at": "2026-12-28T09:13:11+08:00",
@@ -33730,8 +33815,8 @@
     "museum": "Index collections (not verified current location): Musée Marmottan Monet",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-29逐图核实来源、身份、许可、历史视觉比对及五图观画主题，未发现重复。",
     "file": "assets/artworks/commons/Commons_23750619.jpg",
     "sha256": "81a426d0d2a1aeb383a8b63b9bf6cdca27ac9c5de506d01fffb899539a0fb813",
     "width": 1280,
@@ -33740,7 +33825,9 @@
     "wikidata_ids": [
       "Q328523"
     ],
-    "groups": [],
+    "groups": [
+      56
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -33757,7 +33844,41 @@
       "collection_names": [
         "Musée Marmottan Monet"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1872"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-29T09:14:20+08:00",
+      "run_id": "window-20261229",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+      "source_revision_id": 1257327782,
+      "museum_reference": "https://www.marmottan.fr/en/notice/4014/",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 Public Domain Mark，PD-old-auto-1996|deathyear=1926；画作1872且1874首次展出；Commons同作品另一复制图（File:Impression-soleil-levant.jpg）文件史记载1919 Portfolio杂志第44页来源，另有同作品PD-Art美国公共领域复制图说明。使用原已归档Commons复制图而非馆方照片，不把早期刊登日期作正文断言。",
+      "wikidata_ids": [
+        "Q328523"
+      ],
+      "inventory_numbers": [
+        "4014"
+      ],
+      "identity_check": "玛摩丹莫奈博物馆4014，1872《印象·日出》、橙红太阳/水中倒影、左方烟雾、前景船只；1874首展，馆方说明太阳和倒影在收尾时添加。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与275已关联及30历史 held 图对比；人工查看三近邻、30张排除图、海岸/白杨/花园/睡莲等相近历史主题图；创作平台查日出、白杨、睡莲命中历史有对应正式标题/时间及12月25日早年旧文通用字样；12月25日与28日已公开的两篇逐张视觉核对后确认各五张均为既有hold中独立作品，与本组无重合。其余四篇历史尚未逐图核对，30张排除仍保持。",
+      "nearest_historical": [
+        {
+          "id": "Commons_121572893",
+          "distance": 22
+        },
+        {
+          "id": "Commons_12374439",
+          "distance": 22
+        },
+        {
+          "id": "Commons_155880",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "按1865海岸→1872港口晨雾→1878公园光影→1891白杨系列→1916–19睡莲排列，五幅独立作品，逐张原图无改色、裁剪、拼贴或叠字；第四图避开1月1日已排鲁昂题材，第三图为蒙索公园而非东京展借展街景。",
+      "group": 56
     }
   },
   {
@@ -40567,12 +40688,12 @@
   {
     "id": "Commons_29920541",
     "title": "Monet Peupliers vus du marais",
-    "date": "1892-01-01T00:00:00Z",
+    "date": "1891-01-01T00:00:00Z",
     "museum": "Index collections (not verified current location): Fitzwilliam Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_poplars-view-from-the-marsh-1892_W1313.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-29逐图核实来源、身份、许可、历史视觉比对及五图观画主题，未发现重复。；馆方日期为1891，原索引1892已订正。",
     "file": "assets/artworks/commons/Commons_29920541.jpg",
     "sha256": "165908932f68c655e4dc38a1c8c305a7e760c1bc2181e65ab8f27852a0c1bd0c",
     "width": 1051,
@@ -40581,7 +40702,9 @@
     "wikidata_ids": [
       "Q49469526"
     ],
-    "groups": [],
+    "groups": [
+      56
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -40598,7 +40721,42 @@
       "collection_names": [
         "Fitzwilliam Museum"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1891",
+      "original_index_date": "1892-01-01T00:00:00Z"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-29T09:14:20+08:00",
+      "run_id": "window-20261229",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_poplars-view-from-the-marsh-1892_W1313.jpg",
+      "source_revision_id": 1226601448,
+      "museum_reference": "https://data.fitzmuseum.cam.ac.uk/id/object/2811",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；使用Commons而非馆方CC BY-NC-ND低清图。1051×1024原有文件手机预览待检查，不强制放大。",
+      "wikidata_ids": [
+        "Q49469526"
+      ],
+      "inventory_numbers": [
+        "PD.9-1966"
+      ],
+      "identity_check": "Fitzwilliam PD.9-1966/W1313，1891《白杨树》；Commons题名/日期1892与馆方不同，按馆方1891订正。左侧立树沿S形延伸，画内不见河水；区别组28、48的河岸倒影、秋景及其他树列画。观看提示 https://fitzmuseum.cam.ac.uk/index.php/explore-our-collection/highlights/PD9-1966 。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与275已关联及30历史 held 图对比；人工查看三近邻、30张排除图、海岸/白杨/花园/睡莲等相近历史主题图；创作平台查日出、白杨、睡莲命中历史有对应正式标题/时间及12月25日早年旧文通用字样；12月25日与28日已公开的两篇逐张视觉核对后确认各五张均为既有hold中独立作品，与本组无重合。其余四篇历史尚未逐图核对，30张排除仍保持。",
+      "nearest_historical": [
+        {
+          "id": "Commons_17625553",
+          "distance": 16
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 22
+        },
+        {
+          "id": "AIC_4887",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "按1865海岸→1872港口晨雾→1878公园光影→1891白杨系列→1916–19睡莲排列，五幅独立作品，逐张原图无改色、裁剪、拼贴或叠字；第四图避开1月1日已排鲁昂题材，第三图为蒙索公园而非东京展借展街景。",
+      "group": 56
     }
   },
   {
@@ -50988,8 +51146,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_MET_DT1856.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-29逐图核实来源、身份、许可、历史视觉比对及五图观画主题，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670842.jpg",
     "sha256": "5644c5d383958d97ac3b6b173411c7069e3823ed79fc187fa4e946ca927b082e",
     "width": 1280,
@@ -50998,7 +51156,9 @@
     "wikidata_ids": [
       "Q19912256"
     ],
-    "groups": [],
+    "groups": [
+      56
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -51015,7 +51175,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1916–1919"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-29T09:14:20+08:00",
+      "run_id": "window-20261229",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_MET_DT1856.jpg",
+      "source_revision_id": 1306901764,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437137",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件 {{Cc-zero}}，博物馆来源标明1983.532；使用已归档Commons图而非馆页受限下载。",
+      "wikidata_ids": [
+        "Q19912256"
+      ],
+      "inventory_numbers": [
+        "1983.532"
+      ],
+      "identity_check": "大都会博物馆1983.532，1916–19《睡莲》，深蓝绿水面、分散红花及竖向倒影；与历史睡莲和池塘图逐件比较无同作。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与275已关联及30历史 held 图对比；人工查看三近邻、30张排除图、海岸/白杨/花园/睡莲等相近历史主题图；创作平台查日出、白杨、睡莲命中历史有对应正式标题/时间及12月25日早年旧文通用字样；12月25日与28日已公开的两篇逐张视觉核对后确认各五张均为既有hold中独立作品，与本组无重合。其余四篇历史尚未逐图核对，30张排除仍保持。",
+      "nearest_historical": [
+        {
+          "id": "Commons_2327127",
+          "distance": 20
+        },
+        {
+          "id": "Commons_76621738",
+          "distance": 20
+        },
+        {
+          "id": "Commons_115527502",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "按1865海岸→1872港口晨雾→1878公园光影→1891白杨系列→1916–19睡莲排列，五幅独立作品，逐张原图无改色、裁剪、拼贴或叠字；第四图避开1月1日已排鲁昂题材，第三图为蒙索公园而非东京展借展街景。",
+      "group": 56
     }
   },
   {

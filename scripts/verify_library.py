@@ -24,7 +24,17 @@ for e in entries:
         assert e.get('source_metadata',{}).get('license_url','').startswith('https://creativecommons.org/licenses/'),e['id']
         assert e['source_metadata'].get('creator') or e['source_metadata'].get('attribution'),e['id']
 with (ROOT/'catalog/artworks.csv').open(encoding='utf-8-sig',newline='') as f:
-    assert {r['id'] for r in csv.DictReader(f)}=={e['id'] for e in entries},'CSV/JSON catalog mismatch'
+    csv_rows={r['id']:r for r in csv.DictReader(f)}
+    assert set(csv_rows)=={e['id'] for e in entries},'CSV/JSON catalog mismatch'
+credit_doc=(ROOT/'docs/CC图像署名.md').read_text()
+for e in entries:
+    photo=e.get('source_metadata',{}).get('reviewed_photo_credit')
+    if photo:
+        assert photo['credit_required_for_project'] is True and photo['photographer'] and photo['photo_license'] and photo['rendition']
+        assert photo['license_url'].startswith('https://creativecommons.org/licenses/') and photo['source_url'].startswith('https://')
+        assert json.loads(csv_rows[e['id']]['source_metadata'])['reviewed_photo_credit']==photo,('photo credit must survive CSV rebuild',e['id'])
+        credit_row=next((l for l in credit_doc.splitlines() if l.startswith(f"| [{e['id']}]")),None)
+        assert credit_row and all(photo[k] in credit_row for k in ['photographer','license_url','source_url']),('reviewed photo attribution absent in credit table',e['id'])
 schedule=load('posts/schedule.json')
 posts=schedule['posts']
 held=possible_asset_ids(schedule,entries)
@@ -54,16 +64,26 @@ if ledger_path.exists():
         from schedule_cadence import latest_scheduled_slot
         occupied={datetime.fromisoformat(p['schedule_at']) for p in posts}
         titles={p['title'] for p in posts}
+        visual_matches=set()
         for item in report['posts']:
             when=datetime.fromisoformat(item['schedule_at'])
             assert when not in occupied and item['title'] not in titles,'duplicate reported post or time'
             assert item['status']=='scheduled_success' and item['title'].strip()
             assert when.utcoffset()==timedelta(hours=8),'reported schedule requires Beijing time'
+            if item.get('publication_verified_at') or item.get('actual_published_at'):
+                assert item.get('publication_evidence') and item.get('publication_verified_at') and item.get('actual_published_at'),item['title']
+                actual=datetime.fromisoformat(item['actual_published_at']); verified=datetime.fromisoformat(item['publication_verified_at'])
+                assert actual.utcoffset()==verified.utcoffset()==timedelta(hours=8) and actual<=verified,item['title']
+            if item.get('image_visual_match_order'):
+                v=item['image_visual_match_order'];assert len(v)==len(set(v))==5 and set(v)<=held and not set(v)&visual_matches and item.get('image_visual_match_evidence'),item['title']
+                visual_matches.update(v)
             occupied.add(when)
             titles.add(item['title'])
         next_available=next_slot(latest_scheduled_slot(schedule),schedule.get('cadence',{}))
         assert ledger['summary']['next_available_at']==next_available.isoformat()
         assert ledger['summary']['submitted_posts_pending_asset_match']==len(report['posts'])
+        assert ledger['summary']['publication_verified_unlinked_titles']==sum(bool(p.get('publication_verified_at') and p.get('actual_published_at')) for p in report['posts'])
+        assert ledger['summary']['unlinked_visual_match_observed']==sum(bool(p.get('image_visual_match_order')) for p in report['posts'])
         assert all(datetime.fromisoformat(b['provisional_at'])>=next_available for b in ledger['provisional_batches'])
     byid={e['id']:e for e in entries}
     assert len(ledger['assets'])==len(entries)

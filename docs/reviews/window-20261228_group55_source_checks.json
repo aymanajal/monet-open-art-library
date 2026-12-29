@@ -105,7 +105,19 @@
       ],
       "museum_reference": "https://www.guggenheim.org/wp-content/uploads/2016/08/guggenheim-pub-capolavori-del-guggenheim-2005.pdf#page=89",
       "identity_check": "Guggenheim 91.3910，1908，总督宫位置更靠右、灰粉天色及水面细金光；馆方目录第87页确认同名独立作品、65×100.5cm。",
-      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1908作品；原Flickr复制图 Dr. Alexey Yakovlev 标为CC BY-SA 2.0，另行保留摄影者、许可链接与未改动说明。"
+      "rights_evidence": "Commons精确文件 PD-Art|PD-old-auto-expired|deathyear=1926；1908作品；原Flickr复制图 Dr. Alexey Yakovlev 标为CC BY-SA 2.0，另行保留摄影者、许可链接与未改动说明。",
+      "reviewed_photo_credit": {
+        "underlying_artwork_license": "Public domain / PD-Art",
+        "photographer": "Dr. Alexey Yakovlev",
+        "photo_license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "source_url": "https://www.flickr.com/photos/30628571@N04/48813686101/",
+        "commons_reviewed_on": "2021-06-19",
+        "reviewed_on": "2026-12-29",
+        "credit_required_for_project": true,
+        "rendition": "已归档Commons 1280×817工作图（源4032×2572）；无进一步编辑或改色/裁切。",
+        "evidence": "Commons文件许可证区同时标注二维原作PD-Art与FlickreviewR确认原Flickr摄影图CC BY-SA 2.0；保留原始采集attribution_required=false及license_url为空作为机器原值，按更保守的摄影图署名使用。"
+      }
     },
     {
       "id": "Commons_118121769",

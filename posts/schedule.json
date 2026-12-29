@@ -1651,6 +1651,34 @@
         "outcome": "scheduled_success",
         "evidence": "创作服务平台返回发布成功，全部笔记78→79；笔记管理新增唯一匹配标题、定时2027-01-03 20:00北京时间、审核中，5图与预览顺序及五个实际话题匹配。"
       }
+    },
+    {
+      "group": 56,
+      "title": "第一次看莫奈，从这五幅画开始",
+      "content": "第一次看莫奈，不必先懂艺术术语。从海边湿沙到水里的倒影，五幅画，每幅只看一个细节。\n\n1｜1865《退潮时的拉埃夫岬》，金贝尔艺术博物馆。看湿沙上的银灰色，暗云也能留下光。\n2｜1872《印象·日出》，玛摩丹莫奈美术馆。找橙红的太阳和水面倒影。1874年参展时，这幅画的名字启发了“印象派”称呼。\n3｜1878《蒙索公园》，大都会艺术博物馆。看前景哪里亮、哪里暗，树影像大块色彩铺开。\n4｜1891《白杨树》，菲茨威廉博物馆。画里没露出河面，沿着树梢的S形往远处看，河湾的轮廓就出现了。\n5｜1916–1919《睡莲》，大都会艺术博物馆。找一找消失的地平线，整个视野都进入了水面。\n\n五幅作品：克劳德·莫奈。图源：Wikimedia Commons（公共领域及CC0），馆藏信息以各馆作品目录为准。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "油画欣赏",
+        "艺术入门",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_23608660.jpg",
+        "assets/artworks/commons/Commons_23750619.jpg",
+        "assets/artworks/commons/Commons_23880609.jpg",
+        "assets/artworks/commons/Commons_29920541.jpg",
+        "assets/artworks/commons/Commons_57670842.jpg"
+      ],
+      "schedule_at": "2027-01-04T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "已通过原图、来源、历史及实时排期复核；远端提交前预留，尚未上传。",
+      "submission_attempt": {
+        "attempt_id": "window-20261229-group-56",
+        "run_id": "window-20261229",
+        "reserved_at": "2026-12-29T09:14:20+08:00",
+        "planned_schedule_at": "2027-01-04T20:00:00+08:00"
+      }
     }
   ],
   "unlinked_schedule_report": {
@@ -1661,12 +1689,36 @@
       {
         "title": "莫奈的早年｜人物与静物",
         "schedule_at": "2026-12-25T20:00:00+08:00",
-        "status": "scheduled_success"
+        "status": "scheduled_success",
+        "actual_published_at": "2026-12-25T20:00:00+08:00",
+        "publication_verified_at": "2026-12-29T09:14:20+08:00",
+        "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
+        "note_id": "6b2d1f1b000000000901bbd1",
+        "image_visual_match_order": [
+          "Commons_199281661",
+          "AIC_113090",
+          "AIC_113093",
+          "Commons_10370865",
+          "Commons_7175403"
+        ],
+        "image_visual_match_evidence": "公开笔记详情从1/5至5/5逐张查看，按实际图序与30张历史候选原图视觉比对，对应独立作品与图像版本；平台展示有缩放/水印，非字节级相等证明。此为逐图核对证据，尚未完成正式组和目录原子关联，保留全部30张排除。"
       },
       {
         "title": "莫奈的人物｜日常里的身影",
         "schedule_at": "2026-12-28T20:00:00+08:00",
-        "status": "scheduled_success"
+        "status": "scheduled_success",
+        "actual_published_at": "2026-12-28T20:00:00+08:00",
+        "publication_verified_at": "2026-12-29T09:14:20+08:00",
+        "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
+        "note_id": "6b2d2283000000000f0329ec",
+        "image_visual_match_order": [
+          "Commons_65211425",
+          "Commons_89347418",
+          "Commons_27612622",
+          "Commons_117630285",
+          "Commons_129881145"
+        ],
+        "image_visual_match_evidence": "公开笔记详情从1/5至5/5逐张查看，按实际图序与30张历史候选原图视觉比对，对应独立作品与图像版本；平台展示有缩放/水印，非字节级相等证明。此为逐图核对证据，尚未完成正式组和目录原子关联，保留全部30张排除。"
       },
       {
         "title": "莫奈的肖像｜近处的日常",
