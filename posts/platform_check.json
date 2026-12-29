@@ -1,30 +1,27 @@
 {
   "checked_on": "2026-12-29",
-  "checked_at": "2026-12-29T09:14:20+08:00",
+  "checked_at": "2026-12-29T09:20:06+08:00",
   "timezone": "Asia/Shanghai",
-  "login_status": "logged_in",
-  "run_id": "window-20261229",
-  "evidence": "平台全部79篇；已发布筛选核对12月25日及12月28日两条未关联标题，均20:00实际发布；公开详情各5图依序匹配既有hold，待正式原子关联；12月29日至1月3日六天定时不变，1月4日空档已核对。第56组预留未提交。",
-  "new_uploads_this_run": 0,
+  "evidence": "创作页明确发布成功，笔记管理总数79→80；新增第56组1月4日20:00定时成功、审核中；原12月29日至1月3日六天仍定时，形成连续7日20:00。已发布筛选确认12月25日、12月28日未关联标题均20:00实发；公开详情各5图依序与原hold逐张视觉对应，证据记录但正式关联未完成，30图排除保持。",
+  "new_uploads_this_run": 1,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
     {
       "title": "莫奈的早年｜人物与静物",
       "actual_published_at": "2026-12-25T20:00:00+08:00",
-      "publication_verified_at": "2026-12-29T09:14:20+08:00",
-      "note_id": "6b2d1f1b000000000901bbd1"
+      "publication_verified_at": "2026-12-29T09:14:20+08:00"
     },
     {
       "title": "莫奈的人物｜日常里的身影",
       "actual_published_at": "2026-12-28T20:00:00+08:00",
-      "publication_verified_at": "2026-12-29T09:14:20+08:00",
-      "note_id": "6b2d2283000000000f0329ec"
+      "publication_verified_at": "2026-12-29T09:14:20+08:00"
     }
   ],
-  "tool_version": "visible_creator_browser",
   "scheduled_groups_verified": [
     54,
-    55
-  ]
+    55,
+    56
+  ],
+  "platform_status": "verified"
 }

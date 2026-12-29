@@ -111,7 +111,7 @@ def build(as_of=None):
   '', '**重要：历史“排期成功”不等于已核验发布；无主库上传记录不等于能确定从未手动发过。P开头仅为预分组，不能直接上传。**','',
   '## 状态汇总','',f"- 主库素材：{summary['asset_files']}张图像版本。",
   f"- 已关联素材的提交成功记录：{summary['recorded_submitted_groups']}组 / {summary['asset_files_with_submission_record']}张；其中{summary['historical_due_unverified_groups']}组已到期但未核验发布、{summary['future_submitted_groups']}组为未来排期。",
-  f"- 备稿未上传：{summary['prepared_not_submitted_groups']}组。最近平台检查（{platform_check['checked_on']}）登录状态：{platform_check['login_status']}；该次新增上传{platform_check['new_uploads_this_run']}组。",
+  f"- 备稿未上传：{summary['prepared_not_submitted_groups']}组。最近平台检查（{platform_check['checked_on']}）平台核对结果：{platform_check.get('platform_status','未记录平台核对结果')}；该次新增上传{platform_check['new_uploads_this_run']}组。",
   f"- 已占用待提交/提交中：{summary['submission_in_progress_groups']}组；结果不明：{summary['submission_unknown_groups']}组。两类均禁止在其他电脑重传。",
   f"- 无提交成功记录：{summary['asset_files_without_submission_record']}张（含备稿、候选和复核区）。",
   f"- 按主题预分：{len(groups)}个五图组 / {summary['provisional_group_images']}张；另{len(remainders)}张待补同主题成组，{summary['review_or_license_hold_images']}张暂缓复核（其中{len(held)}张平台历史配图待核验）。",
@@ -159,7 +159,7 @@ def build(as_of=None):
 - 当前发布节奏：{cadence_label(cadence)}，每组5张；以schedule.json的cadence字段为准。
 - 已关联素材的提交成功记录：{summary['recorded_submitted_groups']}组，最近计划时间{latest}；其中{summary['historical_due_unverified_groups']}组已到期但尚未核验实际发布。{report_line}
 - 未提交备稿{summary['prepared_not_submitted_groups']}组；已占用/提交中{summary['submission_in_progress_groups']}组；结果不明{summary['submission_unknown_groups']}组。禁止重传已有成功记录和结果不明的组。
-- {platform_check['checked_on']} 登录快照：{platform_check['login_status']}；该次新增成功提交{platform_check['new_uploads_this_run']}组。提交不等于到期发布。
+- {platform_check['checked_on']} 平台核对快照：{platform_check.get('platform_status','未记录平台核对结果')}；该次新增成功提交{platform_check['new_uploads_this_run']}组。提交不等于到期发布。
 - 其他素材预分{len(groups)}个五图候选组（{summary['provisional_group_images']}张）、{len(remainders)}张待补组、{summary['review_or_license_hold_images']}张复核暂缓（其中{len(held)}张平台历史配图待核验）；日期仅占位至{summary['provisional_last']}，不是已上传排期。
 - 新电脑拉取主库并重新登录即可接续；Cookie、二维码、机器绝对路径和原始响应不进入公开仓库。
 
@@ -187,7 +187,7 @@ def build(as_of=None):
 - 备稿{summary['prepared_not_submitted_groups']}组、提交中{summary['submission_in_progress_groups']}组、结果不明{summary['submission_unknown_groups']}组。非成功组先核对，禁止盲目重传。
 - 当前节奏：{cadence_label(cadence)}，每组5张。
 - 已记录的最后排期：{final_planned.isoformat()}；之后下一占位为{next_slot_text}；实际空档需逐日核对平台（含已有排期之间的日期），仍须满足平台窗口与素材核验要求。
-- 登录快照：{platform_check['checked_on']} / {platform_check['login_status']}；换电脑必须重新确认登录。全部状态以[发布总表](发布总表.md)和schedule.json为准。
+- 平台核对快照：{platform_check['checked_on']} / {platform_check.get('platform_status','未记录平台核对结果')}；换电脑必须重新确认登录。全部状态以[发布总表](发布总表.md)和schedule.json为准。
 
 <!--END-CURRENT-PUBLISHING-STATUS-->
 '''

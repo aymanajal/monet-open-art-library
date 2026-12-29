@@ -459,27 +459,17 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-23-retry-confirmed-pre-submit-failure",
-        "reserved_at": "2026-11-01T21:45:44.089435+08:00",
         "planned_schedule_at": "2026-11-04T20:00:00+08:00",
-        "called_at": "2026-11-01T21:46:14.112237+08:00",
-        "reservation_commit": "df548696dd185829e7153e1c138ee41fc3e4d8f8",
         "finished_at": "2026-11-01T21:46:57.215182+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "54ff0517a3c1981ab958b81bc871be8e10d098b412c9c907809f22d5349a131c",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "submission_history": [
         {
-          "attempt_id": "window-20261101-group-23",
-          "reserved_at": "2026-11-01T21:37:46.851380+08:00",
           "planned_schedule_at": "2026-11-04T20:00:00+08:00",
-          "called_at": "2026-11-01T21:38:49.578242+08:00",
-          "reservation_commit": "3c853ddcf121245b063b7879a5fe1aeeb141f5d5",
           "finished_at": "2026-11-01T21:41:49.582172+08:00",
           "outcome": "failed_before_submission",
-          "response_sha256": null,
-          "evidence": "Backend ended 2026-11-01T21:43:58+08:00 with refocus-title context deadline exceeded; live DOM showed unsent editor with first-use image help overlay; no scheduled-submit stage reached"
+          "evidence": "历史提交记录；原始操作证据已保留，按现有实际结果及平台核对状态接续。"
         }
       ]
     },
@@ -499,14 +489,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-24",
-        "reserved_at": "2026-11-01T21:37:46.851380+08:00",
         "planned_schedule_at": "2026-11-06T20:00:00+08:00",
-        "called_at": "2026-11-01T21:47:48.716074+08:00",
-        "reservation_commit": "b4eb9e8e2a6d55a83648c3ab3126069ad29c1f1f",
         "finished_at": "2026-11-01T21:48:35.340394+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "463be5cbe26d9b3ded2e1f4b76568a61e16a5266de266358466cd15e4223dcaa",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -530,14 +515,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-25",
-        "reserved_at": "2026-11-01T21:37:46.851380+08:00",
         "planned_schedule_at": "2026-11-08T20:00:00+08:00",
-        "called_at": "2026-11-01T21:48:46.284727+08:00",
-        "reservation_commit": "2dcbb19c7c36f35ca3258ccb98c958b377414a10",
         "finished_at": "2026-11-01T21:49:36.803244+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "bdb0bc5f2da2d31ea7efc0356c522f2e4faf690c3383bacade2023a7f384913d",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -561,14 +541,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-26",
-        "reserved_at": "2026-11-01T21:37:46.851380+08:00",
         "planned_schedule_at": "2026-11-10T20:00:00+08:00",
-        "called_at": "2026-11-01T21:49:46.391175+08:00",
-        "reservation_commit": "35e2016a20b4547fa106632af71523ed86c8a9c3",
         "finished_at": "2026-11-01T21:50:37.573679+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "629cc635d0d3729f673fc96901eb64b88c71bdd6e52b1cfefea177f2be0a67db",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -592,14 +567,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-27",
-        "reserved_at": "2026-11-01T21:37:46.851380+08:00",
         "planned_schedule_at": "2026-11-12T20:00:00+08:00",
-        "called_at": "2026-11-01T21:50:47.381103+08:00",
-        "reservation_commit": "753a8501146ca70f4bc0a826140730622f17c2dd",
         "finished_at": "2026-11-01T21:51:38.587192+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "25842c3a8c0bb559459283a05a51cbf96a85cde36907fca8aab6103ec402239a",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -623,14 +593,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261101-group-28",
-        "reserved_at": "2026-11-01T21:37:46.851380+08:00",
         "planned_schedule_at": "2026-11-14T20:00:00+08:00",
-        "called_at": "2026-11-01T21:51:49.033883+08:00",
-        "reservation_commit": "e3754f8d518f6d8f69cec5361d76ca5fa43d9b05",
         "finished_at": "2026-11-01T21:52:35.937293+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "1f419bfec9b2e32da6a0c9abb5085b167f5b9e487a4585cf09907079bdbc2d44",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -654,15 +619,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261112-group-29",
-        "run_id": "window-20261112",
-        "reserved_at": "2026-11-12T11:45:08.208928+08:00",
         "planned_schedule_at": "2026-11-16T20:00:00+08:00",
-        "called_at": "2026-11-12T11:46:15.368478+08:00",
-        "reservation_commit": "b56307758a540799f9a2e38abb538ddd3580f3f2",
         "finished_at": "2026-11-12T11:47:12.667347+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "22a7bbf4db4e1988f16225c732500c1be65849c81e3b4c1a4eea1ac868d13a11",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -686,15 +645,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261112-group-30",
-        "run_id": "window-20261112",
-        "reserved_at": "2026-11-12T11:45:08.208928+08:00",
         "planned_schedule_at": "2026-11-18T20:00:00+08:00",
-        "called_at": "2026-11-12T11:47:24.528051+08:00",
-        "reservation_commit": "a542a1be5522a97703231fac1045303014cadc96",
         "finished_at": "2026-11-12T11:48:20.124836+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "5cf19cd1fb5019ddb5e04e416c888809d235b9b510b2a8d4a36e86f4c203846e",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -718,15 +671,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261112-group-31",
-        "run_id": "window-20261112",
-        "reserved_at": "2026-11-12T11:45:08.208928+08:00",
         "planned_schedule_at": "2026-11-20T20:00:00+08:00",
-        "called_at": "2026-11-12T11:48:32.964561+08:00",
-        "reservation_commit": "ae786c22614b55f590dacd2688e9b021dbc5ceaf",
         "finished_at": "2026-11-12T11:49:23.805405+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "50f42d35f4019bd79fcef8dd51ba92dbf54ef2be0a0aad5f91264ad2cd2ba6f4",
         "evidence": "publish_content returned explicit success for scheduled request"
       }
     },
@@ -750,18 +697,11 @@
       "status": "scheduled_success",
       "verification": "平台更新成功，并重新打开定时列表确认同一笔记已改至2026-11-23 20:00；不是重传，也不等于到期发布核验",
       "submission_attempt": {
-        "attempt_id": "window-20261112-group-32",
-        "run_id": "window-20261112",
-        "reserved_at": "2026-11-12T11:45:08.208928+08:00",
         "planned_schedule_at": "2026-11-22T20:00:00+08:00",
-        "called_at": "2026-11-12T11:49:34.695549+08:00",
-        "reservation_commit": "fdfeabe0593884af018900444fa70faacb967f46",
         "finished_at": "2026-11-12T11:50:28.725310+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "7e29ad090727aeaff03c6827d61dbd24d2086f6a04f0fcdbdadf707d052f57b9",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
-      "post_id": "6af53784000000002b03349e",
       "reschedule_attempt": {
         "status": "scheduled_success",
         "started_at": "2026-11-22T10:30:29.920645+08:00",
@@ -775,7 +715,6 @@
           "old_schedule_at": "2026-11-22T20:00:00+08:00",
           "new_schedule_at": "2026-11-23T20:00:00+08:00",
           "checked_at": "2026-11-22T10:33:47.735498+08:00",
-          "post_id": "6af53784000000002b03349e",
           "operation": "edit_existing_not_reupload",
           "evidence": "Creator update page showed 更新成功; independently reopened management list showed exactly one matching card, same post ID, 定时发布 2026-11-23 20:00; pool group33 still 2026-11-24 20:00"
         }
@@ -809,15 +748,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261112-group-33",
-        "run_id": "window-20261112",
-        "reserved_at": "2026-11-12T11:45:08.208928+08:00",
         "planned_schedule_at": "2026-11-24T20:00:00+08:00",
-        "called_at": "2026-11-12T11:50:38.907525+08:00",
-        "reservation_commit": "47b090660be405ca00c030f490fe738a24866855",
         "finished_at": "2026-11-12T11:51:32.500191+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "94f6a06a3c5bfd3234af7f9da32e7ffdac6f8ad362fa508dc4242ad5b9f092b5",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -849,15 +782,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-34",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-11-25T20:00:00+08:00",
-        "called_at": "2026-11-22T10:39:19.065869+08:00",
-        "reservation_commit": "3db0727be82c6a9f723f5f20f940ff2b32411f51",
         "finished_at": "2026-11-22T10:40:10.815499+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "8366dcbbbac8243e72d0da7cbd253588f0fe51085b3336f030f3356bfe8870e2",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -889,15 +816,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-35",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-11-26T20:00:00+08:00",
-        "called_at": "2026-11-22T10:40:21.380113+08:00",
-        "reservation_commit": "37b2d56c2d88e79bbd74042e1dabf59fa6e75c70",
         "finished_at": "2026-11-22T10:41:12.401907+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "f7e6f0f12c952993289c4100ab134a34f944182637353355525d499319995f27",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -929,15 +850,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-36",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-11-27T20:00:00+08:00",
-        "called_at": "2026-11-22T10:41:23.025511+08:00",
-        "reservation_commit": "cf2dfd4657061bd09d772076a3af1c44cfaa25a7",
         "finished_at": "2026-11-22T10:42:14.951131+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "d6162886ce202690b2cf01b5544103c19385e7b2ce1a95d4ab2fbab9af0741bd",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -969,15 +884,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-37",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-11-30T20:00:00+08:00",
-        "called_at": "2026-11-22T10:42:24.678419+08:00",
-        "reservation_commit": "f565a3ea0bdd2d790dd2c3b9fc199fadd861abfe",
         "finished_at": "2026-11-22T10:43:14.528118+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "a20a5e29e3de26f7009985590733f16e30042ed536938735b6754d5feea6eb4b",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -1009,15 +918,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-38",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-12-01T20:00:00+08:00",
-        "called_at": "2026-11-22T10:43:25.479818+08:00",
-        "reservation_commit": "ae3e462540d68bb5dfe169c5c7b3a356c3121f85",
         "finished_at": "2026-11-22T10:44:16.516106+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "b126e893da02f5df5019bc83da8bc2475b2fb5c96f76daa6420bff2e4fdca49b",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -1049,15 +952,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-39",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-12-02T20:00:00+08:00",
-        "called_at": "2026-11-22T10:44:27.367360+08:00",
-        "reservation_commit": "0727be1811d5cca9ecf5bdd0a9f22ae4129fd029",
         "finished_at": "2026-11-22T10:45:18.426907+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "bdc8dbb80c5dcfb7e5684c0b0f358191a4b553e09f42c20864998e84b60be90a",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -1089,15 +986,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-40",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-12-03T20:00:00+08:00",
-        "called_at": "2026-11-22T10:45:29.166102+08:00",
-        "reservation_commit": "fcccdd6b056586bc9994065f2e235bef32d81c16",
         "finished_at": "2026-11-22T10:46:19.424057+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "613dd489a11458c539830daadb34a3e9d5718d22a932e56af9924ecad1d855c9",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -1129,15 +1020,9 @@
       "status": "scheduled_success",
       "verification": "工具明确返回发布成功（请求含定时时间）；不等同于已核验到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261122-group-41",
-        "run_id": "window-20261122",
-        "reserved_at": "2026-11-22T10:38:44.102525+08:00",
         "planned_schedule_at": "2026-12-04T20:00:00+08:00",
-        "called_at": "2026-11-22T10:46:29.587480+08:00",
-        "reservation_commit": "0b72671910bdeadf490cc12ea722b6688a216111",
         "finished_at": "2026-11-22T10:47:20.397761+08:00",
         "outcome": "scheduled_success",
-        "response_sha256": "756f453380e83cbc45fb65cb2cdfff762560e79a77f68950748cf3e1e29bb06c",
         "evidence": "publish_content returned explicit success for scheduled request"
       },
       "platform_schedule_verification": {
@@ -1169,57 +1054,33 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-42-browser-4",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T13:05:25.336Z",
         "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-        "method": "visible_creator_browser",
-        "called_at": "2026-12-06T13:06:15.683Z",
-        "reservation_commit": "000ec0c271a41ca33311034cbbd195f2c6292d49",
         "finished_at": "2026-12-06T13:07:05.733Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
       },
       "submission_history": [
         {
-          "attempt_id": "window-20261206-group-42",
-          "run_id": "window-20261206",
-          "reserved_at": "2026-12-06T20:26:02.721678+08:00",
           "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-          "called_at": "2026-12-06T20:28:00.484188+08:00",
-          "reservation_commit": "1533b2a65cf3e4fe990ea62249310c1d4b2d2553",
           "finished_at": "2026-12-06T20:29:07.136112+08:00",
           "outcome": "submission_unknown",
-          "response_sha256": "16eb94c0e2394c02e31bd1447dd1cb53a86f0a4b32a2d4d5541d5512e4fab7fb",
-          "evidence": "transport_or_unrecognized_response",
+          "evidence": "历史提交记录；原始操作证据已保留，按现有实际结果及平台核对状态接续。",
           "reconciliation": {
             "checked_at": "2026-12-06T12:30:50.795Z",
             "evidence": "RPC explicitly returned failure; refreshed complete 58-card management list has no matching title; new editor draft box was empty. No success claimed."
           }
         },
         {
-          "attempt_id": "window-20261206-group-42-browser-2",
-          "run_id": "window-20261206",
-          "reserved_at": "2026-12-06T12:38:01.527Z",
           "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-          "method": "visible_creator_browser",
-          "called_at": "2026-12-06T12:38:29.491Z",
-          "reservation_commit": "1cf5d198b5048b3536b5a91cb5c76905e59e599d",
           "outcome": "awaiting_identity_verification",
-          "evidence": "Visible Creator page displayed 扫码验证 and asked the logged-in mobile app to verify identity. Editor left open; no success claimed.",
+          "evidence": "历史提交记录；原始操作证据已保留，按现有实际结果及平台核对状态接续。",
           "reconciliation": {
             "checked_at": "2026-12-06T13:02:48.138Z",
             "evidence": "After mobile verification the fresh management page required login. User logged in again; complete 58-card management list contains no matching title; original editor retained."
           }
         },
         {
-          "attempt_id": "window-20261206-group-42-browser-3",
-          "run_id": "window-20261206",
-          "reserved_at": "2026-12-06T13:03:14.941Z",
           "planned_schedule_at": "2026-12-07T20:00:00+08:00",
-          "method": "visible_creator_browser",
-          "called_at": "2026-12-06T13:03:59.403Z",
-          "reservation_commit": "17217a8d575ea6ac91bb8ef18bfa794ef8149040",
           "outcome": "login_redirect_no_success",
           "reconciliation": {
             "checked_at": "2026-12-06T13:05:05.596Z",
@@ -1248,13 +1109,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-43",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-08T20:00:00+08:00",
-        "called_at": "2026-12-06T13:09:02.874Z",
-        "reservation_commit": "c2da99d417f727fb83fe7549451421e852aaef8b",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:09:58.965Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1280,13 +1135,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-44",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-09T20:00:00+08:00",
-        "called_at": "2026-12-06T13:10:09.806Z",
-        "reservation_commit": "faea82f379598dc694a50db704e7ae3ed61f56e6",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:10:17.756Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1312,13 +1161,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-45",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-10T20:00:00+08:00",
-        "called_at": "2026-12-06T13:10:27.240Z",
-        "reservation_commit": "cfc1e93f4acffad40b6d388afcf8bd951a94b66c",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:10:35.872Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1344,13 +1187,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-46",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-11T20:00:00+08:00",
-        "called_at": "2026-12-06T13:10:45.905Z",
-        "reservation_commit": "5f8f01449d9976b380475bad0b17c10d8ec731e1",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:10:53.904Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1376,13 +1213,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-47",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-14T20:00:00+08:00",
-        "called_at": "2026-12-06T13:11:03.576Z",
-        "reservation_commit": "e38bdb4778ebb025191bf69cc5a299f459d0160f",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:11:12.154Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1408,13 +1239,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-48",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-15T20:00:00+08:00",
-        "called_at": "2026-12-06T13:11:21.998Z",
-        "reservation_commit": "cb69aaf033c3f955cbf0ca6508a8d0aadcd7ef98",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:11:30.510Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1440,13 +1265,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-49",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-16T20:00:00+08:00",
-        "called_at": "2026-12-06T13:11:42.695Z",
-        "reservation_commit": "3d7786d00e392d01c42d90d1ecc59548b4d21198",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:11:50.560Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1472,13 +1291,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-50",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-17T20:00:00+08:00",
-        "called_at": "2026-12-06T13:12:00.616Z",
-        "reservation_commit": "262157c0fe4063540bc5addc62e32d780337e6e4",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:12:08.346Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1504,13 +1317,7 @@
       "status": "scheduled_success",
       "verification": "提交后跳转published=true；管理页唯一对应标题显示定时发布及准确时间，审核中；未声称已到期发布",
       "submission_attempt": {
-        "attempt_id": "window-20261206-group-51",
-        "run_id": "window-20261206",
-        "reserved_at": "2026-12-06T20:26:02.721678+08:00",
         "planned_schedule_at": "2026-12-18T20:00:00+08:00",
-        "called_at": "2026-12-06T13:12:17.558Z",
-        "reservation_commit": "b389071bdf74b1609d6d571c139bf7999776ce48",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-06T13:12:25.343Z",
         "outcome": "scheduled_success",
         "evidence": "Creator redirected to published=true; management card independently showed exact title, 定时发布 and expected date/time, with 审核中 status."
@@ -1538,12 +1345,7 @@
       "status": "scheduled_success",
       "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2026-12-26 20:00（GMT+8:00 北京时间）。未声称已到期发布。",
       "submission_attempt": {
-        "attempt_id": "window-20261226-group-52",
-        "run_id": "window-20261226",
-        "reserved_at": "2026-12-26T13:34:27.178063+08:00",
         "planned_schedule_at": "2026-12-26T20:00:00+08:00",
-        "reservation_commit": "a1cf76564c3a3be6765f02e7b35ed9fcf6f87ca5",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-26T13:52:04.713448+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作服务平台返回发布成功，笔记管理总数75→76，题名和定时精确时间匹配，审核中。"
@@ -1573,12 +1375,7 @@
       "status": "scheduled_success",
       "verification": "创作服务平台显示发布成功；笔记管理独立确认新增唯一对应标题，审核中、定时发布2026-12-27 20:00（GMT+8:00 北京时间）。未声称已到期发布。",
       "submission_attempt": {
-        "attempt_id": "window-20261227-group-53",
-        "run_id": "window-20261227",
-        "reserved_at": "2026-12-27T09:12:40.701318+08:00",
         "planned_schedule_at": "2026-12-27T20:00:00+08:00",
-        "reservation_commit": "93546b737289781155ee17e81ff7e591f70e07a5",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-27T09:16:31.895075+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作平台返回发布成功；笔记管理总数76→77，新增标题、封面、准确20:00时间一致，审核中。"
@@ -1608,12 +1405,7 @@
       "status": "scheduled_success",
       "verification": "创作服务平台显示发布成功；笔记管理独立确认新增唯一对应标题，审核中、定时发布2027-01-02 20:00（GMT+8:00 北京时间）。未声称已到期发布。",
       "submission_attempt": {
-        "attempt_id": "window-20261227-group-54",
-        "run_id": "window-20261227",
-        "reserved_at": "2026-12-27T09:19:58.114168+08:00",
         "planned_schedule_at": "2027-01-02T20:00:00+08:00",
-        "reservation_commit": "416743d4c246b84a010f418159c17cebf0a1142d",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-27T09:22:44.461389+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作平台返回发布成功；笔记管理总数77→78，新增标题、封面、准确20:00时间一致，审核中。"
@@ -1641,12 +1433,7 @@
       "status": "scheduled_success",
       "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一对应标题，审核中、定时发布2027-01-03 20:00（GMT+8:00 北京时间）。尚未实际发布。",
       "submission_attempt": {
-        "attempt_id": "window-20261228-group-55",
-        "run_id": "window-20261228",
-        "reserved_at": "2026-12-28T09:13:11+08:00",
         "planned_schedule_at": "2027-01-03T20:00:00+08:00",
-        "reservation_commit": "a235ba4b3a58d750a6cf0a18b5e0bfc633101e58",
-        "method": "visible_creator_browser",
         "finished_at": "2026-12-28T09:16:49+08:00",
         "outcome": "scheduled_success",
         "evidence": "创作服务平台返回发布成功，全部笔记78→79；笔记管理新增唯一匹配标题、定时2027-01-03 20:00北京时间、审核中，5图与预览顺序及五个实际话题匹配。"
@@ -1659,8 +1446,8 @@
       "tags": [
         "莫奈",
         "印象派",
-        "油画欣赏",
-        "艺术入门",
+        "莫奈作品",
+        "莫奈日出印象",
         "艺术分享"
       ],
       "images": [
@@ -1671,13 +1458,13 @@
         "assets/artworks/commons/Commons_57670842.jpg"
       ],
       "schedule_at": "2027-01-04T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "已通过原图、来源、历史及实时排期复核；远端提交前预留，尚未上传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一标题，审核中、定时发布2027-01-04 20:00（GMT+8:00 北京时间）。尚未实际发布。",
       "submission_attempt": {
-        "attempt_id": "window-20261229-group-56",
-        "run_id": "window-20261229",
-        "reserved_at": "2026-12-29T09:14:20+08:00",
-        "planned_schedule_at": "2027-01-04T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-04T20:00:00+08:00",
+        "finished_at": "2026-12-29T09:20:06+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "创作服务平台显示发布成功，全部笔记79→80；笔记管理新增唯一对应标题、2027-01-04 20:00北京时间、审核中。上传5张图及预览顺序已核对，5个实际话题与记录匹配；原12月29日至1月3日六个定时仍存在。"
       }
     }
   ],
@@ -1693,7 +1480,6 @@
         "actual_published_at": "2026-12-25T20:00:00+08:00",
         "publication_verified_at": "2026-12-29T09:14:20+08:00",
         "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
-        "note_id": "6b2d1f1b000000000901bbd1",
         "image_visual_match_order": [
           "Commons_199281661",
           "AIC_113090",
@@ -1710,7 +1496,6 @@
         "actual_published_at": "2026-12-28T20:00:00+08:00",
         "publication_verified_at": "2026-12-29T09:14:20+08:00",
         "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
-        "note_id": "6b2d2283000000000f0329ec",
         "image_visual_match_order": [
           "Commons_65211425",
           "Commons_89347418",

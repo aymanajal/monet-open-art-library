@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-29T09:14:20+08:00",
+  "as_of": "2026-12-29T09:20:06+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,45 +23,42 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-29",
-    "checked_at": "2026-12-29T09:14:20+08:00",
+    "checked_at": "2026-12-29T09:20:06+08:00",
     "timezone": "Asia/Shanghai",
-    "login_status": "logged_in",
-    "run_id": "window-20261229",
-    "evidence": "平台全部79篇；已发布筛选核对12月25日及12月28日两条未关联标题，均20:00实际发布；公开详情各5图依序匹配既有hold，待正式原子关联；12月29日至1月3日六天定时不变，1月4日空档已核对。第56组预留未提交。",
-    "new_uploads_this_run": 0,
+    "evidence": "创作页明确发布成功，笔记管理总数79→80；新增第56组1月4日20:00定时成功、审核中；原12月29日至1月3日六天仍定时，形成连续7日20:00。已发布筛选确认12月25日、12月28日未关联标题均20:00实发；公开详情各5图依序与原hold逐张视觉对应，证据记录但正式关联未完成，30图排除保持。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [],
     "publication_verified_unlinked": [
       {
         "title": "莫奈的早年｜人物与静物",
         "actual_published_at": "2026-12-25T20:00:00+08:00",
-        "publication_verified_at": "2026-12-29T09:14:20+08:00",
-        "note_id": "6b2d1f1b000000000901bbd1"
+        "publication_verified_at": "2026-12-29T09:14:20+08:00"
       },
       {
         "title": "莫奈的人物｜日常里的身影",
         "actual_published_at": "2026-12-28T20:00:00+08:00",
-        "publication_verified_at": "2026-12-29T09:14:20+08:00",
-        "note_id": "6b2d2283000000000f0329ec"
+        "publication_verified_at": "2026-12-29T09:14:20+08:00"
       }
     ],
-    "tool_version": "visible_creator_browser",
     "scheduled_groups_verified": [
       54,
-      55
-    ]
+      55,
+      56
+    ],
+    "platform_status": "verified"
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 55,
+    "recorded_submitted_groups": 56,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 2,
-    "asset_files_with_submission_record": 275,
-    "asset_files_without_submission_record": 1181,
+    "future_submitted_groups": 3,
+    "asset_files_with_submission_record": 280,
+    "asset_files_without_submission_record": 1176,
     "possible_history_hold_images": 30,
     "provisional_full_groups": 126,
     "provisional_group_images": 630,
@@ -1344,8 +1341,8 @@
       "group": 56,
       "title": "第一次看莫奈，从这五幅画开始",
       "schedule_at": "2027-01-04T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_23608660",
@@ -1361,7 +1358,7 @@
         "assets/artworks/commons/Commons_29920541.jpg",
         "assets/artworks/commons/Commons_57670842.jpg"
       ],
-      "verification": "已通过原图、来源、历史及实时排期复核；远端提交前预留，尚未上传。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一标题，审核中、定时发布2027-01-04 20:00（GMT+8:00 北京时间）。尚未实际发布。"
     }
   ],
   "provisional_batches": [
@@ -9942,7 +9939,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_La_Pointe_de_la_H%C3%A8ve_at_Low_Tide_-_Google_Art_Project.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         56
       ],
@@ -12326,7 +12323,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Parc_Monceau.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         56
       ],
@@ -16330,7 +16327,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         56
       ],
@@ -18775,7 +18772,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_poplars-view-from-the-marsh-1892_W1313.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         56
       ],
@@ -22360,7 +22357,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_MET_DT1856.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         56
       ],
@@ -24668,7 +24665,6 @@
         "actual_published_at": "2026-12-25T20:00:00+08:00",
         "publication_verified_at": "2026-12-29T09:14:20+08:00",
         "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
-        "note_id": "6b2d1f1b000000000901bbd1",
         "image_visual_match_order": [
           "Commons_199281661",
           "AIC_113090",
@@ -24685,7 +24681,6 @@
         "actual_published_at": "2026-12-28T20:00:00+08:00",
         "publication_verified_at": "2026-12-29T09:14:20+08:00",
         "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
-        "note_id": "6b2d2283000000000f0329ec",
         "image_visual_match_order": [
           "Commons_65211425",
           "Commons_89347418",
