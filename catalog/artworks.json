@@ -29719,8 +29719,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Floes_MET_DT2158.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-30逐图核实来源、作品身份、CC0文件许可与历史视觉比对，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670827.jpg",
     "sha256": "b0c3688dc9b88402efc0cd44491bbc748cc249e5df7364892dceb0a4a80e50e5",
     "width": 1280,
@@ -29729,7 +29729,9 @@
     "wikidata_ids": [
       "Q19905353"
     ],
-    "groups": [],
+    "groups": [
+      57
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -29746,7 +29748,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1893"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-30T09:14:33+08:00",
+      "run_id": "window-20261230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Floes_MET_DT2158.jpg",
+      "source_revision_id": 1317261300,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437123",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件由Met图像开放批次导入，源字段为具体Met藏品页，permission={{Cc-zero}}；与馆方藏品号、年份及画面一致。使用已归档Commons CC0文件，不从受限馆方网页下载。",
+      "wikidata_ids": [
+        "Q19905353"
+      ],
+      "inventory_numbers": [
+        "29.100.108"
+      ],
+      "identity_check": "大都会艺术博物馆 29.100.108，Ice Floes；1893年吉维尼附近冬季浮冰，淡灰色水面、远树与浮冰；不是1879–80年韦特伊解冻系列，也不是已用的霜景。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与280已关联及30历史待核实图比较；逐图看三近邻、30张历史hold和第3/5/10/12/13/20/23/25/28/42/47/52/54组，画面与作品身份不同。12月29日实际肖像五图已核对，无重合；其余未关联仍排除。",
+      "nearest_historical": [
+        {
+          "id": "NGA_46523",
+          "distance": 20
+        },
+        {
+          "id": "Commons_189209450",
+          "distance": 22
+        },
+        {
+          "id": "Commons_46657138",
+          "distance": 22
+        }
+      ],
+      "visual_theme_review": "五幅不同年份的塞纳河光影，浮冰开篇、1880年两件韦特伊、1897年两件晨光河景；不宣称同一天或同一系列。所有原文件直接使用，无改色、拼贴、裁切和叠字。",
+      "group": 57
     }
   },
   {
@@ -47140,8 +47176,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Morning_on_the_Seine_near_Giverny_MET_DT1903.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-30逐图核实来源、作品身份、CC0文件许可与历史视觉比对，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670831.jpg",
     "sha256": "86913900cbb85500302a8cdc5263942479cee2e95bc6e64d8f95b579720afa3e",
     "width": 1280,
@@ -47150,7 +47186,9 @@
     "wikidata_ids": [
       "Q19912384"
     ],
-    "groups": [],
+    "groups": [
+      57
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -47167,7 +47205,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1897"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-30T09:14:33+08:00",
+      "run_id": "window-20261230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Morning_on_the_Seine_near_Giverny_MET_DT1903.jpg",
+      "source_revision_id": 1315388919,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437125",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件由Met图像开放批次导入，源字段为具体Met藏品页，permission={{Cc-zero}}；与馆方藏品号、年份及画面一致。使用已归档Commons CC0文件，不从受限馆方网页下载。",
+      "wikidata_ids": [
+        "Q19912384"
+      ],
+      "inventory_numbers": [
+        "56.135.4"
+      ],
+      "identity_check": "大都会艺术博物馆 56.135.4，Morning on the Seine near Giverny，1897；系列始于1896，馆方作品纪年1897。左侧深色树影、中部暖色晨光与水面反射；近邻Commons_1169962实为波士顿MFA 11.1261（W1481），第23组Commons_141151696为波士顿MFA另一1896作品，均非本件。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与280已关联及30历史待核实图比较；逐图看三近邻、30张历史hold和第3/5/10/12/13/20/23/25/28/42/47/52/54组，画面与作品身份不同。12月29日实际肖像五图已核对，无重合；其余未关联仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_1169962",
+          "distance": 12
+        },
+        {
+          "id": "AIC_16564",
+          "distance": 20
+        },
+        {
+          "id": "Commons_12374439",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅不同年份的塞纳河光影，浮冰开篇、1880年两件韦特伊、1897年两件晨光河景；不宣称同一天或同一系列。所有原文件直接使用，无改色、拼贴、裁切和叠字。",
+      "group": 57
     }
   },
   {
@@ -50332,8 +50404,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Seine_at_V%C3%A9theuil_MET_DT1886.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-30逐图核实来源、作品身份、CC0文件许可与历史视觉比对，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670807.jpg",
     "sha256": "dc4446c9c8b34a3e3c794c53a7bf37ca46c1c2c0ae844d62c4eea7d16421387b",
     "width": 1280,
@@ -50342,7 +50414,9 @@
     "wikidata_ids": [
       "Q19912575"
     ],
-    "groups": [],
+    "groups": [
+      57
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -50359,7 +50433,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1880"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-30T09:14:33+08:00",
+      "run_id": "window-20261230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Seine_at_V%C3%A9theuil_MET_DT1886.jpg",
+      "source_revision_id": 1314688252,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437109",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件由Met图像开放批次导入，源字段为具体Met藏品页，permission={{Cc-zero}}；与馆方藏品号、年份及画面一致。使用已归档Commons CC0文件，不从受限馆方网页下载。",
+      "wikidata_ids": [
+        "Q19912575"
+      ],
+      "inventory_numbers": [
+        "30.95.271"
+      ],
+      "identity_check": "大都会艺术博物馆 30.95.271，The Seine at Vétheuil；1880年，低平绿岸、蓝紫云层和水平的河面，区别于芝加哥所藏韦特伊村景及第47组河景。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与280已关联及30历史待核实图比较；逐图看三近邻、30张历史hold和第3/5/10/12/13/20/23/25/28/42/47/52/54组，画面与作品身份不同。12月29日实际肖像五图已核对，无重合；其余未关联仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_18843520",
+          "distance": 20
+        },
+        {
+          "id": "Commons_53831157",
+          "distance": 20
+        },
+        {
+          "id": "Commons_68238936",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅不同年份的塞纳河光影，浮冰开篇、1880年两件韦特伊、1897年两件晨光河景；不宣称同一天或同一系列。所有原文件直接使用，无改色、拼贴、裁切和叠字。",
+      "group": 57
     }
   },
   {
@@ -50886,8 +50994,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%A9theuil_in_Summer_MET_DT1898.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-30逐图核实来源、作品身份、CC0文件许可与历史视觉比对，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670806.jpg",
     "sha256": "a13cf8b16d9159212762853e29f4a342bbe97b32b6eaef40716c9b8bad6e87b8",
     "width": 1280,
@@ -50896,7 +51004,9 @@
     "wikidata_ids": [
       "Q19905448"
     ],
-    "groups": [],
+    "groups": [
+      57
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -50913,7 +51023,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1880"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-30T09:14:33+08:00",
+      "run_id": "window-20261230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%A9theuil_in_Summer_MET_DT1898.jpg",
+      "source_revision_id": 1314689656,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437111",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件由Met图像开放批次导入，源字段为具体Met藏品页，permission={{Cc-zero}}；与馆方藏品号、年份及画面一致。使用已归档Commons CC0文件，不从受限馆方网页下载。",
+      "wikidata_ids": [
+        "Q19905448"
+      ],
+      "inventory_numbers": [
+        "51.30.3"
+      ],
+      "identity_check": "大都会艺术博物馆 51.30.3，Vétheuil in Summer；1880年，河岸村庄教堂与左侧树木、绿色水面碎笔触；不同于30.95.271和AIC两件韦特伊。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与280已关联及30历史待核实图比较；逐图看三近邻、30张历史hold和第3/5/10/12/13/20/23/25/28/42/47/52/54组，画面与作品身份不同。12月29日实际肖像五图已核对，无重合；其余未关联仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_79326649",
+          "distance": 20
+        },
+        {
+          "id": "NGA_71550",
+          "distance": 20
+        },
+        {
+          "id": "SLAM_7056",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅不同年份的塞纳河光影，浮冰开篇、1880年两件韦特伊、1897年两件晨光河景；不宣称同一天或同一系列。所有原文件直接使用，无改色、拼贴、裁切和叠字。",
+      "group": 57
     }
   },
   {
@@ -51935,8 +52079,8 @@
     "museum": "Index collections (not verified current location): Metropolitan Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Orties_near_Vernon_MET_DT302452.jpg",
     "rights": "CC0",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2026-12-30逐图核实来源、作品身份、CC0文件许可与历史视觉比对，未发现重复。",
     "file": "assets/artworks/commons/Commons_57670822.jpg",
     "sha256": "08f904a553d2d692c1a4de02d40dd6600bd67020eba7632c02c455a7a42526bc",
     "width": 1280,
@@ -51945,7 +52089,9 @@
     "wikidata_ids": [
       "Q19914264"
     ],
-    "groups": [],
+    "groups": [
+      57
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -51962,7 +52108,41 @@
       "collection_names": [
         "Metropolitan Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1897"
+    },
+    "review_verification": {
+      "checked_at": "2026-12-30T09:14:33+08:00",
+      "run_id": "window-20261230",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Orties_near_Vernon_MET_DT302452.jpg",
+      "source_revision_id": 1315442936,
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437126",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons精确文件由Met图像开放批次导入，源字段为具体Met藏品页，permission={{Cc-zero}}；与馆方藏品号、年份及画面一致。使用已归档Commons CC0文件，不从受限馆方网页下载。",
+      "wikidata_ids": [
+        "Q19914264"
+      ],
+      "inventory_numbers": [
+        "60.154"
+      ],
+      "identity_check": "大都会艺术博物馆 60.154，Île aux Orties near Vernon，1897；紫灰雾色中的两团树影、河面倒影，馆方确认独立作品及河岛位置。非第四幅同一画作或裁切。",
+      "historical_comparison": "SHA-256、QID、馆藏号、全图及4%裁边pHash与280已关联及30历史待核实图比较；逐图看三近邻、30张历史hold和第3/5/10/12/13/20/23/25/28/42/47/52/54组，画面与作品身份不同。12月29日实际肖像五图已核对，无重合；其余未关联仍排除。",
+      "nearest_historical": [
+        {
+          "id": "Commons_28978524",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15809",
+          "distance": 20
+        },
+        {
+          "id": "Commons_189209657",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "五幅不同年份的塞纳河光影，浮冰开篇、1880年两件韦特伊、1897年两件晨光河景；不宣称同一天或同一系列。所有原文件直接使用，无改色、拼贴、裁切和叠字。",
+      "group": 57
     }
   },
   {

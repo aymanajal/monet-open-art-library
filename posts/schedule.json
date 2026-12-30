@@ -1466,6 +1466,31 @@
         "outcome": "scheduled_success",
         "evidence": "创作服务平台显示发布成功，全部笔记79→80；笔记管理新增唯一对应标题、2027-01-04 20:00北京时间、审核中。上传5张图及预览顺序已核对，5个实际话题与记录匹配；原12月29日至1月3日六个定时仍存在。"
       }
+    },
+    {
+      "group": 57,
+      "title": "莫奈为何嫌塞纳河解冻太快？",
+      "content": "1893年1月23日，塞纳河开始解冻。第二天，莫奈写信抱怨冰消得太快，当时手头只有四五幅还没画完；到2月底，他反而完成了十多幅画。\n\n1｜1893《浮冰》：先看灰白冰块和树的倒影，天与水几乎融在一起。\n2–3｜1880《韦特伊的塞纳河》《夏日韦特伊》：同一带河流，前者天空沉郁，后者村庄与水面被细碎的阳光照亮。\n4–5｜1897《吉维尼附近的塞纳河清晨》《弗农附近的荨麻岛》：看水中的树影和晨光。莫奈曾把船改成浮动画室，天一亮就去捕捉变化的光。\n\n五幅并非同一天或同一组写生。克劳德·莫奈作品，均藏于纽约大都会艺术博物馆。图源：Wikimedia Commons（CC0开放图像）。",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "塞纳河",
+        "莫奈作品",
+        "艺术分享"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_57670827.jpg",
+        "assets/artworks/commons/Commons_57670807.jpg",
+        "assets/artworks/commons/Commons_57670806.jpg",
+        "assets/artworks/commons/Commons_57670831.jpg",
+        "assets/artworks/commons/Commons_57670822.jpg"
+      ],
+      "schedule_at": "2027-01-05T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "五张素材完成逐件复核；云端创作服务平台核实12月30日至1月4日已有定时，1月5日20:00为下一未占用槽位。仅为提交前预留，尚未上传或提交。",
+      "submission_attempt": {
+        "planned_schedule_at": "2027-01-05T20:00:00+08:00"
+      }
     }
   ],
   "unlinked_schedule_report": {
@@ -1508,7 +1533,18 @@
       {
         "title": "莫奈的肖像｜近处的日常",
         "schedule_at": "2026-12-29T20:00:00+08:00",
-        "status": "scheduled_success"
+        "status": "scheduled_success",
+        "actual_published_at": "2026-12-29T20:00:00+08:00",
+        "publication_verified_at": "2026-12-30T09:14:33+08:00",
+        "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
+        "image_visual_match_order": [
+          "Commons_748732",
+          "Commons_76621738",
+          "Commons_80549155",
+          "Commons_2327007",
+          "Commons_29675116"
+        ],
+        "image_visual_match_evidence": "12月29日晚实际公开笔记详情从1/5至5/5逐张查看，按实际图序与30张历史候选原图视觉比对；源文件SHA-256核对目录一致。平台展示有缩放/水印，非字节级相等证明。尚未完成正式组和目录原子关联，全部30图保持排除。"
       },
       {
         "title": "莫奈的城市｜雾与蒸汽",

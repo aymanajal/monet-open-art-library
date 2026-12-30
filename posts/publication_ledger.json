@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-29T09:20:06+08:00",
+  "as_of": "2026-12-30T09:14:33+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -22,23 +22,18 @@
   },
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
-    "checked_on": "2026-12-29",
-    "checked_at": "2026-12-29T09:20:06+08:00",
+    "checked_on": "2026-12-30",
+    "checked_at": "2026-12-30T09:14:33+08:00",
     "timezone": "Asia/Shanghai",
-    "evidence": "创作页明确发布成功，笔记管理总数79→80；新增第56组1月4日20:00定时成功、审核中；原12月29日至1月3日六天仍定时，形成连续7日20:00。已发布筛选确认12月25日、12月28日未关联标题均20:00实发；公开详情各5图依序与原hold逐张视觉对应，证据记录但正式关联未完成，30图排除保持。",
-    "new_uploads_this_run": 1,
+    "evidence": "创作服务平台全部80条，12月30日至1月4日每日20:00六条定时存在；1月5日20:00空档已核对。12月29日肖像篇已发布筛选确认实际20:00；公开详情五图视觉对应已记录，正式关联待完成，30张排除保持。第57组仅提交前预留，未上传。",
+    "new_uploads_this_run": 0,
     "actual_publication_checked": true,
     "publication_verified_groups": [],
     "publication_verified_unlinked": [
       {
-        "title": "莫奈的早年｜人物与静物",
-        "actual_published_at": "2026-12-25T20:00:00+08:00",
-        "publication_verified_at": "2026-12-29T09:14:20+08:00"
-      },
-      {
-        "title": "莫奈的人物｜日常里的身影",
-        "actual_published_at": "2026-12-28T20:00:00+08:00",
-        "publication_verified_at": "2026-12-29T09:14:20+08:00"
+        "title": "莫奈的肖像｜近处的日常",
+        "actual_published_at": "2026-12-29T20:00:00+08:00",
+        "publication_verified_at": "2026-12-30T09:14:33+08:00"
       }
     ],
     "scheduled_groups_verified": [
@@ -53,23 +48,23 @@
     "recorded_submitted_groups": 56,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 0,
+    "submission_in_progress_groups": 1,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
     "future_submitted_groups": 3,
     "asset_files_with_submission_record": 280,
     "asset_files_without_submission_record": 1176,
     "possible_history_hold_images": 30,
-    "provisional_full_groups": 126,
-    "provisional_group_images": 630,
+    "provisional_full_groups": 125,
+    "provisional_group_images": 625,
     "pool_leftovers": 18,
     "review_or_license_hold_images": 528,
-    "provisional_first": "2027-01-05T20:00:00+08:00",
+    "provisional_first": "2027-01-06T20:00:00+08:00",
     "provisional_last": "2027-05-10T20:00:00+08:00",
     "submitted_posts_pending_asset_match": 6,
-    "publication_verified_unlinked_titles": 2,
-    "unlinked_visual_match_observed": 2,
-    "next_available_at": "2027-01-05T20:00:00+08:00"
+    "publication_verified_unlinked_titles": 3,
+    "unlinked_visual_match_observed": 3,
+    "next_available_at": "2027-01-06T20:00:00+08:00"
   },
   "recorded_posts": [
     {
@@ -1359,13 +1354,36 @@
         "assets/artworks/commons/Commons_57670842.jpg"
       ],
       "verification": "创作服务平台显示发布成功；笔记管理独立确认唯一标题，审核中、定时发布2027-01-04 20:00（GMT+8:00 北京时间）。尚未实际发布。"
+    },
+    {
+      "group": 57,
+      "title": "莫奈为何嫌塞纳河解冻太快？",
+      "schedule_at": "2027-01-05T20:00:00+08:00",
+      "record_status": "submission_in_progress",
+      "upload_state": "提交处理中_禁止重传",
+      "publication_verified": false,
+      "asset_ids": [
+        "Commons_57670827",
+        "Commons_57670807",
+        "Commons_57670806",
+        "Commons_57670831",
+        "Commons_57670822"
+      ],
+      "images": [
+        "assets/artworks/commons/Commons_57670827.jpg",
+        "assets/artworks/commons/Commons_57670807.jpg",
+        "assets/artworks/commons/Commons_57670806.jpg",
+        "assets/artworks/commons/Commons_57670831.jpg",
+        "assets/artworks/commons/Commons_57670822.jpg"
+      ],
+      "verification": "五张素材完成逐件复核；云端创作服务平台核实12月30日至1月4日已有定时，1月5日20:00为下一未占用槽位。仅为提交前预留，尚未上传或提交。"
     }
   ],
   "provisional_batches": [
     {
       "id": "P001",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-05T20:00:00+08:00",
+      "provisional_at": "2027-01-06T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1395,7 +1413,7 @@
     {
       "id": "P002",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-06T20:00:00+08:00",
+      "provisional_at": "2027-01-07T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1425,7 +1443,7 @@
     {
       "id": "P003",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-07T20:00:00+08:00",
+      "provisional_at": "2027-01-08T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1455,7 +1473,7 @@
     {
       "id": "P004",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-08T20:00:00+08:00",
+      "provisional_at": "2027-01-09T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1485,7 +1503,7 @@
     {
       "id": "P005",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-09T20:00:00+08:00",
+      "provisional_at": "2027-01-10T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1515,7 +1533,7 @@
     {
       "id": "P006",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-10T20:00:00+08:00",
+      "provisional_at": "2027-01-11T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1545,7 +1563,7 @@
     {
       "id": "P007",
       "theme": "伦敦与城市",
-      "provisional_at": "2027-01-11T20:00:00+08:00",
+      "provisional_at": "2027-01-12T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜伦敦与城市",
       "content": null,
@@ -1575,7 +1593,7 @@
     {
       "id": "P008",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-12T20:00:00+08:00",
+      "provisional_at": "2027-01-13T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1605,7 +1623,7 @@
     {
       "id": "P009",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-13T20:00:00+08:00",
+      "provisional_at": "2027-01-14T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1635,7 +1653,7 @@
     {
       "id": "P010",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-14T20:00:00+08:00",
+      "provisional_at": "2027-01-15T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1665,7 +1683,7 @@
     {
       "id": "P011",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-15T20:00:00+08:00",
+      "provisional_at": "2027-01-16T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1695,7 +1713,7 @@
     {
       "id": "P012",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-16T20:00:00+08:00",
+      "provisional_at": "2027-01-17T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1725,7 +1743,7 @@
     {
       "id": "P013",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-17T20:00:00+08:00",
+      "provisional_at": "2027-01-18T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1755,7 +1773,7 @@
     {
       "id": "P014",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-18T20:00:00+08:00",
+      "provisional_at": "2027-01-19T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1785,7 +1803,7 @@
     {
       "id": "P015",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-19T20:00:00+08:00",
+      "provisional_at": "2027-01-20T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1815,7 +1833,7 @@
     {
       "id": "P016",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-20T20:00:00+08:00",
+      "provisional_at": "2027-01-21T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1845,7 +1863,7 @@
     {
       "id": "P017",
       "theme": "海岸与海风",
-      "provisional_at": "2027-01-21T20:00:00+08:00",
+      "provisional_at": "2027-01-22T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜海岸与海风",
       "content": null,
@@ -1875,7 +1893,7 @@
     {
       "id": "P018",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-22T20:00:00+08:00",
+      "provisional_at": "2027-01-23T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -1905,7 +1923,7 @@
     {
       "id": "P019",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-23T20:00:00+08:00",
+      "provisional_at": "2027-01-24T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -1935,7 +1953,7 @@
     {
       "id": "P020",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-24T20:00:00+08:00",
+      "provisional_at": "2027-01-25T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -1965,7 +1983,7 @@
     {
       "id": "P021",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-25T20:00:00+08:00",
+      "provisional_at": "2027-01-26T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -1995,7 +2013,7 @@
     {
       "id": "P022",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-26T20:00:00+08:00",
+      "provisional_at": "2027-01-27T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2025,7 +2043,7 @@
     {
       "id": "P023",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-27T20:00:00+08:00",
+      "provisional_at": "2027-01-28T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2055,7 +2073,7 @@
     {
       "id": "P024",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-28T20:00:00+08:00",
+      "provisional_at": "2027-01-29T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2085,7 +2103,7 @@
     {
       "id": "P025",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-29T20:00:00+08:00",
+      "provisional_at": "2027-01-30T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2115,7 +2133,7 @@
     {
       "id": "P026",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-30T20:00:00+08:00",
+      "provisional_at": "2027-01-31T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2145,7 +2163,7 @@
     {
       "id": "P027",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-01-31T20:00:00+08:00",
+      "provisional_at": "2027-02-01T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2175,7 +2193,7 @@
     {
       "id": "P028",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-01T20:00:00+08:00",
+      "provisional_at": "2027-02-02T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2205,7 +2223,7 @@
     {
       "id": "P029",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-02T20:00:00+08:00",
+      "provisional_at": "2027-02-03T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2235,7 +2253,7 @@
     {
       "id": "P030",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-03T20:00:00+08:00",
+      "provisional_at": "2027-02-04T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2265,7 +2283,7 @@
     {
       "id": "P031",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-04T20:00:00+08:00",
+      "provisional_at": "2027-02-05T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2295,7 +2313,7 @@
     {
       "id": "P032",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-05T20:00:00+08:00",
+      "provisional_at": "2027-02-06T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2325,7 +2343,7 @@
     {
       "id": "P033",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-06T20:00:00+08:00",
+      "provisional_at": "2027-02-07T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2355,7 +2373,7 @@
     {
       "id": "P034",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-07T20:00:00+08:00",
+      "provisional_at": "2027-02-08T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2385,7 +2403,7 @@
     {
       "id": "P035",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-08T20:00:00+08:00",
+      "provisional_at": "2027-02-09T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2415,7 +2433,7 @@
     {
       "id": "P036",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-09T20:00:00+08:00",
+      "provisional_at": "2027-02-10T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2445,7 +2463,7 @@
     {
       "id": "P037",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-10T20:00:00+08:00",
+      "provisional_at": "2027-02-11T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2475,7 +2493,7 @@
     {
       "id": "P038",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-11T20:00:00+08:00",
+      "provisional_at": "2027-02-12T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2505,7 +2523,7 @@
     {
       "id": "P039",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-12T20:00:00+08:00",
+      "provisional_at": "2027-02-13T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2535,7 +2553,7 @@
     {
       "id": "P040",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-13T20:00:00+08:00",
+      "provisional_at": "2027-02-14T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2565,7 +2583,7 @@
     {
       "id": "P041",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-14T20:00:00+08:00",
+      "provisional_at": "2027-02-15T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2595,7 +2613,7 @@
     {
       "id": "P042",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-15T20:00:00+08:00",
+      "provisional_at": "2027-02-16T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2625,7 +2643,7 @@
     {
       "id": "P043",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-16T20:00:00+08:00",
+      "provisional_at": "2027-02-17T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2655,7 +2673,7 @@
     {
       "id": "P044",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-17T20:00:00+08:00",
+      "provisional_at": "2027-02-18T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2685,7 +2703,7 @@
     {
       "id": "P045",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-18T20:00:00+08:00",
+      "provisional_at": "2027-02-19T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2715,7 +2733,7 @@
     {
       "id": "P046",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-19T20:00:00+08:00",
+      "provisional_at": "2027-02-20T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2745,7 +2763,7 @@
     {
       "id": "P047",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-20T20:00:00+08:00",
+      "provisional_at": "2027-02-21T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2775,7 +2793,7 @@
     {
       "id": "P048",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-21T20:00:00+08:00",
+      "provisional_at": "2027-02-22T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2805,7 +2823,7 @@
     {
       "id": "P049",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-22T20:00:00+08:00",
+      "provisional_at": "2027-02-23T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2835,7 +2853,7 @@
     {
       "id": "P050",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-23T20:00:00+08:00",
+      "provisional_at": "2027-02-24T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2865,7 +2883,7 @@
     {
       "id": "P051",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-24T20:00:00+08:00",
+      "provisional_at": "2027-02-25T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2895,7 +2913,7 @@
     {
       "id": "P052",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-25T20:00:00+08:00",
+      "provisional_at": "2027-02-26T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2925,7 +2943,7 @@
     {
       "id": "P053",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-26T20:00:00+08:00",
+      "provisional_at": "2027-02-27T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2955,7 +2973,7 @@
     {
       "id": "P054",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-27T20:00:00+08:00",
+      "provisional_at": "2027-02-28T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -2985,7 +3003,7 @@
     {
       "id": "P055",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-02-28T20:00:00+08:00",
+      "provisional_at": "2027-03-01T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -3015,7 +3033,7 @@
     {
       "id": "P056",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-01T20:00:00+08:00",
+      "provisional_at": "2027-03-02T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
@@ -3045,23 +3063,23 @@
     {
       "id": "P057",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-02T20:00:00+08:00",
+      "provisional_at": "2027-03-03T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
         "Commons_29920537",
         "Commons_48959778",
-        "Commons_57670827",
         "Commons_127070625",
-        "Commons_134707354"
+        "Commons_134707354",
+        "Commons_145388406"
       ],
       "images": [
         "assets/artworks/commons/Commons_29920537.jpg",
         "assets/artworks/commons/Commons_48959778.jpg",
-        "assets/artworks/commons/Commons_57670827.jpg",
         "assets/artworks/commons/Commons_127070625.jpg",
-        "assets/artworks/commons/Commons_134707354.jpg"
+        "assets/artworks/commons/Commons_134707354.jpg",
+        "assets/artworks/commons/Commons_145388406.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3075,23 +3093,23 @@
     {
       "id": "P058",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-03T20:00:00+08:00",
+      "provisional_at": "2027-03-04T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_145388406",
         "Commons_21987800",
         "Commons_42653930",
         "Commons_82342346",
-        "Commons_98182913"
+        "Commons_98182913",
+        "Commons_100484414"
       ],
       "images": [
-        "assets/artworks/commons/Commons_145388406.jpg",
         "assets/artworks/commons/Commons_21987800.jpg",
         "assets/artworks/commons/Commons_42653930.jpg",
         "assets/artworks/commons/Commons_82342346.jpg",
-        "assets/artworks/commons/Commons_98182913.jpg"
+        "assets/artworks/commons/Commons_98182913.jpg",
+        "assets/artworks/commons/Commons_100484414.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3105,23 +3123,23 @@
     {
       "id": "P059",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-04T20:00:00+08:00",
+      "provisional_at": "2027-03-05T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_100484414",
         "Commons_127732447",
         "Commons_134707349",
         "Commons_148038547",
-        "Commons_15260794"
+        "Commons_15260794",
+        "Commons_79468425"
       ],
       "images": [
-        "assets/artworks/commons/Commons_100484414.jpg",
         "assets/artworks/commons/Commons_127732447.jpg",
         "assets/artworks/commons/Commons_134707349.jpg",
         "assets/artworks/commons/Commons_148038547.jpg",
-        "assets/artworks/commons/Commons_15260794.jpg"
+        "assets/artworks/commons/Commons_15260794.jpg",
+        "assets/artworks/commons/Commons_79468425.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3135,23 +3153,23 @@
     {
       "id": "P060",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-05T20:00:00+08:00",
+      "provisional_at": "2027-03-06T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_79468425",
         "Commons_98424410",
         "Commons_134707339",
         "Commons_134707330",
-        "Commons_134707331"
+        "Commons_134707331",
+        "Commons_144153635"
       ],
       "images": [
-        "assets/artworks/commons/Commons_79468425.png",
         "assets/artworks/commons/Commons_98424410.jpg",
         "assets/artworks/commons/Commons_134707339.jpg",
         "assets/artworks/commons/Commons_134707330.jpg",
-        "assets/artworks/commons/Commons_134707331.jpg"
+        "assets/artworks/commons/Commons_134707331.jpg",
+        "assets/artworks/commons/Commons_144153635.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3165,23 +3183,23 @@
     {
       "id": "P061",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-06T20:00:00+08:00",
+      "provisional_at": "2027-03-07T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_144153635",
         "Commons_144890643",
         "Commons_144890644",
         "Commons_151656053",
-        "Commons_21897020"
+        "Commons_21897020",
+        "Commons_23595579"
       ],
       "images": [
-        "assets/artworks/commons/Commons_144153635.jpg",
         "assets/artworks/commons/Commons_144890643.jpg",
         "assets/artworks/commons/Commons_144890644.jpg",
         "assets/artworks/commons/Commons_151656053.png",
-        "assets/artworks/commons/Commons_21897020.jpg"
+        "assets/artworks/commons/Commons_21897020.jpg",
+        "assets/artworks/commons/Commons_23595579.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3195,23 +3213,23 @@
     {
       "id": "P062",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-07T20:00:00+08:00",
+      "provisional_at": "2027-03-08T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_23595579",
-        "Commons_57670822",
         "Commons_79488386",
         "Commons_81382454",
-        "Commons_2168051"
+        "Commons_2168051",
+        "Commons_21897505",
+        "Commons_106017862"
       ],
       "images": [
-        "assets/artworks/commons/Commons_23595579.jpg",
-        "assets/artworks/commons/Commons_57670822.jpg",
         "assets/artworks/commons/Commons_79488386.png",
         "assets/artworks/commons/Commons_81382454.jpg",
-        "assets/artworks/commons/Commons_2168051.jpg"
+        "assets/artworks/commons/Commons_2168051.jpg",
+        "assets/artworks/commons/Commons_21897505.jpg",
+        "assets/artworks/commons/Commons_106017862.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3225,23 +3243,23 @@
     {
       "id": "P063",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-08T20:00:00+08:00",
+      "provisional_at": "2027-03-09T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_21897505",
-        "Commons_106017862",
         "Commons_119694338",
         "Commons_79488390",
-        "Commons_79488394"
+        "Commons_79488394",
+        "Commons_79488398",
+        "Commons_97242875"
       ],
       "images": [
-        "assets/artworks/commons/Commons_21897505.jpg",
-        "assets/artworks/commons/Commons_106017862.jpg",
         "assets/artworks/commons/Commons_119694338.jpg",
         "assets/artworks/commons/Commons_79488390.png",
-        "assets/artworks/commons/Commons_79488394.png"
+        "assets/artworks/commons/Commons_79488394.png",
+        "assets/artworks/commons/Commons_79488398.png",
+        "assets/artworks/commons/Commons_97242875.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3255,23 +3273,23 @@
     {
       "id": "P064",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-09T20:00:00+08:00",
+      "provisional_at": "2027-03-10T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_79488398",
-        "Commons_97242875",
         "Commons_53219095",
         "Commons_56717036",
-        "Commons_79488703"
+        "Commons_79488703",
+        "Commons_97242890",
+        "Commons_53661909"
       ],
       "images": [
-        "assets/artworks/commons/Commons_79488398.png",
-        "assets/artworks/commons/Commons_97242875.jpg",
         "assets/artworks/commons/Commons_53219095.jpg",
         "assets/artworks/commons/Commons_56717036.jpg",
-        "assets/artworks/commons/Commons_79488703.png"
+        "assets/artworks/commons/Commons_79488703.png",
+        "assets/artworks/commons/Commons_97242890.jpg",
+        "assets/artworks/commons/Commons_53661909.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3285,23 +3303,23 @@
     {
       "id": "P065",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-10T20:00:00+08:00",
+      "provisional_at": "2027-03-11T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_97242890",
-        "Commons_53661909",
         "Commons_81751001",
         "Commons_97242889",
-        "Commons_21897096"
+        "Commons_21897096",
+        "Commons_21897655",
+        "Commons_21897660"
       ],
       "images": [
-        "assets/artworks/commons/Commons_97242890.jpg",
-        "assets/artworks/commons/Commons_53661909.jpg",
         "assets/artworks/commons/Commons_81751001.jpg",
         "assets/artworks/commons/Commons_97242889.jpg",
-        "assets/artworks/commons/Commons_21897096.jpg"
+        "assets/artworks/commons/Commons_21897096.jpg",
+        "assets/artworks/commons/Commons_21897655.jpg",
+        "assets/artworks/commons/Commons_21897660.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3315,23 +3333,23 @@
     {
       "id": "P066",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-11T20:00:00+08:00",
+      "provisional_at": "2027-03-12T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_21897655",
-        "Commons_21897660",
         "Commons_97242874",
         "Commons_117994620",
-        "Commons_12841139"
+        "Commons_12841139",
+        "Commons_144897684",
+        "Commons_79488820"
       ],
       "images": [
-        "assets/artworks/commons/Commons_21897655.jpg",
-        "assets/artworks/commons/Commons_21897660.jpg",
         "assets/artworks/commons/Commons_97242874.jpg",
         "assets/artworks/commons/Commons_117994620.jpg",
-        "assets/artworks/commons/Commons_12841139.jpg"
+        "assets/artworks/commons/Commons_12841139.jpg",
+        "assets/artworks/commons/Commons_144897684.jpg",
+        "assets/artworks/commons/Commons_79488820.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3345,23 +3363,23 @@
     {
       "id": "P067",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-12T20:00:00+08:00",
+      "provisional_at": "2027-03-13T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_144897684",
-        "Commons_79488820",
         "Commons_142371285",
         "Commons_143181748",
-        "Commons_144897682"
+        "Commons_144897682",
+        "Commons_144897683",
+        "Commons_79488895"
       ],
       "images": [
-        "assets/artworks/commons/Commons_144897684.jpg",
-        "assets/artworks/commons/Commons_79488820.png",
         "assets/artworks/commons/Commons_142371285.jpg",
         "assets/artworks/commons/Commons_143181748.jpg",
-        "assets/artworks/commons/Commons_144897682.jpg"
+        "assets/artworks/commons/Commons_144897682.jpg",
+        "assets/artworks/commons/Commons_144897683.jpg",
+        "assets/artworks/commons/Commons_79488895.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3375,23 +3393,23 @@
     {
       "id": "P068",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-13T20:00:00+08:00",
+      "provisional_at": "2027-03-14T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_144897683",
-        "Commons_79488895",
         "Commons_79488910",
         "Commons_79488918",
-        "Commons_79488936"
+        "Commons_79488936",
+        "Commons_99187178",
+        "Commons_99187179"
       ],
       "images": [
-        "assets/artworks/commons/Commons_144897683.jpg",
-        "assets/artworks/commons/Commons_79488895.png",
         "assets/artworks/commons/Commons_79488910.png",
         "assets/artworks/commons/Commons_79488918.png",
-        "assets/artworks/commons/Commons_79488936.png"
+        "assets/artworks/commons/Commons_79488936.png",
+        "assets/artworks/commons/Commons_99187178.jpg",
+        "assets/artworks/commons/Commons_99187179.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3405,23 +3423,23 @@
     {
       "id": "P069",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-14T20:00:00+08:00",
+      "provisional_at": "2027-03-15T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_99187178",
-        "Commons_99187179",
         "Commons_21977354",
         "Commons_79488944",
-        "Commons_97100477"
+        "Commons_97100477",
+        "Commons_99292326",
+        "Commons_99292327"
       ],
       "images": [
-        "assets/artworks/commons/Commons_99187178.jpg",
-        "assets/artworks/commons/Commons_99187179.jpg",
         "assets/artworks/commons/Commons_21977354.jpg",
         "assets/artworks/commons/Commons_79488944.jpg",
-        "assets/artworks/commons/Commons_97100477.jpg"
+        "assets/artworks/commons/Commons_97100477.jpg",
+        "assets/artworks/commons/Commons_99292326.jpg",
+        "assets/artworks/commons/Commons_99292327.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3435,23 +3453,23 @@
     {
       "id": "P070",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-15T20:00:00+08:00",
+      "provisional_at": "2027-03-16T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_99292326",
-        "Commons_99292327",
         "Commons_147354839",
         "Commons_147354841",
-        "Commons_147354842"
+        "Commons_147354842",
+        "Commons_148700269",
+        "Commons_2026651"
       ],
       "images": [
-        "assets/artworks/commons/Commons_99292326.jpg",
-        "assets/artworks/commons/Commons_99292327.jpg",
         "assets/artworks/commons/Commons_147354839.jpg",
         "assets/artworks/commons/Commons_147354841.jpg",
-        "assets/artworks/commons/Commons_147354842.jpg"
+        "assets/artworks/commons/Commons_147354842.jpg",
+        "assets/artworks/commons/Commons_148700269.jpg",
+        "assets/artworks/commons/Commons_2026651.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3465,23 +3483,23 @@
     {
       "id": "P071",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-16T20:00:00+08:00",
+      "provisional_at": "2027-03-17T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_148700269",
-        "Commons_2026651",
         "Commons_23501010",
         "Commons_29716989",
-        "Commons_79488978"
+        "Commons_79488978",
+        "Commons_79488996",
+        "Commons_79496970"
       ],
       "images": [
-        "assets/artworks/commons/Commons_148700269.jpg",
-        "assets/artworks/commons/Commons_2026651.jpg",
         "assets/artworks/commons/Commons_23501010.jpg",
         "assets/artworks/commons/Commons_29716989.jpg",
-        "assets/artworks/commons/Commons_79488978.png"
+        "assets/artworks/commons/Commons_79488978.png",
+        "assets/artworks/commons/Commons_79488996.png",
+        "assets/artworks/commons/Commons_79496970.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3495,23 +3513,23 @@
     {
       "id": "P072",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-17T20:00:00+08:00",
+      "provisional_at": "2027-03-18T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_79488996",
-        "Commons_79496970",
         "Commons_79496980",
         "Commons_79496981",
-        "Commons_79496985"
+        "Commons_79496985",
+        "Commons_79496991",
+        "Commons_79497004"
       ],
       "images": [
-        "assets/artworks/commons/Commons_79488996.png",
-        "assets/artworks/commons/Commons_79496970.png",
         "assets/artworks/commons/Commons_79496980.png",
         "assets/artworks/commons/Commons_79496981.png",
-        "assets/artworks/commons/Commons_79496985.png"
+        "assets/artworks/commons/Commons_79496985.png",
+        "assets/artworks/commons/Commons_79496991.png",
+        "assets/artworks/commons/Commons_79497004.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3525,23 +3543,23 @@
     {
       "id": "P073",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-18T20:00:00+08:00",
+      "provisional_at": "2027-03-19T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_79496991",
-        "Commons_79497004",
         "Commons_79497009",
         "Commons_97100532",
-        "Commons_99647811"
+        "Commons_99647811",
+        "Commons_105285116",
+        "Commons_147354837"
       ],
       "images": [
-        "assets/artworks/commons/Commons_79496991.png",
-        "assets/artworks/commons/Commons_79497004.png",
         "assets/artworks/commons/Commons_79497009.png",
         "assets/artworks/commons/Commons_97100532.jpg",
-        "assets/artworks/commons/Commons_99647811.jpg"
+        "assets/artworks/commons/Commons_99647811.jpg",
+        "assets/artworks/commons/Commons_105285116.jpg",
+        "assets/artworks/commons/Commons_147354837.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3555,23 +3573,23 @@
     {
       "id": "P074",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-19T20:00:00+08:00",
+      "provisional_at": "2027-03-20T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_105285116",
-        "Commons_147354837",
         "Commons_147354838",
         "Commons_147354840",
-        "Commons_75338445"
+        "Commons_75338445",
+        "Commons_75379425",
+        "Commons_75379567"
       ],
       "images": [
-        "assets/artworks/commons/Commons_105285116.jpg",
-        "assets/artworks/commons/Commons_147354837.jpg",
         "assets/artworks/commons/Commons_147354838.jpg",
         "assets/artworks/commons/Commons_147354840.jpg",
-        "assets/artworks/commons/Commons_75338445.jpg"
+        "assets/artworks/commons/Commons_75338445.jpg",
+        "assets/artworks/commons/Commons_75379425.jpg",
+        "assets/artworks/commons/Commons_75379567.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3585,23 +3603,23 @@
     {
       "id": "P075",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-20T20:00:00+08:00",
+      "provisional_at": "2027-03-21T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_75379425",
-        "Commons_75379567",
         "Commons_75379722",
         "Commons_79497019",
-        "Commons_99647812"
+        "Commons_99647812",
+        "Commons_147354820",
+        "Commons_147354823"
       ],
       "images": [
-        "assets/artworks/commons/Commons_75379425.jpg",
-        "assets/artworks/commons/Commons_75379567.jpg",
         "assets/artworks/commons/Commons_75379722.jpg",
         "assets/artworks/commons/Commons_79497019.png",
-        "assets/artworks/commons/Commons_99647812.jpg"
+        "assets/artworks/commons/Commons_99647812.jpg",
+        "assets/artworks/commons/Commons_147354820.jpg",
+        "assets/artworks/commons/Commons_147354823.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3615,23 +3633,23 @@
     {
       "id": "P076",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-21T20:00:00+08:00",
+      "provisional_at": "2027-03-22T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_147354820",
-        "Commons_147354823",
         "Commons_147354824",
         "Commons_147354825",
-        "Commons_147354832"
+        "Commons_147354832",
+        "Commons_147354833",
+        "Commons_17625651"
       ],
       "images": [
-        "assets/artworks/commons/Commons_147354820.jpg",
-        "assets/artworks/commons/Commons_147354823.jpg",
         "assets/artworks/commons/Commons_147354824.jpg",
         "assets/artworks/commons/Commons_147354825.jpg",
-        "assets/artworks/commons/Commons_147354832.jpg"
+        "assets/artworks/commons/Commons_147354832.jpg",
+        "assets/artworks/commons/Commons_147354833.jpg",
+        "assets/artworks/commons/Commons_17625651.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3645,23 +3663,23 @@
     {
       "id": "P077",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-22T20:00:00+08:00",
+      "provisional_at": "2027-03-23T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_147354833",
-        "Commons_17625651",
         "Commons_21897251",
         "Commons_79497118",
-        "Commons_79497123"
+        "Commons_79497123",
+        "Commons_97100643",
+        "Commons_147354830"
       ],
       "images": [
-        "assets/artworks/commons/Commons_147354833.jpg",
-        "assets/artworks/commons/Commons_17625651.jpg",
         "assets/artworks/commons/Commons_21897251.jpg",
         "assets/artworks/commons/Commons_79497118.png",
-        "assets/artworks/commons/Commons_79497123.png"
+        "assets/artworks/commons/Commons_79497123.png",
+        "assets/artworks/commons/Commons_97100643.jpg",
+        "assets/artworks/commons/Commons_147354830.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3675,23 +3693,23 @@
     {
       "id": "P078",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-23T20:00:00+08:00",
+      "provisional_at": "2027-03-24T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_97100643",
-        "Commons_147354830",
         "Commons_79497115",
         "Commons_81516031",
-        "Commons_147354819"
+        "Commons_147354819",
+        "Commons_155875",
+        "Commons_51134641"
       ],
       "images": [
-        "assets/artworks/commons/Commons_97100643.jpg",
-        "assets/artworks/commons/Commons_147354830.jpg",
         "assets/artworks/commons/Commons_79497115.png",
         "assets/artworks/commons/Commons_81516031.jpg",
-        "assets/artworks/commons/Commons_147354819.jpg"
+        "assets/artworks/commons/Commons_147354819.jpg",
+        "assets/artworks/commons/Commons_155875.jpg",
+        "assets/artworks/commons/Commons_51134641.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3705,23 +3723,23 @@
     {
       "id": "P079",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-24T20:00:00+08:00",
+      "provisional_at": "2027-03-25T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_155875",
-        "Commons_51134641",
         "Commons_79497257",
         "Commons_79497273",
-        "Commons_80376954"
+        "Commons_80376954",
+        "Commons_1169979",
+        "Commons_119694302"
       ],
       "images": [
-        "assets/artworks/commons/Commons_155875.jpg",
-        "assets/artworks/commons/Commons_51134641.jpg",
         "assets/artworks/commons/Commons_79497257.jpg",
         "assets/artworks/commons/Commons_79497273.png",
-        "assets/artworks/commons/Commons_80376954.jpg"
+        "assets/artworks/commons/Commons_80376954.jpg",
+        "assets/artworks/commons/Commons_1169979.jpg",
+        "assets/artworks/commons/Commons_119694302.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3735,23 +3753,23 @@
     {
       "id": "P080",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-25T20:00:00+08:00",
+      "provisional_at": "2027-03-26T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_1169979",
-        "Commons_119694302",
         "Commons_134747377",
         "Commons_135569690",
-        "Commons_147354807"
+        "Commons_147354807",
+        "Commons_1092211",
+        "Commons_1169982"
       ],
       "images": [
-        "assets/artworks/commons/Commons_1169979.jpg",
-        "assets/artworks/commons/Commons_119694302.jpg",
         "assets/artworks/commons/Commons_134747377.jpg",
         "assets/artworks/commons/Commons_135569690.jpg",
-        "assets/artworks/commons/Commons_147354807.jpg"
+        "assets/artworks/commons/Commons_147354807.jpg",
+        "assets/artworks/commons/Commons_1092211.jpg",
+        "assets/artworks/commons/Commons_1169982.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3765,23 +3783,23 @@
     {
       "id": "P081",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-26T20:00:00+08:00",
+      "provisional_at": "2027-03-27T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_1092211",
-        "Commons_1169982",
         "Commons_135569684",
         "Commons_79058733",
-        "Commons_80406737"
+        "Commons_80406737",
+        "Commons_91053029",
+        "Commons_923779"
       ],
       "images": [
-        "assets/artworks/commons/Commons_1092211.jpg",
-        "assets/artworks/commons/Commons_1169982.jpg",
         "assets/artworks/commons/Commons_135569684.jpg",
         "assets/artworks/commons/Commons_79058733.jpg",
-        "assets/artworks/commons/Commons_80406737.jpg"
+        "assets/artworks/commons/Commons_80406737.jpg",
+        "assets/artworks/commons/Commons_91053029.jpg",
+        "assets/artworks/commons/Commons_923779.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3795,23 +3813,23 @@
     {
       "id": "P082",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-27T20:00:00+08:00",
+      "provisional_at": "2027-03-28T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_91053029",
-        "Commons_923779",
         "Commons_135570951",
         "Commons_135570955",
-        "Commons_22628886"
+        "Commons_22628886",
+        "Commons_22628920",
+        "Commons_135570946"
       ],
       "images": [
-        "assets/artworks/commons/Commons_91053029.jpg",
-        "assets/artworks/commons/Commons_923779.jpg",
         "assets/artworks/commons/Commons_135570951.jpg",
         "assets/artworks/commons/Commons_135570955.jpg",
-        "assets/artworks/commons/Commons_22628886.jpg"
+        "assets/artworks/commons/Commons_22628886.jpg",
+        "assets/artworks/commons/Commons_22628920.jpg",
+        "assets/artworks/commons/Commons_135570946.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3825,23 +3843,23 @@
     {
       "id": "P083",
       "theme": "其他风景待细分",
-      "provisional_at": "2027-03-28T20:00:00+08:00",
+      "provisional_at": "2027-03-29T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜其他风景待细分",
       "content": null,
       "asset_ids": [
-        "Commons_22628920",
-        "Commons_135570946",
         "Commons_135570948",
         "Commons_79497374",
-        "Commons_79497385"
+        "Commons_79497385",
+        "Commons_80406864",
+        "Commons_97107447"
       ],
       "images": [
-        "assets/artworks/commons/Commons_22628920.jpg",
-        "assets/artworks/commons/Commons_135570946.jpg",
         "assets/artworks/commons/Commons_135570948.jpg",
         "assets/artworks/commons/Commons_79497374.png",
-        "assets/artworks/commons/Commons_79497385.png"
+        "assets/artworks/commons/Commons_79497385.png",
+        "assets/artworks/commons/Commons_80406864.jpg",
+        "assets/artworks/commons/Commons_97107447.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -3855,7 +3873,7 @@
     {
       "id": "P084",
       "theme": "花园与花卉",
-      "provisional_at": "2027-03-29T20:00:00+08:00",
+      "provisional_at": "2027-03-30T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -3885,7 +3903,7 @@
     {
       "id": "P085",
       "theme": "花园与花卉",
-      "provisional_at": "2027-03-30T20:00:00+08:00",
+      "provisional_at": "2027-03-31T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -3915,7 +3933,7 @@
     {
       "id": "P086",
       "theme": "花园与花卉",
-      "provisional_at": "2027-03-31T20:00:00+08:00",
+      "provisional_at": "2027-04-01T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -3945,7 +3963,7 @@
     {
       "id": "P087",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-01T20:00:00+08:00",
+      "provisional_at": "2027-04-02T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -3975,7 +3993,7 @@
     {
       "id": "P088",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-02T20:00:00+08:00",
+      "provisional_at": "2027-04-03T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -4005,7 +4023,7 @@
     {
       "id": "P089",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-03T20:00:00+08:00",
+      "provisional_at": "2027-04-04T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -4035,7 +4053,7 @@
     {
       "id": "P090",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-04T20:00:00+08:00",
+      "provisional_at": "2027-04-05T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -4065,7 +4083,7 @@
     {
       "id": "P091",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-05T20:00:00+08:00",
+      "provisional_at": "2027-04-06T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -4095,7 +4113,7 @@
     {
       "id": "P092",
       "theme": "花园与花卉",
-      "provisional_at": "2027-04-06T20:00:00+08:00",
+      "provisional_at": "2027-04-07T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜花园与花卉",
       "content": null,
@@ -4125,7 +4143,7 @@
     {
       "id": "P093",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-07T20:00:00+08:00",
+      "provisional_at": "2027-04-08T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4155,7 +4173,7 @@
     {
       "id": "P094",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-08T20:00:00+08:00",
+      "provisional_at": "2027-04-09T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4185,7 +4203,7 @@
     {
       "id": "P095",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-09T20:00:00+08:00",
+      "provisional_at": "2027-04-10T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4215,7 +4233,7 @@
     {
       "id": "P096",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-10T20:00:00+08:00",
+      "provisional_at": "2027-04-11T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4245,7 +4263,7 @@
     {
       "id": "P097",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-11T20:00:00+08:00",
+      "provisional_at": "2027-04-12T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4275,7 +4293,7 @@
     {
       "id": "P098",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-12T20:00:00+08:00",
+      "provisional_at": "2027-04-13T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4305,7 +4323,7 @@
     {
       "id": "P099",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-13T20:00:00+08:00",
+      "provisional_at": "2027-04-14T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4335,7 +4353,7 @@
     {
       "id": "P100",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-14T20:00:00+08:00",
+      "provisional_at": "2027-04-15T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4365,7 +4383,7 @@
     {
       "id": "P101",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-15T20:00:00+08:00",
+      "provisional_at": "2027-04-16T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4395,7 +4413,7 @@
     {
       "id": "P102",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-16T20:00:00+08:00",
+      "provisional_at": "2027-04-17T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4425,7 +4443,7 @@
     {
       "id": "P103",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-17T20:00:00+08:00",
+      "provisional_at": "2027-04-18T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4455,7 +4473,7 @@
     {
       "id": "P104",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-18T20:00:00+08:00",
+      "provisional_at": "2027-04-19T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4485,7 +4503,7 @@
     {
       "id": "P105",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-19T20:00:00+08:00",
+      "provisional_at": "2027-04-20T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
@@ -4515,23 +4533,23 @@
     {
       "id": "P106",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-20T20:00:00+08:00",
+      "provisional_at": "2027-04-21T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
         "Commons_23882099",
-        "Commons_57670806",
-        "Commons_57670807",
         "Commons_63257357",
-        "Commons_659317"
+        "Commons_659317",
+        "Commons_106020508",
+        "Commons_10695308"
       ],
       "images": [
         "assets/artworks/commons/Commons_23882099.jpg",
-        "assets/artworks/commons/Commons_57670806.jpg",
-        "assets/artworks/commons/Commons_57670807.jpg",
         "assets/artworks/commons/Commons_63257357.jpg",
-        "assets/artworks/commons/Commons_659317.jpg"
+        "assets/artworks/commons/Commons_659317.jpg",
+        "assets/artworks/commons/Commons_106020508.jpg",
+        "assets/artworks/commons/Commons_10695308.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4545,23 +4563,23 @@
     {
       "id": "P107",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-21T20:00:00+08:00",
+      "provisional_at": "2027-04-22T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
-        "Commons_106020508",
-        "Commons_10695308",
         "Commons_139272342",
         "Commons_26489604",
-        "Commons_74331531"
+        "Commons_74331531",
+        "Commons_95010857",
+        "Commons_93147488"
       ],
       "images": [
-        "assets/artworks/commons/Commons_106020508.jpg",
-        "assets/artworks/commons/Commons_10695308.jpg",
         "assets/artworks/commons/Commons_139272342.jpg",
         "assets/artworks/commons/Commons_26489604.jpg",
-        "assets/artworks/commons/Commons_74331531.jpg"
+        "assets/artworks/commons/Commons_74331531.jpg",
+        "assets/artworks/commons/Commons_95010857.jpg",
+        "assets/artworks/commons/Commons_93147488.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4575,23 +4593,23 @@
     {
       "id": "P108",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-22T20:00:00+08:00",
+      "provisional_at": "2027-04-23T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
-        "Commons_95010857",
-        "Commons_93147488",
         "Commons_21879104",
         "Commons_38220904",
-        "Commons_21878648"
+        "Commons_21878648",
+        "Commons_10370837",
+        "Commons_146077129"
       ],
       "images": [
-        "assets/artworks/commons/Commons_95010857.jpg",
-        "assets/artworks/commons/Commons_93147488.jpg",
         "assets/artworks/commons/Commons_21879104.jpg",
         "assets/artworks/commons/Commons_38220904.jpg",
-        "assets/artworks/commons/Commons_21878648.jpg"
+        "assets/artworks/commons/Commons_21878648.jpg",
+        "assets/artworks/commons/Commons_10370837.jpg",
+        "assets/artworks/commons/Commons_146077129.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4605,23 +4623,23 @@
     {
       "id": "P109",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-23T20:00:00+08:00",
+      "provisional_at": "2027-04-24T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
-        "Commons_10370837",
-        "Commons_146077129",
         "Commons_30297935",
-        "Commons_57670831",
-        "Commons_68160882"
+        "Commons_68160882",
+        "Commons_89422985",
+        "Commons_187821182",
+        "Commons_18924085"
       ],
       "images": [
-        "assets/artworks/commons/Commons_10370837.jpg",
-        "assets/artworks/commons/Commons_146077129.jpg",
         "assets/artworks/commons/Commons_30297935.jpg",
-        "assets/artworks/commons/Commons_57670831.jpg",
-        "assets/artworks/commons/Commons_68160882.jpg"
+        "assets/artworks/commons/Commons_68160882.jpg",
+        "assets/artworks/commons/Commons_89422985.jpg",
+        "assets/artworks/commons/Commons_187821182.jpg",
+        "assets/artworks/commons/Commons_18924085.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4635,23 +4653,23 @@
     {
       "id": "P110",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-24T20:00:00+08:00",
+      "provisional_at": "2027-04-25T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
-        "Commons_89422985",
-        "Commons_187821182",
-        "Commons_18924085",
         "Commons_21609502",
-        "Commons_79058554"
+        "Commons_79058554",
+        "Commons_80383528",
+        "Commons_17582207",
+        "Commons_144851197"
       ],
       "images": [
-        "assets/artworks/commons/Commons_89422985.jpg",
-        "assets/artworks/commons/Commons_187821182.jpg",
-        "assets/artworks/commons/Commons_18924085.jpg",
         "assets/artworks/commons/Commons_21609502.jpg",
-        "assets/artworks/commons/Commons_79058554.jpg"
+        "assets/artworks/commons/Commons_79058554.jpg",
+        "assets/artworks/commons/Commons_80383528.jpg",
+        "assets/artworks/commons/Commons_17582207.jpg",
+        "assets/artworks/commons/Commons_144851197.jpg"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4665,23 +4683,23 @@
     {
       "id": "P111",
       "theme": "河流与桥影",
-      "provisional_at": "2027-04-25T20:00:00+08:00",
+      "provisional_at": "2027-04-26T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
       "title_suggestion": "莫奈｜河流与桥影",
       "content": null,
       "asset_ids": [
-        "Commons_80383528",
-        "Commons_17582207",
-        "Commons_144851197",
         "Commons_144890991",
-        "Commons_22631508"
+        "Commons_22631508",
+        "Commons_29703820",
+        "Commons_79058340",
+        "Commons_79497375"
       ],
       "images": [
-        "assets/artworks/commons/Commons_80383528.jpg",
-        "assets/artworks/commons/Commons_17582207.jpg",
-        "assets/artworks/commons/Commons_144851197.jpg",
         "assets/artworks/commons/Commons_144890991.jpg",
-        "assets/artworks/commons/Commons_22631508.jpg"
+        "assets/artworks/commons/Commons_22631508.jpg",
+        "assets/artworks/commons/Commons_29703820.jpg",
+        "assets/artworks/commons/Commons_79058340.jpg",
+        "assets/artworks/commons/Commons_79497375.png"
       ],
       "needs": [
         "逐图核对作者、作品身份和来源",
@@ -4694,36 +4712,6 @@
     },
     {
       "id": "P112",
-      "theme": "河流与桥影",
-      "provisional_at": "2027-04-26T20:00:00+08:00",
-      "status": "blocked_review_not_uploaded",
-      "title_suggestion": "莫奈｜河流与桥影",
-      "content": null,
-      "asset_ids": [
-        "Commons_29703820",
-        "Commons_79058340",
-        "Commons_79497375",
-        "Commons_80549138",
-        "Commons_71975697"
-      ],
-      "images": [
-        "assets/artworks/commons/Commons_29703820.jpg",
-        "assets/artworks/commons/Commons_79058340.jpg",
-        "assets/artworks/commons/Commons_79497375.png",
-        "assets/artworks/commons/Commons_80549138.jpg",
-        "assets/artworks/commons/Commons_71975697.jpg"
-      ],
-      "needs": [
-        "逐图核对作者、作品身份和来源",
-        "与全部历史组核对馆藏编号、裁切及不同版本",
-        "人工确认五张主题与视觉风格一致",
-        "完成短文案并复核署名",
-        "确认未在平台手动上传",
-        "重新计算实际可提交日期"
-      ]
-    },
-    {
-      "id": "P113",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-04-27T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4753,7 +4741,7 @@
       ]
     },
     {
-      "id": "P114",
+      "id": "P113",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-04-28T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4783,7 +4771,7 @@
       ]
     },
     {
-      "id": "P115",
+      "id": "P114",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-04-29T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4813,7 +4801,7 @@
       ]
     },
     {
-      "id": "P116",
+      "id": "P115",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-04-30T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4843,7 +4831,7 @@
       ]
     },
     {
-      "id": "P117",
+      "id": "P116",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-01T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4873,7 +4861,7 @@
       ]
     },
     {
-      "id": "P118",
+      "id": "P117",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-02T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4903,7 +4891,7 @@
       ]
     },
     {
-      "id": "P119",
+      "id": "P118",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-03T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4933,7 +4921,7 @@
       ]
     },
     {
-      "id": "P120",
+      "id": "P119",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-04T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4963,7 +4951,7 @@
       ]
     },
     {
-      "id": "P121",
+      "id": "P120",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-05T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -4993,7 +4981,7 @@
       ]
     },
     {
-      "id": "P122",
+      "id": "P121",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-06T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -5023,7 +5011,7 @@
       ]
     },
     {
-      "id": "P123",
+      "id": "P122",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-07T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -5053,7 +5041,7 @@
       ]
     },
     {
-      "id": "P124",
+      "id": "P123",
       "theme": "睡莲与池塘",
       "provisional_at": "2027-05-08T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -5083,7 +5071,7 @@
       ]
     },
     {
-      "id": "P125",
+      "id": "P124",
       "theme": "雪景与冬日",
       "provisional_at": "2027-05-09T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -5113,7 +5101,7 @@
       ]
     },
     {
-      "id": "P126",
+      "id": "P125",
       "theme": "麦垛与田野",
       "provisional_at": "2027-05-10T20:00:00+08:00",
       "status": "blocked_review_not_uploaded",
@@ -5148,12 +5136,12 @@
     "Commons_1233201",
     "AIC_15812",
     "Commons_9100242",
-    "Commons_80406864",
-    "Commons_97107447",
     "Commons_134747376",
     "Commons_134747381",
     "Commons_22629132",
     "Commons_80362007",
+    "Commons_80549138",
+    "Commons_71975697",
     "Commons_45590231",
     "Commons_3405844",
     "Commons_75083784",
@@ -7726,7 +7714,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:1919_Monet_Water_Lily_Pond_Tel_Aviv_Museum_of_Art_anagoria.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P124",
+      "provisional_group": "P123",
       "publication_verified": false
     },
     {
@@ -7752,7 +7740,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:4297182381_32d920a6ea_o_w1851.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P080",
+      "provisional_group": "P079",
       "publication_verified": false
     },
     {
@@ -7987,7 +7975,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:BASSIN_AUX_NYMPH%C3%89AS_(1918-1919)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1882).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P122",
+      "provisional_group": "P121",
       "publication_verified": false
     },
     {
@@ -8015,7 +8003,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Bassin_aux_nymph%C3%A9as,_les_rosiers_(1913)_Claude_Monet_(1781).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P117",
+      "provisional_group": "P116",
       "publication_verified": false
     },
     {
@@ -8160,7 +8148,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Bras_de_Seine_pr%C3%A8s_de_Giverny_(1897)_Claude_Monet_-_Mus%C3%A9e_d%27Orsay_(W_1487).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P109",
+      "provisional_group": "P108",
       "publication_verified": false
     },
     {
@@ -8238,7 +8226,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:CLAUDE_MONET_1840_-_1926_NYMPH%C3%89AS_AVEC_REFLETS_DE_HAUTES_HERBES.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P118",
+      "provisional_group": "P117",
       "publication_verified": false
     },
     {
@@ -8525,7 +8513,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Agapanthus.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P077",
+      "provisional_group": "P076",
       "publication_verified": false
     },
     {
@@ -8726,7 +8714,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Bateaux_de_p%C3%AAche_-_Van_Vlissingen_Art_Foundation.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P108",
+      "provisional_group": "P107",
       "publication_verified": false
     },
     {
@@ -9343,7 +9331,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Fishing_Boats.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P108",
+      "provisional_group": "P107",
       "publication_verified": false
     },
     {
@@ -10287,7 +10275,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Palais_Contarini_(W_1767).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P074",
+      "provisional_group": "P073",
       "publication_verified": false
     },
     {
@@ -10300,7 +10288,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Palais_Dario_(W_1760).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P075",
+      "provisional_group": "P074",
       "publication_verified": false
     },
     {
@@ -10471,7 +10459,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_Pont_japonais_W1933_-_Mus%C3%A9e_Marmottan-Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P112",
+      "provisional_group": "P111",
       "publication_verified": false
     },
     {
@@ -10510,7 +10498,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_bassin_aux_nymph%C3%A9as_(W1898).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P122",
+      "provisional_group": "P121",
       "publication_verified": false
     },
     {
@@ -10612,9 +10600,9 @@
       "rights": "Public domain",
       "review_status": "candidate_ready",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_pont_japonais_(Japanese_Bridge)_-_L2016-18-1_-_Auckland_Art_Gallery.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
+      "upload_state": "无主库上传记录_主题不足五张待补组",
       "recorded_groups": [],
-      "provisional_group": "P112",
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -10666,7 +10654,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Leicester_Square.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P065",
+      "provisional_group": "P064",
       "publication_verified": false
     },
     {
@@ -10785,7 +10773,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Les_maisons_bleues_-_Marmottan.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P059",
+      "provisional_group": "P058",
       "publication_verified": false
     },
     {
@@ -10971,7 +10959,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Morning_on_the_Seine_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P063",
+      "provisional_group": "P062",
       "publication_verified": false
     },
     {
@@ -11083,7 +11071,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as,_reflets_de_saule_-_Kitakyushu.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P082",
+      "provisional_group": "P081",
       "publication_verified": false
     },
     {
@@ -11111,7 +11099,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as_(W_1679).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P115",
+      "provisional_group": "P114",
       "publication_verified": false
     },
     {
@@ -11124,7 +11112,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as_(W_1698).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P115",
+      "provisional_group": "P114",
       "publication_verified": false
     },
     {
@@ -11137,7 +11125,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as_-_Carnegie_Museum_of_Art,_Pittsburgh,_2019-12-11.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P113",
+      "provisional_group": "P112",
       "publication_verified": false
     },
     {
@@ -11150,7 +11138,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as_W1660_-_Mus%C3%A9e_Marmottan-Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P114",
+      "provisional_group": "P113",
       "publication_verified": false
     },
     {
@@ -11163,7 +11151,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Nymph%C3%A9as_W1852_-_Mus%C3%A9e_Marmottan-Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P123",
+      "provisional_group": "P122",
       "publication_verified": false
     },
     {
@@ -11215,7 +11203,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Palazzo_Dario_(W_1758).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P075",
+      "provisional_group": "P074",
       "publication_verified": false
     },
     {
@@ -11325,7 +11313,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Pond_with_Water_Lilies_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P115",
+      "provisional_group": "P114",
       "publication_verified": false
     },
     {
@@ -12247,7 +12235,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Bridge_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P112",
+      "provisional_group": "P111",
       "publication_verified": false
     },
     {
@@ -12260,7 +12248,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Footbridge.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P111",
+      "provisional_group": "P110",
       "publication_verified": false
     },
     {
@@ -12271,9 +12259,9 @@
       "rights": "Public domain",
       "review_status": "candidate_ready",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Footbridge_(Museum_of_Fine_Arts,_Houston).jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
+      "upload_state": "无主库上传记录_主题不足五张待补组",
       "recorded_groups": [],
-      "provisional_group": "P112",
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -12606,7 +12594,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Water_Lilies_-_Setting_Sun_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P083",
+      "provisional_group": "P082",
       "publication_verified": false
     },
     {
@@ -12777,7 +12765,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Val-Saint-Nicolas,_near_Dieppe_(Morning)_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P062",
+      "provisional_group": "P061",
       "publication_verified": false
     },
     {
@@ -12978,7 +12966,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P066",
+      "provisional_group": "P065",
       "publication_verified": false
     },
     {
@@ -13032,7 +13020,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_V%C3%A9theuil,_effet_du_matin_-_1901_(W1636).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P110",
+      "provisional_group": "P109",
       "publication_verified": false
     },
     {
@@ -13060,7 +13048,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water-Lilies_(Bridgestone_Museum).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P071",
+      "provisional_group": "P070",
       "publication_verified": false
     },
     {
@@ -13073,7 +13061,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies,_1917-1919.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P123",
+      "provisional_group": "P122",
       "publication_verified": false
     },
     {
@@ -13151,7 +13139,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_Google_Art_Project_(431238).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P124",
+      "provisional_group": "P123",
       "publication_verified": false
     },
     {
@@ -13216,7 +13204,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Waterlilies_-_Nympheas_(1908).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P117",
+      "provisional_group": "P116",
       "publication_verified": false
     },
     {
@@ -13255,7 +13243,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Waterloo_Bridge_in_London_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P066",
+      "provisional_group": "P065",
       "publication_verified": false
     },
     {
@@ -13582,7 +13570,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_044.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P079",
+      "provisional_group": "P078",
       "publication_verified": false
     },
     {
@@ -13595,7 +13583,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_045.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P116",
+      "provisional_group": "P115",
       "publication_verified": false
     },
     {
@@ -13753,7 +13741,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_Nympheas_1915_Musee_Marmottan_Paris.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P119",
+      "provisional_group": "P118",
       "publication_verified": false
     },
     {
@@ -13818,7 +13806,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_Saule_pleureur.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P081",
+      "provisional_group": "P080",
       "publication_verified": false
     },
     {
@@ -13922,7 +13910,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_Weeping_Willow.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P082",
+      "provisional_group": "P081",
       "publication_verified": false
     },
     {
@@ -14058,7 +14046,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_French_-_The_Japanese_Footbridge_and_the_Water_Lily_Pool,_Giverny_-_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P113",
+      "provisional_group": "P112",
       "publication_verified": false
     },
     {
@@ -14149,7 +14137,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Nymph%C3%A9as_(1905).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P115",
+      "provisional_group": "P114",
       "publication_verified": false
     },
     {
@@ -14309,7 +14297,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Water-Lily_Pond_and_Weeping_Willow.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P080",
+      "provisional_group": "P079",
       "publication_verified": false
     },
     {
@@ -14361,7 +14349,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Weeping_Willow.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P081",
+      "provisional_group": "P080",
       "publication_verified": false
     },
     {
@@ -14525,7 +14513,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_le_bassin_aux_nympheas).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P123",
+      "provisional_group": "P122",
       "publication_verified": false
     },
     {
@@ -14564,7 +14552,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_monet_route_a_louveciennes_neige_fondante_soleil_couchant.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P125",
+      "provisional_group": "P124",
       "publication_verified": false
     },
     {
@@ -14707,7 +14695,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Coin_du_bassin_aux_nymph%C3%A9as_(1918-1919)_Claude_Monet_(W_1881).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P122",
+      "provisional_group": "P121",
       "publication_verified": false
     },
     {
@@ -15027,11 +15015,13 @@
       "file": "assets/artworks/commons/Commons_57670827.jpg",
       "sha256": "b0c3688dc9b88402efc0cd44491bbc748cc249e5df7364892dceb0a4a80e50e5",
       "rights": "CC0",
-      "review_status": "candidate_ready",
+      "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Floes_MET_DT2158.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
-      "recorded_groups": [],
-      "provisional_group": "P057",
+      "upload_state": "提交处理中_禁止重传",
+      "recorded_groups": [
+        57
+      ],
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -15044,7 +15034,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Bridge_by_Claude_Monet,_Mus%C3%A9e_Marmottan_Monet_5079.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P111",
+      "provisional_group": "P110",
       "publication_verified": false
     },
     {
@@ -15111,7 +15101,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:L%27Entr%C3%A9e_de_la_Grande_Rue_%C3%A0_Argenteuil,_l%27hiver,_par_Claude_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P125",
+      "provisional_group": "P124",
       "publication_verified": false
     },
     {
@@ -15137,7 +15127,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:LE_BASSIN_AUX_NYMPH%C3%89AS_-_Claude_Monet_(c.1917-20,_Sotheby%27s).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P124",
+      "provisional_group": "P123",
       "publication_verified": false
     },
     {
@@ -15295,7 +15285,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:La_route_de_V%C3%A9theuil,_effet_de_neige_by_Claude_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P125",
+      "provisional_group": "P124",
       "publication_verified": false
     },
     {
@@ -15321,7 +15311,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as,_harmonie_rose_-_Claude_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P113",
+      "provisional_group": "P112",
       "publication_verified": false
     },
     {
@@ -15334,7 +15324,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as_(1917-1919)_Claude_Monet_(W_1900).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P121",
+      "provisional_group": "P120",
       "publication_verified": false
     },
     {
@@ -15347,7 +15337,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as_(1919)_Claude_Monet_(W_1893-2).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P124",
+      "provisional_group": "P123",
       "publication_verified": false
     },
     {
@@ -15438,7 +15428,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pont_japonais_(1918-1924)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1923).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P111",
+      "provisional_group": "P110",
       "publication_verified": false
     },
     {
@@ -15529,7 +15519,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Les_Nymph%C3%A9as_%C3%A0_Giverny,_par_Claude_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P120",
+      "provisional_group": "P119",
       "publication_verified": false
     },
     {
@@ -15568,7 +15558,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Les_meules_%C3%A0_Giverny_(1885)_Claude_Monet_(W_993).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P126",
+      "provisional_group": "P125",
       "publication_verified": false
     },
     {
@@ -15620,7 +15610,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Lille_PdBA_monet_vetheuil_matin.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P110",
+      "provisional_group": "P109",
       "publication_verified": false
     },
     {
@@ -15659,7 +15649,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Los_nen%C3%BAfares_(Monet).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P079",
+      "provisional_group": "P078",
       "publication_verified": false
     },
     {
@@ -15685,7 +15675,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:MAMC_Saint-%C3%89tienne,_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P071",
+      "provisional_group": "P070",
       "publication_verified": false
     },
     {
@@ -15741,7 +15731,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-08_Monet_Der-Garten-von-Vetheuil_1.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P107",
+      "provisional_group": "P106",
       "publication_verified": false
     },
     {
@@ -15847,7 +15837,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-19_Monet_Ortseingang-von-Giverny-im-Winter_1.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P125",
+      "provisional_group": "P124",
       "publication_verified": false
     },
     {
@@ -15916,7 +15906,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-29_Monet_Schlittschuhlaeufer-in-Giverny_1.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P063",
+      "provisional_group": "P062",
       "publication_verified": false
     },
     {
@@ -16089,7 +16079,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Blick_auf_V%C3%A9theuil_-_1881.jpeg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P107",
+      "provisional_group": "P106",
       "publication_verified": false
     },
     {
@@ -16290,7 +16280,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Grainstacks,_White_Frost_Effect_(1889)_Google_Art_Project.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P126",
+      "provisional_group": "P125",
       "publication_verified": false
     },
     {
@@ -16435,7 +16425,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Matin%C3%A9e_sur_la_Seine_-_Acquavella_Galleries.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P110",
+      "provisional_group": "P109",
       "publication_verified": false
     },
     {
@@ -16476,7 +16466,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Nen%C3%BAfares.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P114",
+      "provisional_group": "P113",
       "publication_verified": false
     },
     {
@@ -16714,7 +16704,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Water_Lilies,_ca._1914%E2%80%931917.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P117",
+      "provisional_group": "P116",
       "publication_verified": false
     },
     {
@@ -16753,7 +16743,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wei%C3%9Fe_und_gelbe_Seerosen.jpeg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P120",
+      "provisional_group": "P119",
       "publication_verified": false
     },
     {
@@ -16961,7 +16951,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1393.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P060",
+      "provisional_group": "P059",
       "publication_verified": false
     },
     {
@@ -17013,7 +17003,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1506.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P113",
+      "provisional_group": "P112",
       "publication_verified": false
     },
     {
@@ -17052,7 +17042,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1514.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P064",
+      "provisional_group": "P063",
       "publication_verified": false
     },
     {
@@ -17156,7 +17146,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1658.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P067",
+      "provisional_group": "P066",
       "publication_verified": false
     },
     {
@@ -17169,7 +17159,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1667.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P114",
+      "provisional_group": "P113",
       "publication_verified": false
     },
     {
@@ -17182,7 +17172,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1669.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P068",
+      "provisional_group": "P067",
       "publication_verified": false
     },
     {
@@ -17260,7 +17250,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1700.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P072",
+      "provisional_group": "P071",
       "publication_verified": false
     },
     {
@@ -17273,7 +17263,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1704.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P072",
+      "provisional_group": "P071",
       "publication_verified": false
     },
     {
@@ -17325,7 +17315,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1717.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P073",
+      "provisional_group": "P072",
       "publication_verified": false
     },
     {
@@ -17338,7 +17328,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1720.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P073",
+      "provisional_group": "P072",
       "publication_verified": false
     },
     {
@@ -17442,7 +17432,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1802.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P120",
+      "provisional_group": "P119",
       "publication_verified": false
     },
     {
@@ -17585,7 +17575,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_Wildenstein_1996,_1926.png",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P112",
+      "provisional_group": "P111",
       "publication_verified": false
     },
     {
@@ -18378,7 +18368,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Marmottan_Nymph%C3%A9as_(cropped).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P121",
+      "provisional_group": "P120",
       "publication_verified": false
     },
     {
@@ -18391,7 +18381,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Ninfee_(Colonia).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P118",
+      "provisional_group": "P117",
       "publication_verified": false
     },
     {
@@ -18512,7 +18502,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_Snow_at_Argenteuil.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P125",
+      "provisional_group": "P124",
       "publication_verified": false
     },
     {
@@ -18683,7 +18673,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_grainstacks-at-giverny-morning-effect_W1214.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P126",
+      "provisional_group": "P125",
       "publication_verified": false
     },
     {
@@ -18696,7 +18686,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_grainstacks-at-giverny-sunset_W1213.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P126",
+      "provisional_group": "P125",
       "publication_verified": false
     },
     {
@@ -19257,7 +19247,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1502.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P061",
+      "provisional_group": "P060",
       "publication_verified": false
     },
     {
@@ -19296,7 +19286,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1524.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P064",
+      "provisional_group": "P063",
       "publication_verified": false
     },
     {
@@ -19335,7 +19325,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1574.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P065",
+      "provisional_group": "P064",
       "publication_verified": false
     },
     {
@@ -19387,7 +19377,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1656.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P067",
+      "provisional_group": "P066",
       "publication_verified": false
     },
     {
@@ -19413,7 +19403,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1668.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P068",
+      "provisional_group": "P067",
       "publication_verified": false
     },
     {
@@ -19452,7 +19442,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1675.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P069",
+      "provisional_group": "P068",
       "publication_verified": false
     },
     {
@@ -19465,7 +19455,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1678.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P069",
+      "provisional_group": "P068",
       "publication_verified": false
     },
     {
@@ -19478,7 +19468,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1685.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P070",
+      "provisional_group": "P069",
       "publication_verified": false
     },
     {
@@ -19504,7 +19494,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1687.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P070",
+      "provisional_group": "P069",
       "publication_verified": false
     },
     {
@@ -19556,7 +19546,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1707.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P116",
+      "provisional_group": "P115",
       "publication_verified": false
     },
     {
@@ -19569,7 +19559,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1708.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P116",
+      "provisional_group": "P115",
       "publication_verified": false
     },
     {
@@ -19660,7 +19650,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1734.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P074",
+      "provisional_group": "P073",
       "publication_verified": false
     },
     {
@@ -19673,7 +19663,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1784.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P077",
+      "provisional_group": "P076",
       "publication_verified": false
     },
     {
@@ -19699,7 +19689,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1792.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P078",
+      "provisional_group": "P077",
       "publication_verified": false
     },
     {
@@ -19738,7 +19728,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1809.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P078",
+      "provisional_group": "P077",
       "publication_verified": false
     },
     {
@@ -19751,7 +19741,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1810.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P076",
+      "provisional_group": "P075",
       "publication_verified": false
     },
     {
@@ -19764,7 +19754,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1814.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P076",
+      "provisional_group": "P075",
       "publication_verified": false
     },
     {
@@ -19855,7 +19845,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1883.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P120",
+      "provisional_group": "P119",
       "publication_verified": false
     },
     {
@@ -19918,9 +19908,9 @@
       "rights": "Public domain",
       "review_status": "candidate_ready",
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1922.jpg",
-      "upload_state": "无主库上传记录_主题不足五张待补组",
+      "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": null,
+      "provisional_group": "P083",
       "publication_verified": false
     },
     {
@@ -19946,7 +19936,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet_w1939.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P083",
+      "provisional_group": "P082",
       "publication_verified": false
     },
     {
@@ -20496,7 +20486,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Haystack_at_Giverny.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P126",
+      "provisional_group": "P125",
       "publication_verified": false
     },
     {
@@ -20779,7 +20769,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-Nymph%C3%A9as-Le-Havre.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P114",
+      "provisional_group": "P113",
       "publication_verified": false
     },
     {
@@ -20857,7 +20847,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-Water-lilies-Chichu-museum.tif",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P119",
+      "provisional_group": "P118",
       "publication_verified": false
     },
     {
@@ -20870,7 +20860,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-Water-lilies-Reflections-Chichu-museum.tif",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P121",
+      "provisional_group": "P120",
       "publication_verified": false
     },
     {
@@ -20883,7 +20873,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-Water-lilies-cluster-of-grass-Chichu-museum.tif",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P118",
+      "provisional_group": "P117",
       "publication_verified": false
     },
     {
@@ -20896,7 +20886,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-Water-lily-pond-Chichu-museum-2.tif",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P123",
+      "provisional_group": "P122",
       "publication_verified": false
     },
     {
@@ -21000,7 +20990,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Monet-seine-rouen.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P109",
+      "provisional_group": "P108",
       "publication_verified": false
     },
     {
@@ -21035,11 +21025,13 @@
       "file": "assets/artworks/commons/Commons_57670831.jpg",
       "sha256": "86913900cbb85500302a8cdc5263942479cee2e95bc6e64d8f95b579720afa3e",
       "rights": "CC0",
-      "review_status": "candidate_ready",
+      "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Morning_on_the_Seine_near_Giverny_MET_DT1903.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
-      "recorded_groups": [],
-      "provisional_group": "P109",
+      "upload_state": "提交处理中_禁止重传",
+      "recorded_groups": [
+        57
+      ],
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -21067,7 +21059,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nympheas_71293_3.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P118",
+      "provisional_group": "P117",
       "publication_verified": false
     },
     {
@@ -21080,7 +21072,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1903)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1661).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P114",
+      "provisional_group": "P113",
       "publication_verified": false
     },
     {
@@ -21106,7 +21098,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1908)_Claude_Monet_(W_1728).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P116",
+      "provisional_group": "P115",
       "publication_verified": false
     },
     {
@@ -21119,7 +21111,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1908)_Claude_Monet_(W_1735).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P116",
+      "provisional_group": "P115",
       "publication_verified": false
     },
     {
@@ -21132,7 +21124,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1914-1917)_Claude_Monet_(W_1798).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P117",
+      "provisional_group": "P116",
       "publication_verified": false
     },
     {
@@ -21145,7 +21137,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1914-1917)_Claude_Monet_(W_1799).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P118",
+      "provisional_group": "P117",
       "publication_verified": false
     },
     {
@@ -21158,7 +21150,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1914-1917)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1791).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P119",
+      "provisional_group": "P118",
       "publication_verified": false
     },
     {
@@ -21171,7 +21163,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as,_reflets_de_saule_(1916-1919)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1862).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P121",
+      "provisional_group": "P120",
       "publication_verified": false
     },
     {
@@ -21184,7 +21176,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_(1916-1919)_Claude_Monet_-_Mus%C3%A9e_Marmottan_Monet_(W_1850).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P121",
+      "provisional_group": "P120",
       "publication_verified": false
     },
     {
@@ -21236,7 +21228,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Nymph%C3%A9as_reflets_de_saule_1916-19.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P117",
+      "provisional_group": "P116",
       "publication_verified": false
     },
     {
@@ -22080,11 +22072,13 @@
       "file": "assets/artworks/commons/Commons_57670807.jpg",
       "sha256": "dc4446c9c8b34a3e3c794c53a7bf37ca46c1c2c0ae844d62c4eea7d16421387b",
       "rights": "CC0",
-      "review_status": "candidate_ready",
+      "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Seine_at_V%C3%A9theuil_MET_DT1886.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
-      "recorded_groups": [],
-      "provisional_group": "P106",
+      "upload_state": "提交处理中_禁止重传",
+      "recorded_groups": [
+        57
+      ],
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -22264,11 +22258,13 @@
       "file": "assets/artworks/commons/Commons_57670806.jpg",
       "sha256": "a13cf8b16d9159212762853e29f4a342bbe97b32b6eaef40716c9b8bad6e87b8",
       "rights": "CC0",
-      "review_status": "candidate_ready",
+      "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%A9theuil_in_Summer_MET_DT1898.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
-      "recorded_groups": [],
-      "provisional_group": "P106",
+      "upload_state": "提交处理中_禁止重传",
+      "recorded_groups": [
+        57
+      ],
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -22294,7 +22290,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:WLA_lacma_Monet_Nympheas.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P113",
+      "provisional_group": "P112",
       "publication_verified": false
     },
     {
@@ -22333,7 +22329,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_(1914-1917)_Claude_Monet_-_Asahi_Group_Sanso_Museum_(W_1793).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P119",
+      "provisional_group": "P118",
       "publication_verified": false
     },
     {
@@ -22374,7 +22370,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_and_Agapanthus_by_Claude_Monet,_Mus%C3%A9e_Marmottan_Monet.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P119",
+      "provisional_group": "P118",
       "publication_verified": false
     },
     {
@@ -22387,7 +22383,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water-Lily_Pond_Monet.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P122",
+      "provisional_group": "P121",
       "publication_verified": false
     },
     {
@@ -22400,7 +22396,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies,_Reflections_of_Weeping_Willows_by_Claude_Monet,_c._1916-19.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P123",
+      "provisional_group": "P122",
       "publication_verified": false
     },
     {
@@ -22426,7 +22422,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_by_Claude_Monet,_Fondation_Beyeler_03.2.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P122",
+      "provisional_group": "P121",
       "publication_verified": false
     },
     {
@@ -22439,7 +22435,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_by_Claude_Monet,_Mus%C3%A9e_Marmottan_Monet_5119.JPG",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P124",
+      "provisional_group": "P123",
       "publication_verified": false
     },
     {
@@ -22452,7 +22448,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_Lilies_by_Monet_(Yamagata_Museum_of_Art).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P115",
+      "provisional_group": "P114",
       "publication_verified": false
     },
     {
@@ -22554,9 +22550,9 @@
       "rights": "Public domain",
       "review_status": "candidate_ready",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weeping_Willow_by_Claude_Monet,_Mus%C3%A9e_Marmottan_Monet_5107.JPG",
-      "upload_state": "无主库上传记录_主题不足五张待补组",
+      "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": null,
+      "provisional_group": "P083",
       "publication_verified": false
     },
     {
@@ -22608,7 +22604,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_Vernon,_soleil_(1894)_Claude_Monet_(W_1387).jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P058",
+      "provisional_group": "P057",
       "publication_verified": false
     },
     {
@@ -22630,11 +22626,13 @@
       "file": "assets/artworks/commons/Commons_57670822.jpg",
       "sha256": "08f904a553d2d692c1a4de02d40dd6600bd67020eba7632c02c455a7a42526bc",
       "rights": "CC0",
-      "review_status": "candidate_ready",
+      "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Orties_near_Vernon_MET_DT302452.jpg",
-      "upload_state": "无主库上传记录_预分组待复核",
-      "recorded_groups": [],
-      "provisional_group": "P062",
+      "upload_state": "提交处理中_禁止重传",
+      "recorded_groups": [
+        57
+      ],
+      "provisional_group": null,
       "publication_verified": false
     },
     {
@@ -22647,7 +22645,7 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%83%BB%E3%83%A2%E3%83%8D%EF%BC%88Claude_Monet%EF%BC%89%E3%80%8A%E7%9D%A1%E8%93%AE%EF%BC%88Water_Lilies%EF%BC%89%E3%80%8B1916%EF%BC%88%E5%A4%A7%E6%AD%A35%EF%BC%89%E5%B9%B4%E3%80%81%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8%EF%BC%88%E6%9D%BE%E6%96%B9%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%EF%BC%89%E3%80%81%E6%9D%B1%E4%BA%AC.jpg",
       "upload_state": "无主库上传记录_预分组待复核",
       "recorded_groups": [],
-      "provisional_group": "P120",
+      "provisional_group": "P119",
       "publication_verified": false
     },
     {
@@ -24693,7 +24691,18 @@
       {
         "title": "莫奈的肖像｜近处的日常",
         "schedule_at": "2026-12-29T20:00:00+08:00",
-        "status": "scheduled_success"
+        "status": "scheduled_success",
+        "actual_published_at": "2026-12-29T20:00:00+08:00",
+        "publication_verified_at": "2026-12-30T09:14:33+08:00",
+        "publication_evidence": "创作服务平台已发布筛选显示相同唯一标题及实际北京时间；公开笔记详情可见相同标题。",
+        "image_visual_match_order": [
+          "Commons_748732",
+          "Commons_76621738",
+          "Commons_80549155",
+          "Commons_2327007",
+          "Commons_29675116"
+        ],
+        "image_visual_match_evidence": "12月29日晚实际公开笔记详情从1/5至5/5逐张查看，按实际图序与30张历史候选原图视觉比对；源文件SHA-256核对目录一致。平台展示有缩放/水印，非字节级相等证明。尚未完成正式组和目录原子关联，全部30图保持排除。"
       },
       {
         "title": "莫奈的城市｜雾与蒸汽",
