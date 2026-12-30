@@ -1486,10 +1486,13 @@
         "assets/artworks/commons/Commons_57670822.jpg"
       ],
       "schedule_at": "2027-01-05T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "五张素材完成逐件复核；云端创作服务平台核实12月30日至1月4日已有定时，1月5日20:00为下一未占用槽位。仅为提交前预留，尚未上传或提交。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台显示发布成功；笔记管理独立核对同一标题，审核中、定时发布2027-01-05 20:00（GMT+8:00 北京时间）。未实际发布。",
       "submission_attempt": {
-        "planned_schedule_at": "2027-01-05T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-05T20:00:00+08:00",
+        "finished_at": "2026-12-30T09:19:34+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "创作服务平台明确发布成功，全部笔记80→81；笔记管理新增唯一对应标题、2027-01-05 20:00北京时间、审核中。上传五张原图及预览顺序与五个实际话题均核对通过。原12月30日至1月4日六个定时未改。"
       }
     }
   ],

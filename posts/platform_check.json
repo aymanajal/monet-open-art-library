@@ -1,9 +1,9 @@
 {
   "checked_on": "2026-12-30",
-  "checked_at": "2026-12-30T09:14:33+08:00",
+  "checked_at": "2026-12-30T09:19:34+08:00",
   "timezone": "Asia/Shanghai",
-  "evidence": "创作服务平台全部80条，12月30日至1月4日每日20:00六条定时存在；1月5日20:00空档已核对。12月29日肖像篇已发布筛选确认实际20:00；公开详情五图视觉对应已记录，正式关联待完成，30张排除保持。第57组仅提交前预留，未上传。",
-  "new_uploads_this_run": 0,
+  "evidence": "创作页明确发布成功，笔记管理总数80→81；新增第57组1月5日20:00定时成功、审核中。原12月30日至1月4日六个定时仍存在，形成连续7日20:00。已发布筛选确认12月29日未关联肖像篇20:00实发；公开详情五图依序与原hold视觉对应，证据记录但正式关联未完成，30图排除保持。",
+  "new_uploads_this_run": 1,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
@@ -16,7 +16,8 @@
   "scheduled_groups_verified": [
     54,
     55,
-    56
+    56,
+    57
   ],
   "platform_status": "verified"
 }

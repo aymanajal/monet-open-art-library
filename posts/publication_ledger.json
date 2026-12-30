@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-30T09:14:33+08:00",
+  "as_of": "2026-12-30T09:19:34+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,10 +23,10 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-30",
-    "checked_at": "2026-12-30T09:14:33+08:00",
+    "checked_at": "2026-12-30T09:19:34+08:00",
     "timezone": "Asia/Shanghai",
-    "evidence": "创作服务平台全部80条，12月30日至1月4日每日20:00六条定时存在；1月5日20:00空档已核对。12月29日肖像篇已发布筛选确认实际20:00；公开详情五图视觉对应已记录，正式关联待完成，30张排除保持。第57组仅提交前预留，未上传。",
-    "new_uploads_this_run": 0,
+    "evidence": "创作页明确发布成功，笔记管理总数80→81；新增第57组1月5日20:00定时成功、审核中。原12月30日至1月4日六个定时仍存在，形成连续7日20:00。已发布筛选确认12月29日未关联肖像篇20:00实发；公开详情五图依序与原hold视觉对应，证据记录但正式关联未完成，30图排除保持。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [],
     "publication_verified_unlinked": [
@@ -39,21 +39,22 @@
     "scheduled_groups_verified": [
       54,
       55,
-      56
+      56,
+      57
     ],
     "platform_status": "verified"
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 56,
+    "recorded_submitted_groups": 57,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 3,
-    "asset_files_with_submission_record": 280,
-    "asset_files_without_submission_record": 1176,
+    "future_submitted_groups": 4,
+    "asset_files_with_submission_record": 285,
+    "asset_files_without_submission_record": 1171,
     "possible_history_hold_images": 30,
     "provisional_full_groups": 125,
     "provisional_group_images": 625,
@@ -1359,8 +1360,8 @@
       "group": 57,
       "title": "莫奈为何嫌塞纳河解冻太快？",
       "schedule_at": "2027-01-05T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_57670827",
@@ -1376,7 +1377,7 @@
         "assets/artworks/commons/Commons_57670831.jpg",
         "assets/artworks/commons/Commons_57670822.jpg"
       ],
-      "verification": "五张素材完成逐件复核；云端创作服务平台核实12月30日至1月4日已有定时，1月5日20:00为下一未占用槽位。仅为提交前预留，尚未上传或提交。"
+      "verification": "创作服务平台显示发布成功；笔记管理独立核对同一标题，审核中、定时发布2027-01-05 20:00（GMT+8:00 北京时间）。未实际发布。"
     }
   ],
   "provisional_batches": [
@@ -15017,7 +15018,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Floes_MET_DT2158.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         57
       ],
@@ -21027,7 +21028,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Morning_on_the_Seine_near_Giverny_MET_DT1903.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         57
       ],
@@ -22074,7 +22075,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Seine_at_V%C3%A9theuil_MET_DT1886.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         57
       ],
@@ -22260,7 +22261,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%A9theuil_in_Summer_MET_DT1898.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         57
       ],
@@ -22628,7 +22629,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Orties_near_Vernon_MET_DT302452.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         57
       ],
