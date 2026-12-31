@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2026-12-31T09:12:13+08:00",
+  "as_of": "2026-12-31T09:15:53+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,10 +23,10 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2026-12-31",
-    "checked_at": "2026-12-31T09:12:13+08:00",
+    "checked_at": "2026-12-31T09:15:53+08:00",
     "timezone": "Asia/Shanghai",
-    "evidence": "核对12月31日至1月9日，12月31日至1月5日连续六篇定时，1月6日至9日未见占位。已发布筛选核实12月30日城市篇20:00实发，保留30图排除；第58组仅预留。",
-    "new_uploads_this_run": 0,
+    "evidence": "创作页提示发布成功，笔记管理总数81→82，新增第58组定时1月6日20:00、审核中。原12月31日至1月5日六个定时仍在，连续七日。已发布筛选确认12月30日城市篇20:00实发，五图视觉比对已记录，正式关联仍待完成，30图继续排除。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [],
     "publication_verified_unlinked": [
@@ -40,21 +40,22 @@
       54,
       55,
       56,
-      57
+      57,
+      58
     ],
     "platform_status": "verified"
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 57,
+    "recorded_submitted_groups": 58,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 4,
-    "asset_files_with_submission_record": 285,
-    "asset_files_without_submission_record": 1171,
+    "future_submitted_groups": 5,
+    "asset_files_with_submission_record": 290,
+    "asset_files_without_submission_record": 1166,
     "possible_history_hold_images": 30,
     "provisional_full_groups": 125,
     "provisional_group_images": 625,
@@ -1383,8 +1384,8 @@
       "group": 58,
       "title": "莫奈的构图｜天空去哪儿了？",
       "schedule_at": "2027-01-06T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_57673308",
@@ -1400,7 +1401,7 @@
         "assets/artworks/commons/Commons_57670833.jpg",
         "assets/artworks/commons/Commons_57673346.jpg"
       ],
-      "verification": "已复核五图并预留，尚未上传，请勿重复投稿。"
+      "verification": "创作服务平台明确发布成功，笔记管理核对同名唯一笔记，审核中、定时发布2027-01-06 20:00（GMT+8:00 北京时间）；未实发。"
     }
   ],
   "provisional_batches": [
@@ -8271,7 +8272,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Cabin_of_the_Customs_Watch_MET_DT1905.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         58
       ],
@@ -21366,7 +21367,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Poppy_Fields_near_Argenteuil_MET_DT1034.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         58
       ],
@@ -21459,7 +21460,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rapids_on_the_Petite_Creuse_at_Fresselines_MET_DT226477.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         58
       ],
@@ -22021,7 +22022,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Path_through_the_Irises,_1917_-_Claude_Monet,_MET_DT1890.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         58
       ],
@@ -22328,7 +22329,7 @@
       "rights": "CC0",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         58
       ],

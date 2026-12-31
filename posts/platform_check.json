@@ -1,9 +1,9 @@
 {
   "checked_on": "2026-12-31",
-  "checked_at": "2026-12-31T09:12:13+08:00",
+  "checked_at": "2026-12-31T09:15:53+08:00",
   "timezone": "Asia/Shanghai",
-  "evidence": "核对12月31日至1月9日，12月31日至1月5日连续六篇定时，1月6日至9日未见占位。已发布筛选核实12月30日城市篇20:00实发，保留30图排除；第58组仅预留。",
-  "new_uploads_this_run": 0,
+  "evidence": "创作页提示发布成功，笔记管理总数81→82，新增第58组定时1月6日20:00、审核中。原12月31日至1月5日六个定时仍在，连续七日。已发布筛选确认12月30日城市篇20:00实发，五图视觉比对已记录，正式关联仍待完成，30图继续排除。",
+  "new_uploads_this_run": 1,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
@@ -17,7 +17,8 @@
     54,
     55,
     56,
-    57
+    57,
+    58
   ],
   "platform_status": "verified"
 }
