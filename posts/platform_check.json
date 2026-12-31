@@ -1,16 +1,16 @@
 {
-  "checked_on": "2026-12-30",
-  "checked_at": "2026-12-30T09:19:34+08:00",
+  "checked_on": "2026-12-31",
+  "checked_at": "2026-12-31T09:12:13+08:00",
   "timezone": "Asia/Shanghai",
-  "evidence": "创作页明确发布成功，笔记管理总数80→81；新增第57组1月5日20:00定时成功、审核中。原12月30日至1月4日六个定时仍存在，形成连续7日20:00。已发布筛选确认12月29日未关联肖像篇20:00实发；公开详情五图依序与原hold视觉对应，证据记录但正式关联未完成，30图排除保持。",
-  "new_uploads_this_run": 1,
+  "evidence": "核对12月31日至1月9日，12月31日至1月5日连续六篇定时，1月6日至9日未见占位。已发布筛选核实12月30日城市篇20:00实发，保留30图排除；第58组仅预留。",
+  "new_uploads_this_run": 0,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
     {
-      "title": "莫奈的肖像｜近处的日常",
-      "actual_published_at": "2026-12-29T20:00:00+08:00",
-      "publication_verified_at": "2026-12-30T09:14:33+08:00"
+      "title": "莫奈的城市｜雾与蒸汽",
+      "actual_published_at": "2026-12-30T20:00:00+08:00",
+      "publication_verified_at": "2026-12-31T09:12:13+08:00"
     }
   ],
   "scheduled_groups_verified": [

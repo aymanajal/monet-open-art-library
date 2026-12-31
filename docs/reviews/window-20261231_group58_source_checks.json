@@ -1,0 +1,234 @@
+{
+  "run_id": "window-20261231",
+  "historical_file_count": 315,
+  "possible_history_asset_ids": [
+    "AIC_113090",
+    "AIC_113093",
+    "Commons_10370865",
+    "Commons_117630285",
+    "Commons_11899987",
+    "Commons_129881145",
+    "Commons_144943477",
+    "Commons_189209464",
+    "Commons_199281661",
+    "Commons_21857417",
+    "Commons_2327007",
+    "Commons_2327225",
+    "Commons_2327252",
+    "Commons_25702346",
+    "Commons_25702387",
+    "Commons_25702488",
+    "Commons_27612622",
+    "Commons_29675116",
+    "Commons_48959761",
+    "Commons_49215132",
+    "Commons_56716992",
+    "Commons_63434793",
+    "Commons_65211425",
+    "Commons_7175403",
+    "Commons_748732",
+    "Commons_76621738",
+    "Commons_80070642",
+    "Commons_80549155",
+    "Commons_89347418",
+    "Commons_94101769"
+  ],
+  "images": [
+    {
+      "id": "Commons_57673308",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Poppy_Fields_near_Argenteuil_MET_DT1034.jpg",
+      "source_revision_id": 1319565050,
+      "source_revision_timestamp": "2026-12-18T04:16:49Z",
+      "source_title": "Poppy Fields near Argenteuil",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "2001.202.5",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Poppy Fields near Argenteuil"
+      },
+      "inventory_numbers": [
+        "2001.202.5"
+      ],
+      "wikidata_ids": [
+        "Q19912538"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_12115716",
+          "distance": 10
+        },
+        {
+          "id": "Commons_87254454",
+          "distance": 18
+        },
+        {
+          "id": "Commons_151599936",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/438004",
+      "reviewed_date": "1875",
+      "identity_check": "大都会艺术博物馆 2001.202.5，Poppy Fields near Argenteuil，1875。花田左侧高树、右侧深色人影；与第20组Commons_12115716的树形、白衣人位置、云层均不同，也不是奥赛1873年版本。",
+      "rights_evidence": "Commons精确文件由Met开放图像批次导入，源字段对应具体馆藏页，permission={{Cc-zero}}。逐件比对馆方标题、年代、藏品号与画面；仅使用已归档的Commons CC0图像，不从馆方网页下载。"
+    },
+    {
+      "id": "Commons_57670808",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cabin_of_the_Customs_Watch_MET_DT1905.jpg",
+      "source_revision_id": 1307575265,
+      "source_revision_timestamp": "2026-11-27T19:24:35Z",
+      "source_title": "Cabin of the Customs Watch",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "1984.341",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Cabin of the Customs Watch"
+      },
+      "inventory_numbers": [
+        "1984.341"
+      ],
+      "wikidata_ids": [
+        "Q19914259"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_87254454",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16544",
+          "distance": 22
+        },
+        {
+          "id": "Commons_17577672",
+          "distance": 22
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437113",
+      "reviewed_date": "1882",
+      "identity_check": "大都会艺术博物馆 1984.341，Cabin of the Customs Watch，1882。海岸凹口、红顶海关小屋和帆船；不同于第4组AIC_16542的近景房屋与海面构图。",
+      "rights_evidence": "Commons精确文件由Met开放图像批次导入，源字段对应具体馆藏页，permission={{Cc-zero}}。逐件比对馆方标题、年代、藏品号与画面；仅使用已归档的Commons CC0图像，不从馆方网页下载。"
+    },
+    {
+      "id": "Commons_8947755",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WLA_metmuseum_Camille_Monet_on_a_Garden_Bench_by_Claude_Monet.jpg",
+      "source_revision_id": 1257328233,
+      "source_revision_timestamp": "2026-08-06T09:12:43Z",
+      "source_title": "Camille Monet (1847–1879) on a Garden Bench \" \"",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "",
+        "institution": "",
+        "artist": "",
+        "title": ""
+      },
+      "inventory_numbers": [
+        "2002.62.1",
+        "A4184"
+      ],
+      "wikidata_ids": [
+        "Q13451237"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_12777205",
+          "distance": 18
+        },
+        {
+          "id": "AIC_111318",
+          "distance": 20
+        },
+        {
+          "id": "AIC_16579",
+          "distance": 22
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/438003",
+      "reviewed_date": "1873",
+      "identity_check": "大都会艺术博物馆 2002.62.1，Camille Monet (1847–1879) on a Garden Bench，1873。卡米耶坐在花园长椅上，背后有戴高帽的男子，左后方为撑伞人物。与历史卡米耶及12月29日肖像篇均不同。",
+      "rights_evidence": "Commons精确WLA文件说明列明Met、藏品号和作者，permission={{cc-zero}}。逐件比对馆方标题、年代、藏品号与画面；仅使用已归档的Commons CC0图像，不从馆方网页下载。"
+    },
+    {
+      "id": "Commons_57670833",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rapids_on_the_Petite_Creuse_at_Fresselines_MET_DT226477.jpg",
+      "source_revision_id": 1194239893,
+      "source_revision_timestamp": "2026-04-09T05:42:43Z",
+      "source_title": "Rapids on the Petite Creuse at Fresselines",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "67.187.88",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "Rapids on the Petite Creuse at Fresselines"
+      },
+      "inventory_numbers": [
+        "67.187.88"
+      ],
+      "wikidata_ids": [
+        "Q19912124"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_19523020",
+          "distance": 16
+        },
+        {
+          "id": "Commons_22007598",
+          "distance": 18
+        },
+        {
+          "id": "Commons_57395705",
+          "distance": 18
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/437120",
+      "reviewed_date": "1889",
+      "identity_check": "大都会艺术博物馆 67.187.88，Rapids on the Petite Creuse at Fresselines，1889。俯看小克勒兹河急流、白色浪花和对岸，无天空；不是宽阔河谷全景，未发现与旧图同构。",
+      "rights_evidence": "Commons精确文件由Met开放图像批次导入，源字段对应具体馆藏页，permission={{Cc-zero}}。逐件比对馆方标题、年代、藏品号与画面；仅使用已归档的Commons CC0图像，不从馆方网页下载。"
+    },
+    {
+      "id": "Commons_57673346",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Path_through_the_Irises,_1917_-_Claude_Monet,_MET_DT1890.jpg",
+      "source_revision_id": 1306917990,
+      "source_revision_timestamp": "2026-11-26T13:18:55Z",
+      "source_title": "The Path through the Irises",
+      "source_artist": "Claude Monet",
+      "license": "CC0",
+      "source_fields": {
+        "accession number": "2001.202.6",
+        "institution": "{{Institution:Metropolitan Museum of Art}}",
+        "artist": "{{Creator:Claude Monet}}",
+        "title": "The Path through the Irises"
+      },
+      "inventory_numbers": [
+        "2001.202.6"
+      ],
+      "wikidata_ids": [
+        "Q19913089"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16554",
+          "distance": 20
+        },
+        {
+          "id": "Commons_148530226",
+          "distance": 20
+        },
+        {
+          "id": "Commons_18886108",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://www.metmuseum.org/art/collection/search/438007",
+      "reviewed_date": "1914–17",
+      "identity_check": "大都会艺术博物馆 2001.202.6，The Path through the Irises，1914–17。吉维尼俯视花径，黄绿小路与粉紫鸢尾。与第1组AIC_4887、第37组花园构图不同，馆方年代为1914至1917年。",
+      "rights_evidence": "Commons精确文件由Met开放图像批次导入，源字段对应具体馆藏页，permission={{Cc-zero}}。逐件比对馆方标题、年代、藏品号与画面；仅使用已归档的Commons CC0图像，不从馆方网页下载。"
+    }
+  ]
+}
