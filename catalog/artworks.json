@@ -8145,8 +8145,8 @@
     "museum": "Index collections (not verified current location): J. Paul Getty Museum",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French_-_Sunrise_(Marine)_-_Google_Art_Project_(cropped).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-01 核对馆藏编号、原作与数字图来源、许可、历史图及同作异版。用作线上看展练习，非展品清单。",
     "file": "assets/artworks/commons/Commons_108083371.jpg",
     "sha256": "566edc4596283954ad9a4279fdcb3878e8bab4758f0fdee625e6416f5a233491",
     "width": 1280,
@@ -8155,7 +8155,9 @@
     "wikidata_ids": [
       "Q20184209"
     ],
-    "groups": [],
+    "groups": [
+      59
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -8173,6 +8175,39 @@
         "J. Paul Getty Museum"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2027-01-01T09:13:57+08:00",
+      "run_id": "window-20270101",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French_-_Sunrise_(Marine)_-_Google_Art_Project_(cropped).jpg",
+      "source_revision_id": 1312013250,
+      "museum_reference": "https://artsandculture.google.com/asset/sunrise-marine-claude-monet/7AHeeG_wRdMdyA",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons PD-Art / PD-old-auto-expired。Getty 提供的 Google Arts & Culture 7AHeeG_wRdMdyA 标 Open Content；Frédéric-FR 于2021-08-02从该图横裁约4%、纵裁约3%。沿用该版本，无另行裁切。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "wikidata_ids": [
+        "Q20184209"
+      ],
+      "inventory_numbers": [
+        "98.PA.164"
+      ],
+      "identity_check": "J. Paul Getty Museum 98.PA.164 Sunrise (Marine)，前景帆船与晨光；不是第56组马摩丹4014。日期按盖蒂提供的日期字段保留范围。",
+      "historical_comparison": "已比对290件正式组图片及30件保留图片的SHA、作品标识、藏品号及全幅和裁边感知哈希；逐图查看原画、历史缩略图和最近三件，未发现同作复用。",
+      "nearest_historical": [
+        {
+          "id": "Commons_25702346",
+          "distance": 16
+        },
+        {
+          "id": "Commons_57670833",
+          "distance": 18
+        },
+        {
+          "id": "Commons_60125697",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "展厅看画练习，图3、4对比勒阿弗尔的夜与晨；四件哈索·普拉特纳收藏及一件盖蒂藏品，按原库文件使用。",
+      "group": 59
     }
   },
   {
@@ -31804,8 +31839,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-03_Monet_Argenteuil-am-Spaetnachmittag_1.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-01 核对馆藏编号、原作与数字图来源、许可、历史图及同作异版。用作线上看展练习，非展品清单。",
     "file": "assets/artworks/commons/Commons_106021198.jpg",
     "sha256": "f367a519c17b5cb55d701d055e4208da7fb89cff04f11f3b4c50e63a1554d735",
     "width": 1280,
@@ -31814,7 +31849,9 @@
     "wikidata_ids": [
       "Q108479162"
     ],
-    "groups": [],
+    "groups": [
+      59
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -31834,6 +31871,39 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2027-01-01T09:13:57+08:00",
+      "run_id": "window-20270101",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-03_Monet_Argenteuil-am-Spaetnachmittag_1.jpg",
+      "source_revision_id": 1295121285,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-03",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "wikidata_ids": [
+        "Q108479162"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-03"
+      ],
+      "identity_check": "MB-Mon-03 Argenteuil, Late Afternoon，帆船、右岸树木和烟囱，非历史河岸各稿。",
+      "historical_comparison": "已比对290件正式组图片及30件保留图片的SHA、作品标识、藏品号及全幅和裁边感知哈希；逐图查看原画、历史缩略图和最近三件，未发现同作复用。",
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79297441",
+          "distance": 20
+        },
+        {
+          "id": "NGA_52186",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "展厅看画练习，图3、4对比勒阿弗尔的夜与晨；四件哈索·普拉特纳收藏及一件盖蒂藏品，按原库文件使用。",
+      "group": 59
     }
   },
   {
@@ -31931,8 +32001,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-08_Monet_Der-Garten-von-Vetheuil_1.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-01 核对馆藏编号、原作与数字图来源、许可、历史图及同作异版。用作线上看展练习，非展品清单。",
     "file": "assets/artworks/commons/Commons_106020508.jpg",
     "sha256": "70a0411fb475ae0f1a33dc3409a47da0bbe75ad643e990f2970a12aeedbd0102",
     "width": 1280,
@@ -31941,7 +32011,9 @@
     "wikidata_ids": [
       "Q108479166"
     ],
-    "groups": [],
+    "groups": [
+      59
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -31961,6 +32033,39 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2027-01-01T09:13:57+08:00",
+      "run_id": "window-20270101",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-08_Monet_Der-Garten-von-Vetheuil_1.jpg",
+      "source_revision_id": 1322024860,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-08",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "wikidata_ids": [
+        "Q108479166"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-08"
+      ],
+      "identity_check": "MB-Mon-08 The Garden at Vétheuil，花木间的台阶和花盆，与既有美国国家美术馆同主题不同构图。",
+      "historical_comparison": "已比对290件正式组图片及30件保留图片的SHA、作品标识、藏品号及全幅和裁边感知哈希；逐图查看原画、历史缩略图和最近三件，未发现同作复用。",
+      "nearest_historical": [
+        {
+          "id": "AIC_16579",
+          "distance": 20
+        },
+        {
+          "id": "Commons_107553550",
+          "distance": 20
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "展厅看画练习，图3、4对比勒阿弗尔的夜与晨；四件哈索·普拉特纳收藏及一件盖蒂藏品，按原库文件使用。",
+      "group": 59
     }
   },
   {
@@ -32319,8 +32424,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-20_Monet_Die-bluehende-Wiese_1.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-01 核对馆藏编号、原作与数字图来源、许可、历史图及同作异版。用作线上看展练习，非展品清单。",
     "file": "assets/artworks/commons/Commons_106020445.jpg",
     "sha256": "4188751eaa5a4be368c1573edcca5e7b2d7b45e6fe74af635db33d110bf1f477",
     "width": 1280,
@@ -32329,7 +32434,9 @@
     "wikidata_ids": [
       "Q108479176"
     ],
-    "groups": [],
+    "groups": [
+      59
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -32349,6 +32456,39 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2027-01-01T09:13:57+08:00",
+      "run_id": "window-20270101",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-20_Monet_Die-bluehende-Wiese_1.jpg",
+      "source_revision_id": 1295122314,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-20",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "wikidata_ids": [
+        "Q108479176"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-20"
+      ],
+      "identity_check": "MB-Mon-20 The Flowered Meadow，高草和孩子；不同于既有罂粟田、麦田及1886年草地。",
+      "historical_comparison": "已比对290件正式组图片及30件保留图片的SHA、作品标识、藏品号及全幅和裁边感知哈希；逐图查看原画、历史缩略图和最近三件，未发现同作复用。",
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 16
+        },
+        {
+          "id": "NGA_61374",
+          "distance": 18
+        },
+        {
+          "id": "Commons_30676817",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "展厅看画练习，图3、4对比勒阿弗尔的夜与晨；四件哈索·普拉特纳收藏及一件盖蒂藏品，按原库文件使用。",
+      "group": 59
     }
   },
   {
@@ -38600,8 +38740,8 @@
     "museum": "Index collections (not verified current location): Impressionism: The Hasso Plattner Collection; Museum Barberini",
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_the-port-of-le-havre-night-effect.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-01 核对馆藏编号、原作与数字图来源、许可、历史图及同作异版。用作线上看展练习，非展品清单。",
     "file": "assets/artworks/commons/Commons_65213068.jpg",
     "sha256": "9f4b8fcb5aa782fbe398ddc33d4ef1ab967783fa6049e48dddf1704188823263",
     "width": 1280,
@@ -38610,7 +38750,9 @@
     "wikidata_ids": [
       "Q108479163"
     ],
-    "groups": [],
+    "groups": [
+      59
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -38630,6 +38772,39 @@
         "Museum Barberini"
       ],
       "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+    },
+    "review_verification": {
+      "checked_at": "2027-01-01T09:13:57+08:00",
+      "run_id": "window-20270101",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_the-port-of-le-havre-night-effect.jpg",
+      "source_revision_id": 1147243932,
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-04",
+      "creator_evidence": "Claude Monet",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-1923，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "wikidata_ids": [
+        "Q108479163"
+      ],
+      "inventory_numbers": [
+        "MB-Mon-04"
+      ],
+      "identity_check": "MB-Mon-04 The Port of Le Havre, Night Effect，港灯和水中断续反光，非日出版本。",
+      "historical_comparison": "已比对290件正式组图片及30件保留图片的SHA、作品标识、藏品号及全幅和裁边感知哈希；逐图查看原画、历史缩略图和最近三件，未发现同作复用。",
+      "nearest_historical": [
+        {
+          "id": "AIC_4887",
+          "distance": 20
+        },
+        {
+          "id": "Commons_199281661",
+          "distance": 20
+        },
+        {
+          "id": "Commons_22009532",
+          "distance": 20
+        }
+      ],
+      "visual_theme_review": "展厅看画练习，图3、4对比勒阿弗尔的夜与晨；四件哈索·普拉特纳收藏及一件盖蒂藏品，按原库文件使用。",
+      "group": 59
     }
   },
   {

@@ -1,0 +1,227 @@
+{
+  "run_id": "window-20270101",
+  "historical_file_count": 320,
+  "possible_history_asset_ids": [
+    "AIC_113090",
+    "AIC_113093",
+    "Commons_10370865",
+    "Commons_117630285",
+    "Commons_11899987",
+    "Commons_129881145",
+    "Commons_144943477",
+    "Commons_189209464",
+    "Commons_199281661",
+    "Commons_21857417",
+    "Commons_2327007",
+    "Commons_2327225",
+    "Commons_2327252",
+    "Commons_25702346",
+    "Commons_25702387",
+    "Commons_25702488",
+    "Commons_27612622",
+    "Commons_29675116",
+    "Commons_48959761",
+    "Commons_49215132",
+    "Commons_56716992",
+    "Commons_63434793",
+    "Commons_65211425",
+    "Commons_7175403",
+    "Commons_748732",
+    "Commons_76621738",
+    "Commons_80070642",
+    "Commons_80549155",
+    "Commons_89347418",
+    "Commons_94101769"
+  ],
+  "images": [
+    {
+      "id": "Commons_106020508",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-08_Monet_Der-Garten-von-Vetheuil_1.jpg",
+      "source_revision_id": 1322024860,
+      "source_revision_timestamp": "2026-12-21T23:18:53Z",
+      "source_title": "German: Der Garten von Vétheuil \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-08"
+      ],
+      "wikidata_ids": [
+        "Q108479166"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_16579",
+          "distance": 20
+        },
+        {
+          "id": "Commons_107553550",
+          "distance": 20
+        },
+        {
+          "id": "Commons_130728880",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-08",
+      "reviewed_date": "1881",
+      "identity_check": "MB-Mon-08 The Garden at Vétheuil，花木间的台阶和花盆，与既有美国国家美术馆同主题不同构图。",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "source_original_sha256": "7aeff4cc0670c1a9569e0225c70a2adaf5258d387b5a094b8b36cb4d2089d308",
+      "library_sha256": "70a0411fb475ae0f1a33dc3409a47da0bbe75ad643e990f2970a12aeedbd0102"
+    },
+    {
+      "id": "Commons_106021198",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-03_Monet_Argenteuil-am-Spaetnachmittag_1.jpg",
+      "source_revision_id": 1295121285,
+      "source_revision_timestamp": "2026-11-02T14:10:28Z",
+      "source_title": "German: Argenteuil am Spätnachmittag Argenteuil, Late Afternoon \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-03"
+      ],
+      "wikidata_ids": [
+        "Q108479162"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 18
+        },
+        {
+          "id": "Commons_79297441",
+          "distance": 20
+        },
+        {
+          "id": "NGA_52186",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-03",
+      "reviewed_date": "1872",
+      "identity_check": "MB-Mon-03 Argenteuil, Late Afternoon，帆船、右岸树木和烟囱，非历史河岸各稿。",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "source_original_sha256": "3987656e4d8c0f5d50f36b5d6dd260e6858ee06a6c2cb9f8feff380acc62bea5",
+      "library_sha256": "f367a519c17b5cb55d701d055e4208da7fb89cff04f11f3b4c50e63a1554d735"
+    },
+    {
+      "id": "Commons_65213068",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monet_-_the-port-of-le-havre-night-effect.jpg",
+      "source_revision_id": 1147243932,
+      "source_revision_timestamp": "2026-01-13T15:41:51Z",
+      "source_title": "German: Der Hafen von Le Havre am Abend The Port of Le Havre, Night Effect \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-04"
+      ],
+      "wikidata_ids": [
+        "Q108479163"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_4887",
+          "distance": 20
+        },
+        {
+          "id": "Commons_199281661",
+          "distance": 20
+        },
+        {
+          "id": "Commons_22009532",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-04",
+      "reviewed_date": "1872",
+      "identity_check": "MB-Mon-04 The Port of Le Havre, Night Effect，港灯和水中断续反光，非日出版本。",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-1923，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "source_original_sha256": "44707c078bb53cf606669e139ca2591fcb8728d635089cdadab44a56d3718abb",
+      "library_sha256": "9f4b8fcb5aa782fbe398ddc33d4ef1ab967783fa6049e48dddf1704188823263"
+    },
+    {
+      "id": "Commons_108083371",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_(French_-_Sunrise_(Marine)_-_Google_Art_Project_(cropped).jpg",
+      "source_revision_id": 1312013250,
+      "source_revision_timestamp": "2026-12-07T17:11:34Z",
+      "source_title": "Sunrise (Marine)",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {
+        "title": "Sunrise (Marine)"
+      },
+      "inventory_numbers": [
+        "98.PA.164"
+      ],
+      "wikidata_ids": [
+        "Q20184209"
+      ],
+      "nearest_historical": [
+        {
+          "id": "Commons_25702346",
+          "distance": 16
+        },
+        {
+          "id": "Commons_57670833",
+          "distance": 18
+        },
+        {
+          "id": "Commons_60125697",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://artsandculture.google.com/asset/sunrise-marine-claude-monet/7AHeeG_wRdMdyA",
+      "reviewed_date": "1872 or 1873",
+      "identity_check": "J. Paul Getty Museum 98.PA.164 Sunrise (Marine)，前景帆船与晨光；不是第56组马摩丹4014。日期按盖蒂提供的日期字段保留范围。",
+      "rights_evidence": "Commons PD-Art / PD-old-auto-expired。Getty 提供的 Google Arts & Culture 7AHeeG_wRdMdyA 标 Open Content；Frédéric-FR 于2021-08-02从该图横裁约4%、纵裁约3%。沿用该版本，无另行裁切。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "source_original_sha256": "2c47fb45db4d22acd628ffb2af00b25a1b0da5cb7138dcec5919fd6c4dc40ec4",
+      "library_sha256": "566edc4596283954ad9a4279fdcb3878e8bab4758f0fdee625e6416f5a233491"
+    },
+    {
+      "id": "Commons_106020445",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MB-Mon-20_Monet_Die-bluehende-Wiese_1.jpg",
+      "source_revision_id": 1295122314,
+      "source_revision_timestamp": "2026-11-02T14:12:56Z",
+      "source_title": "German: Die blühende Wiese The Flowered Meadow \" \"",
+      "source_artist": "Claude Monet",
+      "license": "Public domain",
+      "source_fields": {},
+      "inventory_numbers": [
+        "MB-Mon-20"
+      ],
+      "wikidata_ids": [
+        "Q108479176"
+      ],
+      "nearest_historical": [
+        {
+          "id": "AIC_14634",
+          "distance": 16
+        },
+        {
+          "id": "NGA_61374",
+          "distance": 18
+        },
+        {
+          "id": "Commons_30676817",
+          "distance": 20
+        }
+      ],
+      "museum_reference": "https://sammlung.museum-barberini.de/en/MB-Mon-20",
+      "reviewed_date": "1885",
+      "identity_check": "MB-Mon-20 The Flowered Meadow，高草和孩子；不同于既有罂粟田、麦田及1886年草地。",
+      "rights_evidence": "Commons 精确文件的来源标为 Sammlung Museum Barberini, Potsdam。馆方题名、藏品编号、画面与 Hasso Plattner Collection 对应。Commons 标记公共领域忠实复制图 PD-Art / PD-old-auto-expired，作者卒于1926年；保留来源与馆藏署名，不作馆方 CC0 声明。 库内文件与当前 Commons 对应尺寸下载件逐字节一致。",
+      "source_original_sha256": "727bdfb67e92b818ec7197eb1e635448b967833148e076397b88c9e292d21173",
+      "library_sha256": "4188751eaa5a4be368c1573edcca5e7b2d7b45e6fe74af635db33d110bf1f477"
+    }
+  ],
+  "exhibition_sources": [
+    "https://www.museum-barberini.de/en/ausstellungen/22739/the-impressionists-monet-morisot-renoir-and-their-network",
+    "https://www.museum-barberini.de/en/mediathek/26780/a-virtual-tour-through-the-exhibition-the-impressionists",
+    "https://virtuell.museum-barberini.de/impressionisten"
+  ],
+  "exhibition_checked_on": "2027-01-01",
+  "scope": "线下群展与线上导览分开核实。馆方的61件为含馆藏在内的展期馆内总数。以下为观画例图，非展品清单；盖蒂馆藏为对照。"
+}
