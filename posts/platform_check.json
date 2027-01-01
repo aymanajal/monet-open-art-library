@@ -1,9 +1,9 @@
 {
   "checked_on": "2027-01-01",
-  "checked_at": "2027-01-01T09:13:57+08:00",
+  "checked_at": "2027-01-01T09:19:10+08:00",
   "timezone": "Asia/Shanghai",
-  "evidence": "笔记管理共82篇，逐日核查1月1日至10日，1日至6日每天20:00各一篇，7日无记录。已发布筛选复核12月31日城市篇20:00，图序已记录，历史保留名单不变。第59组预留中，未上传。",
-  "new_uploads_this_run": 0,
+  "evidence": "第59组线上逛展篇提交成功，笔记管理总数82→83，新增唯一同名记录定时1月7日20:00、审核中。1月1日至7日连续七天每天20:00一篇。已发布筛选复核12月31日城市篇20:00，已记录五图视觉顺序，未正式关联，30图继续排除。",
+  "new_uploads_this_run": 1,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
@@ -18,7 +18,8 @@
     55,
     56,
     57,
-    58
+    58,
+    59
   ],
   "platform_status": "verified"
 }

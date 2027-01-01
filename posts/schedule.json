@@ -1542,10 +1542,13 @@
         "assets/artworks/commons/Commons_106020445.jpg"
       ],
       "schedule_at": "2027-01-07T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "五图和文案已复核，主库预留。尚未提交，请勿并行上传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台明确提示发布成功，笔记管理唯一同名记录：审核中，定时发布2027-01-07 20:00（GMT+8:00 北京时间），尚未实发。",
       "submission_attempt": {
-        "planned_schedule_at": "2027-01-07T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-07T20:00:00+08:00",
+        "finished_at": "2027-01-01T09:19:10+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "五张库图按序上传，核对预览、正文、五个话题和北京时间，单次提交。笔记总数82→83，出现唯一匹配的标题与定时；1月1日至6日原定时均保留。"
       }
     }
   ],
