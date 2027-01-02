@@ -15420,8 +15420,8 @@
     "museum": "Index collections (not verified current location): Auckland Art Gallery",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_pont_japonais_(Japanese_Bridge)_-_L2016-18-1_-_Auckland_Art_Gallery.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-02逐件复核图像、许可、馆藏与历史版本，无同作重复。",
     "file": "assets/artworks/commons/Commons_80549138.jpg",
     "sha256": "92b8631cdf64d0c62d39b781e21e159488e68a80519e45c98bd2d660b8989681",
     "width": 875,
@@ -15430,7 +15430,9 @@
     "wikidata_ids": [
       "Q27883272"
     ],
-    "groups": [],
+    "groups": [
+      60
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -15447,7 +15449,41 @@
       "collection_names": [
         "Auckland Art Gallery"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1918–1924"
+    },
+    "review_verification": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_pont_japonais_(Japanese_Bridge)_-_L2016-18-1_-_Auckland_Art_Gallery.jpg",
+      "source_revision_id": 1126699013,
+      "museum_reference": "https://www.aucklandartgallery.com/explore/art-and-artists/artwork/23759/le-pont-japonais-the-japanese-bridge",
+      "rights_evidence": "Commons PD-Art / PD-old-auto-expired。馆方对应记录明示 No known copyright restrictions，保留出借人及馆名。 当前 Commons 对应尺寸文件与库图 SHA-256 一致，无另列许可或限制；非 CC0 声明。",
+      "wikidata_ids": [
+        "Q27883272"
+      ],
+      "inventory_numbers": [
+        "L2016/18/1"
+      ],
+      "identity_check": "奥克兰美术馆 L2016/18/1，Hideaki Fukutake 收藏出借；蓝绿色笔触间的弧形桥影。",
+      "nearest_historical": [
+        {
+          "id": "Commons_113330414",
+          "distance": 18
+        },
+        {
+          "id": "AIC_15818",
+          "distance": 22
+        },
+        {
+          "id": "Commons_4394487",
+          "distance": 22
+        }
+      ],
+      "checked_at": "2027-01-02T09:15:27+08:00",
+      "run_id": "window-20270102",
+      "creator_evidence": "Claude Monet",
+      "historical_comparison": "比对295张正式组及30张保留图的SHA-256、可用馆藏号、作品标识及全图和4%裁边感知哈希；目视复核全部历史缩略图、每图三个近邻、桥和睡莲同题版本，无同作。",
+      "visual_theme_review": "在阿让特伊铁路桥、公路桥和吉维尼日本桥之间观察水纹与桥身。末两幅年段重叠，不当作严格时间线。按库图原样使用，不改色、不裁切。",
+      "group": 60
     }
   },
   {
@@ -20906,8 +20942,8 @@
     "museum": "Index collections (not verified current location): Minneapolis Institute of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Bridge_-_61.36.15_-_Minneapolis_Institute_of_Arts.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-02逐件复核图像、许可、馆藏与历史版本，无同作重复。",
     "file": "assets/artworks/commons/Commons_45590231.jpg",
     "sha256": "a310d6f12a81083c8716c8707e7c310deab32c87fa3dfea566a5674b5ffd0f4a",
     "width": 1280,
@@ -20916,7 +20952,9 @@
     "wikidata_ids": [
       "Q20890879"
     ],
-    "groups": [],
+    "groups": [
+      60
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -20934,7 +20972,42 @@
       "collection_names": [
         "Minneapolis Institute of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "约1923–1925"
+    },
+    "review_verification": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Bridge_-_61.36.15_-_Minneapolis_Institute_of_Arts.jpg",
+      "source_revision_id": 1306049795,
+      "museum_reference": "https://collections.artsmia.org/art/1413/the-japanese-bridge-claude-monet",
+      "rights_evidence": "Commons PD-Art / PD-old-auto-expired。馆方 https://raw.githubusercontent.com/artsmia/collection/master/objects/1/1413.json 记录 No Copyright–United States、无图像版权标记、未限制，与原版尺寸5956×4606一致。 当前 Commons 对应尺寸文件与库图 SHA-256 一致，无另列许可或限制；非 CC0 声明。",
+      "wikidata_ids": [
+        "Q20890879"
+      ],
+      "inventory_numbers": [
+        "61.36.15",
+        "A6461"
+      ],
+      "identity_check": "明尼阿波利斯艺术博物馆 61.36.15，Putnam Dana McMillan 遗赠，桥下黄光和暗红树丛。",
+      "nearest_historical": [
+        {
+          "id": "Commons_5765804",
+          "distance": 20
+        },
+        {
+          "id": "Commons_108083371",
+          "distance": 22
+        },
+        {
+          "id": "Commons_19523020",
+          "distance": 22
+        }
+      ],
+      "checked_at": "2027-01-02T09:15:27+08:00",
+      "run_id": "window-20270102",
+      "creator_evidence": "Claude Monet",
+      "historical_comparison": "比对295张正式组及30张保留图的SHA-256、可用馆藏号、作品标识及全图和4%裁边感知哈希；目视复核全部历史缩略图、每图三个近邻、桥和睡莲同题版本，无同作。",
+      "visual_theme_review": "在阿让特伊铁路桥、公路桥和吉维尼日本桥之间观察水纹与桥身。末两幅年段重叠，不当作严格时间线。按库图原样使用，不改色、不裁切。",
+      "group": 60
     }
   },
   {
@@ -21430,8 +21503,8 @@
     "museum": "Index collections (not verified current location): Philadelphia Museum of Art",
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Railway_Bridge_at_Argenteuil_(Philadelphia).jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-02逐件复核图像、许可、馆藏与历史版本，无同作重复。",
     "file": "assets/artworks/commons/Commons_3960068.jpg",
     "sha256": "41ba3feaaf9b9dced5d1a6facb43bda64ada5ea8efe44417763dd89998e3ab10",
     "width": 1280,
@@ -21440,7 +21513,9 @@
     "wikidata_ids": [
       "Q20809480"
     ],
-    "groups": [],
+    "groups": [
+      60
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -21457,7 +21532,41 @@
       "collection_names": [
         "Philadelphia Museum of Art"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1873"
+    },
+    "review_verification": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Railway_Bridge_at_Argenteuil_(Philadelphia).jpg",
+      "source_revision_id": 1308493404,
+      "museum_reference": "https://www.philamuseum.org/objects/101731",
+      "rights_evidence": "Commons 对应费城藏品 101731 的二维油画忠实复制，PD-Art / PD-old-auto-expired。取 Commons 归档件，不是馆站教育资料或印刷品。 当前 Commons 对应尺寸文件与库图 SHA-256 一致，无另列许可或限制；非 CC0 声明。",
+      "wikidata_ids": [
+        "Q20809480"
+      ],
+      "inventory_numbers": [
+        "Cat. 1050"
+      ],
+      "identity_check": "费城艺术博物馆 John G. Johnson Collection, Cat. 1050；蓝色铁路桥、火车、白帆。按现藏品页及 Commons 采用1873，旧教学材料标作1874。",
+      "nearest_historical": [
+        {
+          "id": "Commons_151580852",
+          "distance": 18
+        },
+        {
+          "id": "AIC_20545",
+          "distance": 22
+        },
+        {
+          "id": "Commons_108083371",
+          "distance": 22
+        }
+      ],
+      "checked_at": "2027-01-02T09:15:27+08:00",
+      "run_id": "window-20270102",
+      "creator_evidence": "Claude Monet",
+      "historical_comparison": "比对295张正式组及30张保留图的SHA-256、可用馆藏号、作品标识及全图和4%裁边感知哈希；目视复核全部历史缩略图、每图三个近邻、桥和睡莲同题版本，无同作。",
+      "visual_theme_review": "在阿让特伊铁路桥、公路桥和吉维尼日本桥之间观察水纹与桥身。末两幅年段重叠，不当作严格时间线。按库图原样使用，不改色、不裁切。",
+      "group": 60
     }
   },
   {
@@ -30698,8 +30807,8 @@
     "museum": "Index collections (not verified current location): Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as,_harmonie_rose_-_Claude_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-02逐件复核图像、许可、馆藏与历史版本，无同作重复。",
     "file": "assets/artworks/commons/Commons_44732700.jpg",
     "sha256": "4fb2228f22f4b81824b3b08998d4a55ffe6f37344a47f5484c6775c008f6f5e1",
     "width": 1280,
@@ -30708,7 +30817,9 @@
     "wikidata_ids": [
       "Q3835893"
     ],
-    "groups": [],
+    "groups": [
+      60
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -30725,7 +30836,41 @@
       "collection_names": [
         "Musée d'Orsay"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1900"
+    },
+    "review_verification": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as,_harmonie_rose_-_Claude_Monet.jpg",
+      "source_revision_id": 1148444317,
+      "museum_reference": "https://www.musee-orsay.fr/en/artworks/le-bassin-aux-nympheas-harmonie-rose-1174",
+      "rights_evidence": "Commons 0x010C 自摄原作，PD-Art / PD-old-auto-1923，非奥赛官网署名照片。 当前 Commons 对应尺寸文件与库图 SHA-256 一致，无另列许可或限制；非 CC0 声明。",
+      "wikidata_ids": [
+        "Q3835893"
+      ],
+      "inventory_numbers": [
+        "RF 2005"
+      ],
+      "identity_check": "奥赛 RF 2005，粉色和谐，桥偏右，左岸草木占近景；与第33组普希金、其他同题版本构图不同。",
+      "nearest_historical": [
+        {
+          "id": "Commons_60125697",
+          "distance": 18
+        },
+        {
+          "id": "Commons_49286782",
+          "distance": 20
+        },
+        {
+          "id": "Commons_5765804",
+          "distance": 20
+        }
+      ],
+      "checked_at": "2027-01-02T09:15:27+08:00",
+      "run_id": "window-20270102",
+      "creator_evidence": "Claude Monet",
+      "historical_comparison": "比对295张正式组及30张保留图的SHA-256、可用馆藏号、作品标识及全图和4%裁边感知哈希；目视复核全部历史缩略图、每图三个近邻、桥和睡莲同题版本，无同作。",
+      "visual_theme_review": "在阿让特伊铁路桥、公路桥和吉维尼日本桥之间观察水纹与桥身。末两幅年段重叠，不当作严格时间线。按库图原样使用，不改色、不裁切。",
+      "group": 60
     }
   },
   {
@@ -30944,8 +31089,8 @@
     "museum": "Index collections (not verified current location): Musée d'Orsay",
     "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pont_d%27Argenteuil_-_Claude_Monet.jpg",
     "rights": "Public domain",
-    "status": "candidate_ready",
-    "notes": "来源许可与图像文件通过自动初筛；题名、馆藏和作品身份未逐件人工核验",
+    "status": "approved",
+    "notes": "2027-01-02逐件复核图像、许可、馆藏与历史版本，无同作重复。",
     "file": "assets/artworks/commons/Commons_44737997.jpg",
     "sha256": "0c7bc2f04a6dc8ab0e2c57dff94932edb430acbe72e567175aa0b9005f29424b",
     "width": 1280,
@@ -30954,7 +31099,9 @@
     "wikidata_ids": [
       "Q1212084"
     ],
-    "groups": [],
+    "groups": [
+      60
+    ],
     "source_metadata": {
       "creator": "Claude Monet",
       "inventory_numbers": [
@@ -30971,7 +31118,41 @@
       "collection_names": [
         "Musée d'Orsay"
       ],
-      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location."
+      "collection_caveat": "Wikidata collection statements may include historical owners; not a verified present museum location.",
+      "reviewed_object_date": "1874"
+    },
+    "review_verification": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pont_d%27Argenteuil_-_Claude_Monet.jpg",
+      "source_revision_id": 1205154106,
+      "museum_reference": "https://www.musee-orsay.fr/en/artworks/le-pont-dargenteuil-1297",
+      "rights_evidence": "Commons 0x010C 自摄原作，PD-Art / PD-old-auto-1923，非奥赛官网署名照片。 当前 Commons 对应尺寸文件与库图 SHA-256 一致，无另列许可或限制；非 CC0 声明。",
+      "wikidata_ids": [
+        "Q1212084"
+      ],
+      "inventory_numbers": [
+        "RF 1937 41"
+      ],
+      "identity_check": "奥赛 RF 1937 41。双桅杆、岸边小屋和右侧石拱，与 NGA 61374 及 52188 不同。",
+      "nearest_historical": [
+        {
+          "id": "Commons_105270166",
+          "distance": 20
+        },
+        {
+          "id": "Commons_201303862",
+          "distance": 20
+        },
+        {
+          "id": "Commons_63434793",
+          "distance": 20
+        }
+      ],
+      "checked_at": "2027-01-02T09:15:27+08:00",
+      "run_id": "window-20270102",
+      "creator_evidence": "Claude Monet",
+      "historical_comparison": "比对295张正式组及30张保留图的SHA-256、可用馆藏号、作品标识及全图和4%裁边感知哈希；目视复核全部历史缩略图、每图三个近邻、桥和睡莲同题版本，无同作。",
+      "visual_theme_review": "在阿让特伊铁路桥、公路桥和吉维尼日本桥之间观察水纹与桥身。末两幅年段重叠，不当作严格时间线。按库图原样使用，不改色、不裁切。",
+      "group": 60
     }
   },
   {

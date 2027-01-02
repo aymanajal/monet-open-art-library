@@ -1,16 +1,16 @@
 {
-  "checked_on": "2027-01-01",
-  "checked_at": "2027-01-01T09:19:10+08:00",
+  "checked_on": "2027-01-02",
+  "checked_at": "2027-01-02T09:15:27+08:00",
   "timezone": "Asia/Shanghai",
-  "evidence": "第59组线上逛展篇提交成功，笔记管理总数82→83，新增唯一同名记录定时1月7日20:00、审核中。1月1日至7日连续七天每天20:00一篇。已发布筛选复核12月31日城市篇20:00，已记录五图视觉顺序，未正式关联，30图继续排除。",
-  "new_uploads_this_run": 1,
+  "evidence": "全部83条已核对，1月2日至7日每天20:00一篇，1月8日至11日未见定时。鲁昂篇已发布，实发1月1日20:01。预留1月8日20:00，未上传。",
+  "new_uploads_this_run": 0,
   "actual_publication_checked": true,
   "publication_verified_groups": [],
   "publication_verified_unlinked": [
     {
-      "title": "莫奈的城市｜从车站到教堂",
-      "actual_published_at": "2026-12-31T20:00:00+08:00",
-      "publication_verified_at": "2027-01-01T09:13:57+08:00"
+      "title": "莫奈的鲁昂｜同一座城的光",
+      "actual_published_at": "2027-01-01T20:01:00+08:00",
+      "publication_verified_at": "2027-01-02T09:15:27+08:00"
     }
   ],
   "scheduled_groups_verified": [

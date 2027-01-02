@@ -1550,6 +1550,31 @@
         "outcome": "scheduled_success",
         "evidence": "五张库图按序上传，核对预览、正文、五个话题和北京时间，单次提交。笔记总数82→83，出现唯一匹配的标题与定时；1月1日至6日原定时均保留。"
       }
+    },
+    {
+      "group": 60,
+      "title": "莫奈画的桥，怎么越看越难找？",
+      "tags": [
+        "莫奈",
+        "印象派",
+        "日本桥",
+        "睡莲",
+        "油画欣赏"
+      ],
+      "content": "莫奈笔下的桥，有时能数清每一根栏杆，有时只剩一道弯弯的色带。试试从水面往上找，哪一幅最费眼力？\n\n1｜《阿让特伊铁路桥》1873\n桥上有火车，桥下有白帆。最亮的几根桥墩落进水里，变成一截一截的金色。\n\n2｜《阿让特伊大桥》1874\n这次桥退到了右边。左边小船的桅杆也在水里画了几条细线，和桥墩一粗一细。\n\n3｜《睡莲池，粉色和谐》1900\n到了吉维尼，先看日本桥的浅色栏杆。再往下看，睡莲把倒影打散了。\n\n4｜《日本桥》1918至1924年间\n满眼都是蓝绿。把画拿远一点，水面上方那道深绿色的弧线就浮出来了。\n\n5｜《日本桥》约1923至1925年\n先找桥下透出来的几块黄，再沿着它们的上缘慢慢连起来。\n\n后三幅画的是同一座桥。这里按找桥的难易排列，后两幅的年代有重叠。\n\n图源：Wikimedia Commons 公共领域图像。图1：费城艺术博物馆，John G. Johnson 收藏。图2、3：奥赛博物馆，Commons 用户 0x010C 自摄。图4：奥克兰美术馆，Hideaki Fukutake 私人收藏出借。图5：明尼阿波利斯艺术博物馆，Putnam Dana McMillan 遗赠。",
+      "images": [
+        "assets/artworks/commons/Commons_3960068.jpg",
+        "assets/artworks/commons/Commons_44737997.jpg",
+        "assets/artworks/commons/Commons_44732700.jpg",
+        "assets/artworks/commons/Commons_80549138.jpg",
+        "assets/artworks/commons/Commons_45590231.jpg"
+      ],
+      "schedule_at": "2027-01-08T20:00:00+08:00",
+      "status": "submission_in_progress",
+      "verification": "第60组完成来源、画面、历史与时段核对，预留1月8日20:00；尚未上传，其他端禁止重传。",
+      "submission_attempt": {
+        "planned_schedule_at": "2027-01-08T20:00:00+08:00"
+      }
     }
   ],
   "unlinked_schedule_report": {
@@ -1640,7 +1665,18 @@
       {
         "title": "莫奈的鲁昂｜同一座城的光",
         "schedule_at": "2027-01-01T20:00:00+08:00",
-        "status": "scheduled_success"
+        "status": "scheduled_success",
+        "actual_published_at": "2027-01-01T20:01:00+08:00",
+        "publication_verified_at": "2027-01-02T09:15:27+08:00",
+        "publication_evidence": "创作服务平台已发布筛选复核唯一同名记录及北京时间，与公开笔记一致。",
+        "image_visual_match_order": [
+          "Commons_48959761",
+          "Commons_2327252",
+          "Commons_49215132",
+          "Commons_63434793",
+          "Commons_94101769"
+        ],
+        "image_visual_match_evidence": "1月1日晚按公开笔记1/5至5/5逐页核对全部30份保留图，五件库图摘要与目录一致。平台图为视觉匹配，不表示字节相同；无正式组号，30件继续排除。"
       }
     ],
     "possible_asset_ids": [
