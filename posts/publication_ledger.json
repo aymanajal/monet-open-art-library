@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "as_of": "2027-01-02T09:15:27+08:00",
+  "as_of": "2027-01-02T09:19:57+08:00",
   "cadence": {
     "mode": "daily",
     "weekdays": [
@@ -23,10 +23,10 @@
   "caveat": "上传状态仅基于主库记录；未联网核验实际发布，也不能排除其他客户端手动上传。预分组日期仅为容量占位，不是实际排期承诺。",
   "platform_check": {
     "checked_on": "2027-01-02",
-    "checked_at": "2027-01-02T09:15:27+08:00",
+    "checked_at": "2027-01-02T09:19:57+08:00",
     "timezone": "Asia/Shanghai",
-    "evidence": "全部83条已核对，1月2日至7日每天20:00一篇，1月8日至11日未见定时。鲁昂篇已发布，实发1月1日20:01。预留1月8日20:00，未上传。",
-    "new_uploads_this_run": 0,
+    "evidence": "第60组桥景篇定时成功，笔记管理总数83→84，新增唯一同名记录定时1月8日20:00、审核中。1月2日至8日每天20:00各一篇。已发布筛选核实1月1日鲁昂篇20:01，已记录图序；六篇未正式关联，30图继续排除。",
+    "new_uploads_this_run": 1,
     "actual_publication_checked": true,
     "publication_verified_groups": [],
     "publication_verified_unlinked": [
@@ -42,21 +42,22 @@
       56,
       57,
       58,
-      59
+      59,
+      60
     ],
     "platform_status": "verified"
   },
   "summary": {
     "asset_files": 1456,
-    "recorded_submitted_groups": 59,
+    "recorded_submitted_groups": 60,
     "publication_verified_groups": 2,
     "prepared_not_submitted_groups": 0,
-    "submission_in_progress_groups": 1,
+    "submission_in_progress_groups": 0,
     "submission_unknown_groups": 0,
     "historical_due_unverified_groups": 51,
-    "future_submitted_groups": 6,
-    "asset_files_with_submission_record": 295,
-    "asset_files_without_submission_record": 1161,
+    "future_submitted_groups": 7,
+    "asset_files_with_submission_record": 300,
+    "asset_files_without_submission_record": 1156,
     "possible_history_hold_images": 30,
     "provisional_full_groups": 122,
     "provisional_group_images": 610,
@@ -1431,8 +1432,8 @@
       "group": 60,
       "title": "莫奈画的桥，怎么越看越难找？",
       "schedule_at": "2027-01-08T20:00:00+08:00",
-      "record_status": "submission_in_progress",
-      "upload_state": "提交处理中_禁止重传",
+      "record_status": "scheduled_success",
+      "upload_state": "已提交_未来排期",
       "publication_verified": false,
       "asset_ids": [
         "Commons_3960068",
@@ -1448,7 +1449,7 @@
         "assets/artworks/commons/Commons_80549138.jpg",
         "assets/artworks/commons/Commons_45590231.jpg"
       ],
-      "verification": "第60组完成来源、画面、历史与时段核对，预留1月8日20:00；尚未上传，其他端禁止重传。"
+      "verification": "创作服务平台明确显示发布成功，笔记管理唯一同名记录：审核中，定时发布2027-01-08 20:00（GMT+8:00 北京时间），尚未实发。"
     }
   ],
   "provisional_batches": [
@@ -10586,7 +10587,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Le_pont_japonais_(Japanese_Bridge)_-_L2016-18-1_-_Auckland_Art_Gallery.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         60
       ],
@@ -12208,7 +12209,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Japanese_Bridge_-_61.36.15_-_Minneapolis_Institute_of_Arts.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         60
       ],
@@ -12381,7 +12382,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Railway_Bridge_at_Argenteuil_(Philadelphia).jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         60
       ],
@@ -15301,7 +15302,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Bassin_aux_nymph%C3%A9as,_harmonie_rose_-_Claude_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         60
       ],
@@ -15394,7 +15395,7 @@
       "rights": "Public domain",
       "review_status": "approved",
       "source_url": "https://commons.wikimedia.org/wiki/File:Le_Pont_d%27Argenteuil_-_Claude_Monet.jpg",
-      "upload_state": "提交处理中_禁止重传",
+      "upload_state": "已提交_未来排期",
       "recorded_groups": [
         60
       ],

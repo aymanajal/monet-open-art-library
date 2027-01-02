@@ -1570,10 +1570,13 @@
         "assets/artworks/commons/Commons_45590231.jpg"
       ],
       "schedule_at": "2027-01-08T20:00:00+08:00",
-      "status": "submission_in_progress",
-      "verification": "第60组完成来源、画面、历史与时段核对，预留1月8日20:00；尚未上传，其他端禁止重传。",
+      "status": "scheduled_success",
+      "verification": "创作服务平台明确显示发布成功，笔记管理唯一同名记录：审核中，定时发布2027-01-08 20:00（GMT+8:00 北京时间），尚未实发。",
       "submission_attempt": {
-        "planned_schedule_at": "2027-01-08T20:00:00+08:00"
+        "planned_schedule_at": "2027-01-08T20:00:00+08:00",
+        "finished_at": "2027-01-02T09:19:57+08:00",
+        "outcome": "scheduled_success",
+        "evidence": "五张库图按序上传并核对预览、标题、正文、五个话题、公开可见与北京时间。单次提交，全部笔记83→84，新增唯一同名同时间记录，1月2日至7日原排期保留。"
       }
     }
   ],
